@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · blee</title>
+<meta name="description" content="How blee handles your data: no ads, no trackers, no GPS, one-tap account deletion. GDPR · Regulation (EU) 2016/679.">
+<link rel="icon" href="assets/blee-icon-180.png">
+<link rel="apple-touch-icon" href="assets/blee-icon-180.png">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+  body { margin:0; background:#FAF9FC; color:#1A0B3E; font-family:Manrope,-apple-system,system-ui,sans-serif; -webkit-font-smoothing:antialiased; text-wrap:pretty; }
+  a { color:#7C3FD0; text-decoration:underline; text-underline-offset:2px; }
+  a:hover { color:#1A0B3E; }
+  ::selection { background:#FFD43B; color:#1A0B3E; }
+</style>
+</helmet>
+
+<nav style="position:sticky;top:0;z-index:60;background:rgba(250,249,252,.82);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(26,11,62,.1)">
+  <div style="max-width:1000px;margin:0 auto;padding:0 24px;height:68px;display:flex;align-items:center;gap:28px">
+    <a href="index.html" style="display:flex;align-items:center;gap:11px;color:#1A0B3E;text-decoration:none">
+      <img src="assets/blee-icon-180.png" alt="" style="width:32px;height:32px;border-radius:9px;display:block">
+      <span style="font-size:25px;font-weight:800;letter-spacing:-.05em;line-height:1">blee</span>
+    </a>
+    <div style="flex:1"></div>
+    <div style="display:flex;align-items:center;gap:22px">
+      <a href="terms.html" style="font-size:14px;font-weight:700;color:rgba(26,11,62,.55);text-decoration:none">terms</a>
+      <a href="privacy.html" style="font-size:14px;font-weight:800;color:#1A0B3E;text-decoration:none">privacy</a>
+      <a href="guidelines.html" style="font-size:14px;font-weight:700;color:rgba(26,11,62,.55);text-decoration:none">guidelines</a>
+    </div>
+  </div>
+</nav>
+
+<div style="background:#1A0B3E;color:#fff;padding:14px 24px;text-align:center;font-size:13px;font-weight:700">
+  ⚠︎ Draft for legal review — confirm every retention period and sub-processor against your live Firebase config before publishing.
+</div>
+
+<header style="max-width:1000px;margin:0 auto;padding:76px 24px 0">
+  <div style="font-size:11px;font-weight:800;letter-spacing:.18em;color:#7C3FD0;margin-bottom:20px">LEGAL</div>
+  <h1 style="margin:0;font-size:clamp(2.4rem,5.4vw,4rem);font-weight:800;letter-spacing:-.05em;line-height:.96">Privacy Policy</h1>
+  <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:22px;font-size:14px;font-weight:700;color:rgba(26,11,62,.5)">
+    <span>Last updated 4 August 2026</span><span>·</span><span>GDPR · Regulation (EU) 2016/679</span>
+  </div>
+  <p style="margin:28px 0 0;max-width:60ch;font-size:19px;line-height:1.65;font-weight:500;color:rgba(26,11,62,.72)">The short version: we collect your phone number so we know you are a real person, the profile you choose to write, and the messages you send so we can deliver them. We do not sell any of it, we run no advertising, and we embed no third-party trackers.</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px">
+    <sc-for list="{{ pledges }}" as="p" hint-placeholder-count="3">
+      <div style="border:1px solid rgba(26,11,62,.14);border-radius:18px;padding:22px 20px">
+        <div style="font-size:26px;margin-bottom:12px">{{ p.emoji }}</div>
+        <div style="font-size:17px;font-weight:800;letter-spacing:-.025em;line-height:1.2">{{ p.title }}</div>
+        <div style="font-size:14px;line-height:1.55;font-weight:600;color:rgba(26,11,62,.62);margin-top:8px">{{ p.body }}</div>
+      </div>
+    </sc-for>
+  </div>
+</header>
+
+<main style="max-width:1000px;margin:64px auto 40px;padding:0 24px 40px;display:grid;grid-template-columns:230px 1fr;gap:56px;align-items:start">
+  <aside style="position:sticky;top:100px">
+    <div style="font-size:10.5px;font-weight:800;letter-spacing:.14em;color:rgba(26,11,62,.4);margin-bottom:14px">CONTENTS</div>
+    <nav style="display:flex;flex-direction:column;gap:9px">
+      <sc-for list="{{ toc }}" as="t" hint-placeholder-count="10">
+        <a href="#{{ t.id }}" style="font-size:14px;font-weight:700;color:rgba(26,11,62,.6);text-decoration:none">{{ t.n }} {{ t.label }}</a>
+      </sc-for>
+    </nav>
+  </aside>
+
+  <article style="max-width:68ch">
+    <sc-for list="{{ sections }}" as="s" hint-placeholder-count="10">
+      <section id="{{ s.id }}" style="padding-bottom:44px;border-bottom:1px solid rgba(26,11,62,.1);margin-bottom:44px">
+        <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:16px">
+          <span style="font-size:13px;font-weight:800;letter-spacing:.1em;color:#FFC400">{{ s.n }}</span>
+          <h2 style="margin:0;font-size:clamp(1.5rem,2.6vw,2rem);font-weight:800;letter-spacing:-.035em;line-height:1.1">{{ s.title }}</h2>
+        </div>
+        <sc-for list="{{ s.paras }}" as="p" hint-placeholder-count="2">
+          <p style="margin:0 0 16px;font-size:17px;line-height:1.72;font-weight:500;color:rgba(26,11,62,.82)">{{ p }}</p>
+        </sc-for>
+        <sc-if value="{{ s.hasTable }}">
+          <div style="border:1px solid rgba(26,11,62,.14);border-radius:16px;overflow:hidden;margin-top:8px">
+            <div style="display:grid;grid-template-columns:1.1fr 1.4fr 1fr;gap:0;background:rgba(26,11,62,.05);padding:13px 18px;font-size:10.5px;font-weight:800;letter-spacing:.12em;color:rgba(26,11,62,.55)">
+              <span>WHAT</span><span>WHY</span><span>KEPT FOR</span>
+            </div>
+            <sc-for list="{{ s.rows }}" as="r" hint-placeholder-count="6">
+              <div style="display:grid;grid-template-columns:1.1fr 1.4fr 1fr;gap:0;padding:15px 18px;border-top:1px solid rgba(26,11,62,.1);font-size:14.5px;line-height:1.5">
+                <span style="font-weight:800;color:#1A0B3E;padding-right:12px">{{ r.what }}</span>
+                <span style="font-weight:500;color:rgba(26,11,62,.75);padding-right:12px">{{ r.why }}</span>
+                <span style="font-weight:700;color:rgba(26,11,62,.6)">{{ r.kept }}</span>
+              </div>
+            </sc-for>
+          </div>
+        </sc-if>
+        <sc-if value="{{ s.hasList }}">
+          <ul style="margin:8px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:11px">
+            <sc-for list="{{ s.items }}" as="li" hint-placeholder-count="4">
+              <li style="display:flex;gap:12px;font-size:17px;line-height:1.6;font-weight:500;color:rgba(26,11,62,.82)">
+                <span style="color:#FFC400;font-weight:800;flex-shrink:0">◆</span>
+                <span>{{ li }}</span>
+              </li>
+            </sc-for>
+          </ul>
+        </sc-if>
+      </section>
+    </sc-for>
+
+    <div style="border:1px solid rgba(26,11,62,.16);border-radius:22px;padding:36px 34px">
+      <div style="font-size:10.5px;font-weight:800;letter-spacing:.14em;color:rgba(26,11,62,.4);margin-bottom:14px">DATA CONTROLLER</div>
+      <div style="font-size:22px;font-weight:800;letter-spacing:-.03em;margin-bottom:10px">Unity Horizon Ltd</div>
+      <p style="margin:0 0 18px;font-size:16px;line-height:1.6;font-weight:500;color:rgba(26,11,62,.7)">Γ.Ε.ΜΗ. 183195803000 · Greece. You can also complain to the Hellenic Data Protection Authority (dpa.gr) or the supervisory authority where you live.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <a href="mailto:privacy@blee.app" style="background:#FFD43B;color:#1A0B3E;font-size:15px;font-weight:800;padding:13px 22px;border-radius:999px;text-decoration:none" style-hover="background:#FFE270;color:#1A0B3E">privacy@blee.app</a>
+        <a href="mailto:support@blee.app" style="border:1.5px solid rgba(26,11,62,.2);color:#1A0B3E;font-size:15px;font-weight:800;padding:12px 22px;border-radius:999px;text-decoration:none" style-hover="background:rgba(26,11,62,.06);color:#1A0B3E">support@blee.app</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer style="background:#0D0520;color:#fff;padding:56px 0 40px;margin-top:40px">
+  <div style="max-width:1000px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center">
+    <a href="index.html" style="display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none">
+      <img src="assets/blee-icon-180.png" alt="" style="width:30px;height:30px;border-radius:8px;display:block">
+      <span style="font-size:23px;font-weight:800;letter-spacing:-.05em">blee</span>
+    </a>
+    <div style="display:flex;flex-wrap:wrap;gap:20px">
+      <a href="terms.html" style="font-size:14px;font-weight:600;color:rgba(255,255,255,.68);text-decoration:none">terms</a>
+      <a href="privacy.html" style="font-size:14px;font-weight:600;color:rgba(255,255,255,.68);text-decoration:none">privacy</a>
+      <a href="guidelines.html" style="font-size:14px;font-weight:600;color:rgba(255,255,255,.68);text-decoration:none">guidelines</a>
+      <a href="mailto:support@blee.app" style="font-size:14px;font-weight:600;color:rgba(255,255,255,.68);text-decoration:none">support</a>
+    </div>
+    <div style="font-size:13px;font-weight:600;color:rgba(255,255,255,.4)">© 2026 blee · Unity Horizon Ltd</div>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  renderVals() {
+    const sections = [
+      { n: '01', id: 'collect', title: 'What we collect, and why',
+        paras: ['Everything below is either something you typed in, or something the app needs to function. There is no fourth category.'],
+        hasTable: true,
+        rows: [
+          { what: 'Phone number', why: 'Verifies you are a real person and identifies your account. One account per number.', kept: 'Until you delete your account' },
+          { what: 'Profile', why: 'Name, date of birth, country, avatar, bio, interests — shown to other users so they can decide whether to say hi.', kept: 'Until you delete or change it' },
+          { what: 'Messages & chat media', why: 'Delivered to the person you sent them to, and stored so the conversation is still there tomorrow.', kept: 'Until you or the other person deletes the conversation' },
+          { what: 'Presence', why: 'Whether the app is open right now, so you appear on the globe. This is what makes blee work.', kept: 'Seconds — overwritten continuously, not logged' },
+          { what: 'Push token', why: 'Lets us notify you about a new message or chat request. Delete the app and it dies.', kept: 'Until you sign out or delete the account' },
+          { what: 'Reports & blocks', why: 'Keeps people who broke the rules away from the people who reported them, and lets us act on repeat offenders.', kept: 'Up to 12 months after the case closes' },
+          { what: 'Crash reports', why: 'Tells us the app broke and roughly where, so we can fix it.', kept: '90 days' },
+        ] },
+      { n: '02', id: 'notcollect', title: 'What we do not collect',
+        paras: ['This list matters as much as the one above.'],
+        hasList: true,
+        items: [
+          'Your precise GPS location. Your country comes from your phone number and what you tell us — the globe places you by country, not by street.',
+          'Your contacts or address book.',
+          'Your advertising identifier (IDFA). We do not track you across apps or websites, so blee never shows the App Tracking Transparency prompt.',
+          'Payment details, because blee is free.',
+          'Anything from third-party analytics or ad networks, because there are none in the app.',
+        ] },
+      { n: '03', id: 'legal-basis', title: 'Our legal basis for each use',
+        paras: [
+          'Under the GDPR we need a lawful reason to process your data. For running your account and delivering your messages, that reason is performance of our contract with you (Art. 6(1)(b)) — you cannot have a social app without a profile and message delivery.',
+          'For safety work — screening content, acting on reports, enforcing blocks and suspensions, and keeping the service secure — our basis is legitimate interests (Art. 6(1)(f)) in protecting our users, together with our legal obligations as a hosting service under the EU Digital Services Act (Art. 6(1)(c)).',
+          'Push notifications rely on the permission you grant in iOS, and you can withdraw it at any time in Settings without losing anything else.',
+        ] },
+      { n: '04', id: 'sharing', title: 'Who else sees your data',
+        paras: [
+          'Other blee users see what you put on your profile, and the people you talk to see your messages. That is the product working as intended. Nobody outside blee gets your data to use for their own purposes.',
+          'We use a small number of processors who handle data strictly on our instructions:',
+        ],
+        hasList: true,
+        items: [
+          'Google Ireland / Google Cloud (Firebase) — authentication, database, file storage, server functions and crash reporting. Our data is hosted in the EU (europe-west8, Milan) with some scheduled jobs in europe-west1.',
+          'Apple — delivers push notifications and distributes the app.',
+          'Law enforcement or regulators, but only where we are legally required, and only the minimum. We report suspected child sexual abuse material and credible threats to life without waiting to be asked.',
+        ] },
+      { n: '05', id: 'transfers', title: 'Where your data lives',
+        paras: [
+          'Your profile, messages and media are stored on servers in the European Union. Some of our providers are US-headquartered, so a limited amount of processing may involve transfers outside the EEA. Those transfers rely on the European Commission’s Standard Contractual Clauses and, where applicable, the EU–US Data Privacy Framework.',
+        ] },
+      { n: '06', id: 'security', title: 'How we protect it',
+        paras: [
+          'Traffic between your phone and our servers is encrypted in transit, and stored data is encrypted at rest. Access to our production database is restricted, our security rules deny by default, and every request from the app is attested so scripts pretending to be blee are rejected.',
+          'No system is perfect. If a breach affects your personal data and creates a real risk to you, we will notify you and the Hellenic Data Protection Authority within 72 hours of becoming aware of it, as the GDPR requires.',
+        ] },
+      { n: '07', id: 'rights', title: 'Your rights',
+        paras: ['The GDPR gives you the following rights, and you can exercise any of them by writing to privacy@blee.app. We answer within one month.'],
+        hasList: true,
+        items: [
+          'Access — get a copy of the data we hold about you.',
+          'Rectification — correct anything wrong. Most of it you can edit yourself in the app.',
+          'Erasure — delete your account and its data. Profile → Delete account does this immediately, without needing to ask us.',
+          'Restriction and objection — tell us to stop a particular use, including any processing based on legitimate interests.',
+          'Portability — receive your data in a machine-readable format.',
+          'Complain — to the Hellenic Data Protection Authority, or to the supervisory authority in your own country.',
+        ] },
+      { n: '08', id: 'minors', title: 'Users under 16',
+        paras: [
+          'blee is 16+. We do not knowingly collect data from anyone younger, we do not direct the app at children, and there is a one-tap report for suspected underage accounts.',
+          'If we learn an account belongs to someone under 16 we delete the account and its data. Parents and guardians can write to support@blee.app and we will act on it.',
+        ] },
+      { n: '09', id: 'retention', title: 'Deleting your account',
+        paras: [
+          'Deleting from inside the app removes your profile, your messages, your uploaded media and your presence record. Encrypted backups may retain fragments for up to 30 days before they cycle out.',
+          'Two things survive on purpose: a record that a suspension exists, so a banned user cannot return with the same number, and moderation evidence tied to an open report. Both are kept to the minimum and for no longer than 12 months after the case closes.',
+        ] },
+      { n: '10', id: 'changes', title: 'Changes to this policy',
+        paras: [
+          'If we change how we use your data in a way that affects you, we will tell you in the app before it takes effect — not by quietly editing this page. The date at the top always reflects the current version.',
+        ] },
+    ];
+    return {
+      pledges: [
+        { emoji: '🚫', title: 'No ads, no trackers', body: 'No ad SDKs, no IDFA, no cross-app tracking. blee never shows the tracking prompt because it has nothing to ask for.' },
+        { emoji: '📍', title: 'No GPS', body: 'The globe places you by country, taken from your phone number — not by following you around.' },
+        { emoji: '🗑️', title: 'One-tap delete', body: 'Delete your account from inside the app. No email, no form, no waiting on us.' },
+      ],
+      sections: sections.map((s) => ({ ...s, hasTable: !!s.hasTable, hasList: !!s.hasList, rows: s.rows || [], items: s.items || [] })),
+      toc: sections.map((s) => ({ id: s.id, n: s.n, label: s.title })),
+    };
+  }
+}
+</script>
+</body>
+</html>

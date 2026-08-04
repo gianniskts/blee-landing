@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community Guidelines · blee</title>
+<meta name="description" content="blee only works if it feels safe to say hi to a stranger. These are the rules that protect it — short, blunt, and enforced.">
+<link rel="icon" href="assets/blee-icon-180.png">
+<link rel="apple-touch-icon" href="assets/blee-icon-180.png">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+  body { margin:0; background:#FAF9FC; color:#1A0B3E; font-family:Manrope,-apple-system,system-ui,sans-serif; -webkit-font-smoothing:antialiased; text-wrap:pretty; }
+  a { color:#7C3FD0; text-decoration:underline; text-underline-offset:2px; }
+  a:hover { color:#1A0B3E; }
+  ::selection { background:#FFD43B; color:#1A0B3E; }
+</style>
+</helmet>
+
+<nav style="position:sticky;top:0;z-index:60;background:rgba(250,249,252,.82);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(26,11,62,.1)">
+  <div style="max-width:1000px;margin:0 auto;padding:0 24px;height:68px;display:flex;align-items:center;gap:28px">
+    <a href="index.html" style="display:flex;align-items:center;gap:11px;color:#1A0B3E;text-decoration:none">
+      <img src="assets/blee-icon-180.png" alt="" style="width:32px;height:32px;border-radius:9px;display:block">
+      <span style="font-size:25px;font-weight:800;letter-spacing:-.05em;line-height:1">blee</span>
+    </a>
+    <div style="flex:1"></div>
+    <div style="display:flex;align-items:center;gap:22px">
+      <a href="terms.html" style="font-size:14px;font-weight:700;color:rgba(26,11,62,.55);text-decoration:none">terms</a>
+      <a href="privacy.html" style="font-size:14px;font-weight:700;color:rgba(26,11,62,.55);text-decoration:none">privacy</a>
+      <a href="guidelines.html" style="font-size:14px;font-weight:800;color:#1A0B3E;text-decoration:none">guidelines</a>
+    </div>
+  </div>
+</nav>
+
+<header style="background:#FFD43B;padding:80px 0 72px">
+  <div style="max-width:1000px;margin:0 auto;padding:0 24px">
+    <div style="font-size:11px;font-weight:800;letter-spacing:.18em;color:rgba(26,11,62,.6);margin-bottom:20px">COMMUNITY</div>
+    <h1 style="margin:0;font-size:clamp(2.4rem,5.4vw,4rem);font-weight:800;letter-spacing:-.05em;line-height:.96;color:#1A0B3E">Community Guidelines</h1>
+    <p style="margin:26px 0 0;max-width:56ch;font-size:20px;line-height:1.6;font-weight:600;color:rgba(26,11,62,.75)">blee only works if it feels safe to say hi to a stranger. That is the whole product. These are the rules that protect it — short, blunt, and enforced.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:26px;font-size:14px;font-weight:700;color:rgba(26,11,62,.55)">
+      <span>Last updated 4 August 2026</span><span>·</span><span>Part of our <a href="terms.html" style="color:#1A0B3E">Terms of Service</a></span>
+    </div>
+  </div>
+</header>
+
+<section style="max-width:1000px;margin:0 auto;padding:76px 24px 0">
+  <h2 style="margin:0 0 8px;font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800;letter-spacing:-.04em;line-height:1.05">The three that matter most</h2>
+  <p style="margin:0 0 36px;font-size:18px;line-height:1.6;font-weight:500;color:rgba(26,11,62,.65);max-width:56ch">Break one of these and the account is gone the same day — no warning, no second chance.</p>
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+    <sc-for list="{{ zeroTolerance }}" as="z" hint-placeholder-count="3">
+      <div style="border:2px solid #1A0B3E;border-radius:22px;padding:28px 26px;background:#fff">
+        <div style="display:inline-flex;align-items:center;gap:7px;background:#1A0B3E;color:#fff;font-size:9.5px;font-weight:800;letter-spacing:.12em;padding:6px 12px;border-radius:999px;margin-bottom:18px">INSTANT BAN</div>
+        <div style="font-size:21px;font-weight:800;letter-spacing:-.03em;line-height:1.15;color:#1A0B3E">{{ z.title }}</div>
+        <div style="font-size:15px;line-height:1.6;font-weight:500;color:rgba(26,11,62,.7);margin-top:12px">{{ z.body }}</div>
+      </div>
+    </sc-for>
+  </div>
+</section>
+
+<main style="max-width:1000px;margin:0 auto;padding:76px 24px 40px">
+  <h2 style="margin:0 0 40px;font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800;letter-spacing:-.04em;line-height:1.05">The rest of it</h2>
+  <div style="display:flex;flex-direction:column">
+    <sc-for list="{{ rules }}" as="r" hint-placeholder-count="8">
+      <div style="display:grid;grid-template-columns:52px 1fr;gap:24px;padding:32px 0;border-top:1px solid rgba(26,11,62,.13)">
+        <div style="font-size:32px;line-height:1">{{ r.emoji }}</div>
+        <div>
+          <h3 style="margin:0;font-size:24px;font-weight:800;letter-spacing:-.035em;line-height:1.15;color:#1A0B3E">{{ r.title }}</h3>
+          <p style="margin:12px 0 0;font-size:17px;line-height:1.7;font-weight:500;color:rgba(26,11,62,.8);max-width:64ch">{{ r.body }}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:9px;margin-top:16px">
+            <span style="display:flex;align-items:center;gap:7px;background:rgba(240,67,107,.1);color:#C4234A;font-size:13px;font-weight:800;padding:8px 14px;border-radius:999px">✕ {{ r.dont }}</span>
+            <span style="display:flex;align-items:center;gap:7px;background:rgba(54,201,140,.13);color:#1E8F60;font-size:13px;font-weight:800;padding:8px 14px;border-radius:999px">✓ {{ r.do }}</span>
+          </div>
+        </div>
+      </div>
+    </sc-for>
+    <div style="border-top:1px solid rgba(26,11,62,.13)"></div>
+  </div>
+</main>
+
+<section style="background:#1A0B3E;color:#fff;padding:88px 0">
+  <div style="max-width:1000px;margin:0 auto;padding:0 24px">
+    <div style="font-size:11px;font-weight:800;letter-spacing:.18em;color:#FFD43B;margin-bottom:20px">ENFORCEMENT</div>
+    <h2 style="margin:0;max-width:26ch;font-size:clamp(1.9rem,3.8vw,2.9rem);font-weight:800;letter-spacing:-.04em;line-height:1.02">What happens when someone reports you</h2>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:52px">
+      <sc-for list="{{ steps }}" as="s" hint-placeholder-count="4">
+        <div>
+          <div style="font-size:12px;font-weight:800;letter-spacing:.12em;color:#FFD43B;margin-bottom:14px">{{ s.n }}</div>
+          <div style="font-size:19px;font-weight:800;letter-spacing:-.03em;line-height:1.2;color:#fff">{{ s.title }}</div>
+          <div style="font-size:15px;line-height:1.6;font-weight:500;color:rgba(255,255,255,.66);margin-top:10px">{{ s.body }}</div>
+        </div>
+      </sc-for>
+    </div>
+    <p style="margin:48px 0 0;max-width:64ch;font-size:17px;line-height:1.7;font-weight:500;color:rgba(255,255,255,.72)">If we act against your account we tell you what we did and why, as the EU Digital Services Act requires. You can reply to that message to contest it, and a human will read it. If we got it wrong, we undo it.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px">
+      <a href="mailto:abuse@blee.app" style="background:#FFD43B;color:#1A0B3E;font-size:16px;font-weight:800;padding:15px 26px;border-radius:999px;text-decoration:none" style-hover="background:#FFE270;color:#1A0B3E">report something serious</a>
+      <a href="mailto:support@blee.app" style="border:1.5px solid rgba(255,255,255,.28);color:#fff;font-size:16px;font-weight:800;padding:14px 26px;border-radius:999px;text-decoration:none" style-hover="background:rgba(255,255,255,.1);color:#fff">appeal a decision</a>
+    </div>
+  </div>
+</section>
+
+<section style="max-width:1000px;margin:0 auto;padding:76px 24px">
+  <div style="border:1px solid rgba(26,11,62,.16);border-radius:22px;padding:40px 36px">
+    <div style="font-size:10.5px;font-weight:800;letter-spacing:.14em;color:rgba(26,11,62,.4);margin-bottom:14px">IF YOU ARE STRUGGLING</div>
+    <div style="font-size:24px;font-weight:800;letter-spacing:-.035em;margin-bottom:12px">Talk to someone who can actually help.</div>
+    <p style="margin:0;max-width:60ch;font-size:17px;line-height:1.7;font-weight:500;color:rgba(26,11,62,.75)">blee is not a crisis service and we are not equipped to be one. If you are thinking about hurting yourself, please contact your local emergency number, or find a helpline in your country through the International Association for Suicide Prevention at <a href="https://www.iasp.info/resources/Crisis_Centres/">iasp.info</a>. If you are worried about someone on blee, report the message — we take self-harm reports seriously and act on them the same day.</p>
+  </div>
+</section>
+
+<footer style="background:#0D0520;color:#fff;padding:56px 0 40px">
+  <div style="max-width:1000px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center">
+    <a href="index.html" style="display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none">
+      <img src="assets/blee-icon-180.png" alt="" style="width:30px;height:30px;border-radius:8px;display:block">
+      <span style="font-size:23px;font-weight:800;letter-spacing:-.05em">blee</span>
+    </a>
+    <div style="display:flex;flex-wrap:wrap;gap:20px">
+      <a href="terms.html" style="font-size:14px;font-weight:600;color:rgba(255,255,255,.68);text-decoration:none">terms</a>
+      <a href="privacy.html" style="font-size:14px;font-weight:600;color:rgba(255,255,255,.68);text-decoration:none">privacy</a>
+      <a href="guidelines.html" style="font-size:14px;font-weight:600;color:rgba(255,255,255,.68);text-decoration:none">guidelines</a>
+      <a href="mailto:support@blee.app" style="font-size:14px;font-weight:600;color:rgba(255,255,255,.68);text-decoration:none">support</a>
+    </div>
+    <div style="font-size:13px;font-weight:600;color:rgba(255,255,255,.4)">© 2026 blee · Unity Horizon Ltd</div>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      zeroTolerance: [
+        { title: 'Anything sexual involving a minor', body: 'Content, requests, grooming, or asking a minor for photos. We report it to the authorities and preserve the evidence. There is no context in which this is a misunderstanding.' },
+        { title: 'Threats of real-world violence', body: 'Threatening to hurt or kill someone, or telling anyone to. Credible threats to life go to law enforcement, not just to our moderation queue.' },
+        { title: 'Sexual content sent to anyone', body: 'Nudes, sexual propositions, unsolicited explicit talk. blee is a friend app used by 16-year-olds. Send that here and you are done.' },
+      ],
+      rules: [
+        { emoji: '💬', title: 'Be a person, not a bit',
+          body: 'Say hi like you would to someone standing next to you at a bus stop. Nobody owes you a reply, a photo, or their time — and if they stop answering, that is the answer. Pestering someone who went quiet is harassment, not persistence.',
+          dont: 'spamming “hello?? hello???”', do: 'ask something they can actually answer' },
+        { emoji: '🪪', title: 'Be yourself',
+          body: 'Real first name, real age, a photo or avatar that is actually you. Pretending to be someone else — a celebrity, another user, a different age, or blee staff — gets the account removed. Handles like @blee, @support and @admin are reserved.',
+          dont: 'catfishing or faking your age', do: 'a profile that matches who you are' },
+        { emoji: '🚫', title: 'No hate, no slurs, no punching down',
+          body: 'Attacking people for their race, ethnicity, nationality, religion, disability, gender, gender identity or sexual orientation is not an opinion we host. This includes “jokes”, coded language and edgy usernames.',
+          dont: 'slurs, dogwhistles, hate symbols', do: 'disagree without dehumanising' },
+        { emoji: '🔐', title: 'Other people’s privacy is not yours to spend',
+          body: 'Do not screenshot a conversation and post it elsewhere. Do not share anyone’s number, address, school, workplace, socials or photos without their permission. What happens in a blee chat stays in it.',
+          dont: 'leaking screenshots or personal info', do: 'ask before you share anything of theirs' },
+        { emoji: '💸', title: 'Nobody is here to be sold to',
+          body: 'No advertising, no promo codes, no crypto, no “DM me for a collab”, no driving people to another app, and never asking anyone for money. Romance and investment scams are the most common reason accounts get banned on apps like this — we watch for them.',
+          dont: 'promos, links, money requests', do: 'talk to people because you want to' },
+        { emoji: '💔', title: 'This is not a dating app',
+          body: 'blee exists to make friends. Do not use it to date, hook up, or find a partner, and do not treat someone’s profile as availability. If you are looking for romance, there are a hundred apps for that — this is not one of them.',
+          dont: 'flirting with people who did not invite it', do: 'making an actual friend' },
+        { emoji: '🩹', title: 'Graphic and self-harm content',
+          body: 'Do not send violent or gory imagery, and do not glorify, encourage or give instructions for self-harm, eating disorders or suicide. Talking honestly about your own mental health is fine and welcome — pushing someone toward harm is not.',
+          dont: 'gore, pro-self-harm content', do: 'check in on someone who seems off' },
+        { emoji: '🤖', title: 'Play it straight with the app',
+          body: 'One account per person. No bots, no automation, no scraping the globe, no scripts hitting our servers, and no trying to break the app for other people. Ban evasion with a new number counts as the same offence, continued.',
+          dont: 'bots, scrapers, alt accounts', do: 'report a bug instead of exploiting it' },
+      ],
+      steps: [
+        { n: '01', title: 'You get blocked immediately', body: 'The moment someone blocks you, you vanish from each other everywhere — the globe, chats, requests. That is enforced on our servers and it is instant.' },
+        { n: '02', title: 'The report reaches a queue', body: 'Reports carry evidence: the message, the profile, the context. Automated triage sorts by severity, and the queue is reviewed within 24 hours.' },
+        { n: '03', title: 'A human decides', body: 'Depending on what happened: nothing, content removed, features restricted, account suspended, or account deleted. Severity and history both count.' },
+        { n: '04', title: 'You are told why', body: 'You get a statement of reasons naming what was found and what we did — including whether it was flagged automatically — and how to contest it.' },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>

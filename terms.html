@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Service · blee</title>
+<meta name="description" content="The contract between you and Unity Horizon Ltd, the company that makes blee. Written to be read, not to hide things.">
+<link rel="icon" href="assets/blee-icon-180.png">
+<link rel="apple-touch-icon" href="assets/blee-icon-180.png">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+  body { margin:0; background:#FAF9FC; color:#1A0B3E; font-family:Manrope,-apple-system,system-ui,sans-serif; -webkit-font-smoothing:antialiased; text-wrap:pretty; }
+  a { color:#7C3FD0; text-decoration:underline; text-underline-offset:2px; }
+  a:hover { color:#1A0B3E; }
+  ::selection { background:#FFD43B; color:#1A0B3E; }
+</style>
+</helmet>
+
+<nav style="position:sticky;top:0;z-index:60;background:rgba(250,249,252,.82);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(26,11,62,.1)">
+  <div style="max-width:1000px;margin:0 auto;padding:0 24px;height:68px;display:flex;align-items:center;gap:28px">
+    <a href="index.html" style="display:flex;align-items:center;gap:11px;color:#1A0B3E;text-decoration:none">
+      <img src="assets/blee-icon-180.png" alt="" style="width:32px;height:32px;border-radius:9px;display:block">
+      <span style="font-size:25px;font-weight:800;letter-spacing:-.05em;line-height:1">blee</span>
+    </a>
+    <div style="flex:1"></div>
+    <div style="display:flex;align-items:center;gap:22px">
+      <a href="terms.html" style="font-size:14px;font-weight:800;color:#1A0B3E;text-decoration:none">terms</a>
+      <a href="privacy.html" style="font-size:14px;font-weight:700;color:rgba(26,11,62,.55);text-decoration:none">privacy</a>
+      <a href="guidelines.html" style="font-size:14px;font-weight:700;color:rgba(26,11,62,.55);text-decoration:none">guidelines</a>
+    </div>
+  </div>
+</nav>
+
+<div style="background:#1A0B3E;color:#fff;padding:14px 24px;text-align:center;font-size:13px;font-weight:700">
+  ⚠︎ Draft for legal review — not yet binding. Have a Greek/EU-qualified lawyer approve before launch.
+</div>
+
+<header style="max-width:1000px;margin:0 auto;padding:76px 24px 0">
+  <div style="font-size:11px;font-weight:800;letter-spacing:.18em;color:#7C3FD0;margin-bottom:20px">LEGAL</div>
+  <h1 style="margin:0;font-size:clamp(2.4rem,5.4vw,4rem);font-weight:800;letter-spacing:-.05em;line-height:.96">Terms of Service</h1>
+  <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:22px;font-size:14px;font-weight:700;color:rgba(26,11,62,.5)">
+    <span>Last updated 4 August 2026</span><span>·</span><span>Effective on launch day</span><span>·</span><span>Unity Horizon Ltd</span>
+  </div>
+  <p style="margin:28px 0 0;max-width:60ch;font-size:19px;line-height:1.65;font-weight:500;color:rgba(26,11,62,.72)">These terms are a contract between you and Unity Horizon Ltd, the company that makes blee. They are written to be read, not to hide things. If a section matters more than the others, it is section 4 — what gets you removed.</p>
+</header>
+
+<main style="max-width:1000px;margin:0 auto;padding:0 24px 40px;display:grid;grid-template-columns:230px 1fr;gap:56px;align-items:start;margin-top:64px">
+  <aside style="position:sticky;top:100px">
+    <div style="font-size:10.5px;font-weight:800;letter-spacing:.14em;color:rgba(26,11,62,.4);margin-bottom:14px">CONTENTS</div>
+    <nav style="display:flex;flex-direction:column;gap:9px">
+      <sc-for list="{{ toc }}" as="t" hint-placeholder-count="11">
+        <a href="#{{ t.id }}" style="font-size:14px;font-weight:700;color:rgba(26,11,62,.6);text-decoration:none">{{ t.n }} {{ t.label }}</a>
+      </sc-for>
+    </nav>
+  </aside>
+
+  <article style="max-width:68ch">
+    <sc-for list="{{ sections }}" as="s" hint-placeholder-count="11">
+      <section id="{{ s.id }}" style="padding-bottom:44px;border-bottom:1px solid rgba(26,11,62,.1);margin-bottom:44px">
+        <div style="display:flex;align-items:baseline;gap:14px;margin-bottom:16px">
+          <span style="font-size:13px;font-weight:800;letter-spacing:.1em;color:#FFC400">{{ s.n }}</span>
+          <h2 style="margin:0;font-size:clamp(1.5rem,2.6vw,2rem);font-weight:800;letter-spacing:-.035em;line-height:1.1">{{ s.title }}</h2>
+        </div>
+        <sc-for list="{{ s.paras }}" as="p" hint-placeholder-count="2">
+          <p style="margin:0 0 16px;font-size:17px;line-height:1.72;font-weight:500;color:rgba(26,11,62,.82)">{{ p }}</p>
+        </sc-for>
+        <sc-if value="{{ s.hasList }}">
+          <ul style="margin:8px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:11px">
+            <sc-for list="{{ s.items }}" as="li" hint-placeholder-count="4">
+              <li style="display:flex;gap:12px;font-size:17px;line-height:1.6;font-weight:500;color:rgba(26,11,62,.82)">
+                <span style="color:#FFC400;font-weight:800;flex-shrink:0">◆</span>
+                <span>{{ li }}</span>
+              </li>
+            </sc-for>
+          </ul>
+        </sc-if>
+      </section>
+    </sc-for>
+
+    <div style="border:1px solid rgba(26,11,62,.16);border-radius:22px;padding:36px 34px">
+      <div style="font-size:10.5px;font-weight:800;letter-spacing:.14em;color:rgba(26,11,62,.4);margin-bottom:14px">QUESTIONS ABOUT THESE TERMS</div>
+      <div style="font-size:22px;font-weight:800;letter-spacing:-.03em;margin-bottom:10px">Write to a human.</div>
+      <p style="margin:0 0 18px;font-size:16px;line-height:1.6;font-weight:500;color:rgba(26,11,62,.7)">Unity Horizon Ltd · Γ.Ε.ΜΗ. 183195803000 · Greece. We answer support mail within two business days.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <a href="mailto:support@blee.app" style="background:#FFD43B;color:#1A0B3E;font-size:15px;font-weight:800;padding:13px 22px;border-radius:999px;text-decoration:none" style-hover="background:#FFE270;color:#1A0B3E">support@blee.app</a>
+        <a href="mailto:dsa@blee.app" style="border:1.5px solid rgba(26,11,62,.2);color:#1A0B3E;font-size:15px;font-weight:800;padding:12px 22px;border-radius:999px;text-decoration:none" style-hover="background:rgba(26,11,62,.06);color:#1A0B3E">DSA contact point</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer style="background:#0D0520;color:#fff;padding:56px 0 40px;margin-top:40px">
+  <div style="max-width:1000px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center">
+    <a href="index.html" style="display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none">
+      <img src="assets/blee-icon-180.png" alt="" style="width:30px;height:30px;border-radius:8px;display:block">
+      <span style="font-size:23px;font-weight:800;letter-spacing:-.05em">blee</span>
+    </a>
+    <div style="display:flex;flex-wrap:wrap;gap:20px">
+      <a href="terms.html" style="font-size:14px;font-weight:600;color:rgba(255,255,255,.68);text-decoration:none">terms</a>
+      <a href="privacy.html" style="font-size:14px;font-weight:600;color:rgba(255,255,255,.68);text-decoration:none">privacy</a>
+      <a href="guidelines.html" style="font-size:14px;font-weight:600;color:rgba(255,255,255,.68);text-decoration:none">guidelines</a>
+      <a href="mailto:support@blee.app" style="font-size:14px;font-weight:600;color:rgba(255,255,255,.68);text-decoration:none">support</a>
+    </div>
+    <div style="font-size:13px;font-weight:600;color:rgba(255,255,255,.4)">© 2026 blee · Unity Horizon Ltd</div>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  renderVals() {
+    const sections = [
+      { n: '01', id: 'who', title: 'Who we are, and what blee is',
+        paras: [
+          'blee is an iPhone app operated by Unity Horizon Ltd (Γ.Ε.ΜΗ. 183195803000), a company registered in Greece. Throughout these terms, “we”, “us” and “blee” mean that company; “you” means the person using the app.',
+          'blee helps you meet and talk to new people who are online at the same time as you. It is a service for making friends. It is not a dating service, not a random-stranger chat service, and not a place to find romantic or sexual partners.',
+        ] },
+      { n: '02', id: 'age', title: 'You must be 16 or older',
+        paras: [
+          'blee is rated 16+ and you may not create an account if you are younger, even with a parent’s permission. We ask for your date of birth when you sign up and we act on reports that a user is underage.',
+          'If we learn that an account belongs to someone under 16, we delete it and the data attached to it. If you believe a child has an account, tell us at support@blee.app and we will act.',
+        ] },
+      { n: '03', id: 'account', title: 'Your account',
+        paras: [
+          'Signing up requires a working mobile phone number, which we verify by SMS. One person, one number, one account. You are responsible for what happens on your account, so keep access to that number secure.',
+          'You agree to give us accurate information — your real first name or the name people call you, your real date of birth, and a profile photo or avatar that represents you. Impersonating another person, a brand, or blee itself is not allowed.',
+        ],
+        hasList: false, items: [] },
+      { n: '04', id: 'rules', title: 'What gets you removed',
+        paras: [
+          'Our Community Guidelines are part of these terms and describe the behaviour we expect in full. In short, you may not use blee to do any of the following:',
+        ],
+        hasList: true,
+        items: [
+          'Harass, threaten, stalk, bully or intimidate anyone.',
+          'Send sexual content, solicit it, or sexualise anyone — and never anything involving a minor. Child sexual abuse material is reported to the authorities immediately and without exception.',
+          'Post hate speech or attack people for who they are: race, ethnicity, nationality, religion, disability, gender, gender identity or sexual orientation.',
+          'Share someone else’s private information, photos or messages without their consent.',
+          'Advertise, spam, sell anything, promote another service, run a scam, or ask people for money.',
+          'Share violent, graphic or self-harm content, or encourage anyone to hurt themselves.',
+          'Automate, scrape, reverse-engineer, or interfere with the app, our servers, or other people’s use of it.',
+          'Use blee to date, hook up, or find romantic partners.',
+        ] },
+      { n: '05', id: 'content', title: 'Your content, and what we do with it',
+        paras: [
+          'What you write and upload stays yours. You give us the limited permission we need to run the service — to store your profile, deliver your messages to the person you sent them to, and show your avatar to people who can see you. Nothing more. We do not use your content in advertising and we do not sell it.',
+          'Because blee hosts what people post, we screen it. Message text, bios, display names and avatars are checked automatically before they are delivered, and images sent in chat pass through automated safety review. Content that breaks the rules is blocked, and serious cases go to a human moderator.',
+        ] },
+      { n: '06', id: 'moderation', title: 'Reports, moderation and appeals',
+        paras: [
+          'You can report or block any user from their profile, from a chat request, or from an individual message. Blocks take effect on our servers and are mutual — you and that person stop being visible to each other everywhere in the app.',
+          'Reports enter a moderation queue that we triage within 24 hours. Depending on what we find we may do nothing, remove content, restrict features, suspend the account, or delete it permanently. When we act against your account or your content we tell you what we did and why, and you can reply to that message to contest it. Write to support@blee.app if you believe we got it wrong.',
+        ] },
+      { n: '07', id: 'availability', title: 'The service will change',
+        paras: [
+          'blee is a young product. We add features, remove features, and occasionally break things. We may change or discontinue any part of the app, and we may suspend it for maintenance. We will not charge you for something and then take it away without telling you.',
+          'blee depends on the internet, on Apple, and on infrastructure we do not control. We do not promise it will always be available or that messages will always arrive instantly.',
+        ] },
+      { n: '08', id: 'money', title: 'Price',
+        paras: [
+          'blee is free. There are no ads, no subscriptions and no in-app purchases today. If that ever changes, we will tell you before it affects you, and nothing you already have will be taken away and sold back to you.',
+        ] },
+      { n: '09', id: 'ending', title: 'Ending it',
+        paras: [
+          'You can delete your account at any time from inside the app, under Profile. Deletion removes your profile, your messages and your uploaded media from our systems. Some records may persist briefly in backups, and we keep the minimum needed to enforce a suspension or comply with the law.',
+          'We may suspend or terminate your account if you break these terms, if we are legally required to, or if keeping it would put other people at risk. Where we can, we tell you why.',
+        ] },
+      { n: '10', id: 'liability', title: 'Limits, in plain words',
+        paras: [
+          'blee is provided as it is. We do not vet the people on it beyond phone verification and moderation, and we cannot promise anyone is who they say they are. Use judgement: do not send money, do not share your address, and be careful about meeting anyone in person.',
+          'To the extent the law allows, we are not liable for indirect or consequential loss, or for what other users do. Nothing here limits liability that cannot be limited under Greek or EU law — including your statutory consumer rights.',
+        ] },
+      { n: '11', id: 'law', title: 'Law, disputes and changes to these terms',
+        paras: [
+          'These terms are governed by Greek law, and the courts of Greece have jurisdiction. If you are a consumer in the EU, you may also bring a claim in the courts where you live, and nothing here removes that right.',
+          'When we change these terms materially we will notify you in the app before the change takes effect. Continuing to use blee after that means you accept the new version. Our contact point for the EU Digital Services Act, and for authorities, is dsa@blee.app.',
+        ] },
+    ];
+    return {
+      sections: sections.map((s) => ({ ...s, hasList: !!s.hasList, items: s.items || [] })),
+      toc: sections.map((s) => ({ id: s.id, n: s.n, label: s.title })),
+    };
+  }
+}
+</script>
+</body>
+</html>
