@@ -1,0 +1,29 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      ".firebase/**",
+      ".git",
+      ".git/**",
+      ".gitignore",
+      ".nojekyll",
+      "README.md",
+      "**/node_modules/**"
+    ],
+    "predeploy": "if grep -l APP_APPLE_ID index.html invite.html; then echo 'Put the App Store ID in the files above first. See README.md.'; exit 1; fi",
+    "appAssociation": "NONE",
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "rewrites": [
+      { "source": "/i/**", "destination": "/invite.html" }
+    ],
+    "headers": [
+      {
+        "source": "/.well-known/apple-app-site-association",
+        "headers": [{ "key": "Content-Type", "value": "application/json" }]
+      }
+    ]
+  }
+}

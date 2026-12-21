@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["UMBWZJN7P5.com.Blee"],
+        "components": [{ "/": "/i/*", "comment": "Invite links open the app." }]
+      }
+    ]
+  }
+}
