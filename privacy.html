@@ -206,6 +206,16 @@
           <span>Tells us the app broke, roughly where, and the last few things you did before it happened, so we can fix it.</span>
           <span>90 days</span>
         </div>
+        <div class="tr">
+          <span>Usage stats</span>
+          <span>Only if you allow them on the first screen: which screens you open and what you tap, so we can see what works. Never your messages or photos, nothing for ads, and you can turn them off in Privacy &amp; safety.</span>
+          <span>14 months, in Google Analytics</span>
+        </div>
+        <div class="tr">
+          <span>Where you came from</span>
+          <span>If an Apple Search Ads ad brought you to blee, Apple tells us which campaign, so we know which ads are worth paying for.</span>
+          <span>Until you delete your account</span>
+        </div>
       </div>
     </section>
 
@@ -217,7 +227,8 @@
         <li><span>Your contacts or address book.</span></li>
         <li><span>Your advertising identifier (IDFA). We do not track you across apps or websites, so blee never shows the App Tracking Transparency prompt.</span></li>
         <li><span>Your payment details. Blee+ is billed by Apple; we only learn that you have it, and until when.</span></li>
-        <li><span>Anything from third-party analytics or ad networks, because there are none in the app.</span></li>
+        <li><span>Usage stats, unless you allow them. Even then, never your messages or photos.</span></li>
+        <li><span>Anything for ad networks. If an ad brought you to blee, Apple tells that network how far you got (signed up, made a friend, came back, bought Blee+) as a number with nothing that identifies you.</span></li>
       </ul>
     </section>
 
@@ -226,6 +237,7 @@
       <p>Under the GDPR we need a lawful reason for each use of your data. For running your account, showing your profile, delivering your messages, Blee+ and invite rewards, that reason is performance of our contract with you (Art. 6(1)(b)) — you cannot have a social app without a profile and message delivery.</p>
       <p>The selfie check processes biometric data, which the GDPR treats as a special category. We do it only with your explicit consent (Art. 9(2)(a)): the app tells you what happens to the selfie before you take it, and you start the check yourself.</p>
       <p>For safety work — checking photos, screening content, acting on reports, enforcing blocks and suspensions, and keeping the service secure — our basis is legitimate interests (Art. 6(1)(f)) in protecting our users, together with our legal obligations as a hosting service under the EU Digital Services Act (Art. 6(1)(c)).</p>
+      <p>Usage stats rely on your consent (Art. 6(1)(a)), asked on the first screen. Turning them off in Privacy &amp; safety stops them and clears this phone’s analytics ID. Knowing which ads bring people in is in our legitimate interests (Art. 6(1)(f)): it tells us which ads are worth paying for, without identifying anyone to the advertiser.</p>
       <p>Push notifications rely on the permission you grant in iOS, and you can withdraw it at any time in Settings without losing anything else.</p>
     </section>
 
@@ -234,10 +246,10 @@
       <p>Other blee users see what you put on your profile, your photos once you have both chosen to reveal them, and the messages you send them. That is the product working as intended. Nobody outside blee gets your data to use for their own purposes.</p>
       <p>We use a small number of processors who handle data strictly on our instructions:</p>
       <ul>
-        <li><span>Google Ireland / Google Cloud (Firebase) — sign-in, database, file storage, server functions, live typing and crash reporting. Our data is hosted in the EU (europe-west8, Milan), with live typing and some scheduled jobs in europe-west1 (Belgium). Google Cloud Vision also screens each profile photo and chat image for nudity and violence.</span></li>
+        <li><span>Google Ireland / Google Cloud (Firebase) — sign-in, database, file storage, server functions, live typing and crash reporting. Our data is hosted in the EU (europe-west8, Milan), with live typing and some scheduled jobs in europe-west1 (Belgium). Google Cloud Vision also screens each profile photo and chat image for nudity and violence, and Google Analytics for Firebase counts usage stats, only if you allow them, with no advertising identifiers.</span></li>
         <li><span>Anthropic (Claude) — checks each profile photo: that a face is visible, that you are the only person in it, that you look like an adult and that nothing explicit is shown. It also describes your look for your avatar, and when two people both say hi, it writes each of them a suggested first line from their first names, city or country, song and interests. Anthropic does not use this data to train its models.</span></li>
         <li><span>Amazon Web Services (Rekognition, Frankfurt) — compares your selfie with your photos and estimates your age. The selfie is deleted straight after the check, and Amazon may not use it to improve its own services.</span></li>
-        <li><span>Apple — Sign in with Apple, push notifications, Blee+ purchases, and distributing the app.</span></li>
+        <li><span>Apple — Sign in with Apple, push notifications, Blee+ purchases, telling us which Apple Search Ads campaign brought you, telling other ad networks how far an install got (SKAdNetwork and AdAttributionKit), and distributing the app.</span></li>
         <li><span>Law enforcement or regulators, but only where we are legally required, and only the minimum. We report suspected child sexual abuse material and credible threats to life without waiting to be asked.</span></li>
       </ul>
     </section>
@@ -276,7 +288,7 @@
     <section id="retention">
       <div class="sh"><span>09</span><h2>Deleting your account</h2></div>
       <p>Deleting from inside the app removes your profile, your photos, your messages, your uploaded media and your presence record. Encrypted backups may retain fragments for up to 30 days before they cycle out.</p>
-      <p>A few things survive on purpose: a record that a suspension exists, so a banned user cannot return with the same number; moderation evidence tied to an open report; and the one-way hash that pays each person’s invite reward only once. Suspension records and evidence are kept for no longer than 12 months after the case closes.</p>
+      <p>A few things survive on purpose: a record that a suspension exists, so a banned user cannot return with the same number; moderation evidence tied to an open report; and the one-way hash that pays each person’s invite reward only once. Suspension records and evidence are kept for no longer than 12 months after the case closes. Usage stats already sent stay in Google Analytics, under an ID rather than your name, until they expire after 14 months.</p>
       <p>Deleting your account does not cancel Blee+, because Apple manages the subscription: cancel it in your iPhone’s Settings, under your name, then Subscriptions.</p>
     </section>
 
