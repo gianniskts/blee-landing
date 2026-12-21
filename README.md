@@ -2,7 +2,7 @@
 
 Marketing site, legal pages, help and invite links for [blee](https://bleeapp.com) — meet the world, make real ones.
 
-Static site, no build step. The landing and legal pages are Claude Design components (`<x-dc>`) rendered client-side by `support.js`; the help, invite and 404 pages are plain HTML.
+Static site, no build step. Every page is plain HTML with its styles in a `<style>` block; the landing and invite pages add a small inline script. Manrope is served from `assets/`, so no page loads anything from another site.
 
 | Page | File | URL |
 |---|---|---|
