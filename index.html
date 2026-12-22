@@ -76,7 +76,8 @@
   .phone.big { max-width: 370px; height: 716px; border-radius: 54px; padding: 11px; box-shadow: 0 60px 120px rgba(0,0,0,.78), 0 0 0 1px rgba(255,255,255,.34), 0 0 0 6px rgba(10,6,18,.5), 0 0 90px rgba(0,0,0,.6); }
   .big .screen { border-radius: 44px; background: linear-gradient(180deg, #3A2472 0%, #2A1558 40%, #1B0D3A 75%, #150A30 100%); }
   .big .island { top: 12px; width: 104px; height: 31px; }
-  .globe { flex: 1; width: 100%; display: block; touch-action: none; cursor: grab; }
+  /* Sideways drags spin the globe; up and down still scroll the page on touch screens. */
+  .globe { flex: 1; width: 100%; display: block; touch-action: pan-y; cursor: grab; }
   .chat { flex: 1; display: flex; flex-direction: column; gap: 9px; padding: 16px 14px; overflow: hidden; }
   .chat p { margin: 0; align-self: flex-start; max-width: 80%; font-size: 14px; font-weight: 600; line-height: 1.4; padding: 10px 14px; border-radius: 16px 16px 16px 5px; background: #fff; color: #1A0B3E; }
   .chat p.me { align-self: flex-end; border-radius: 16px 16px 5px 16px; background: #FFD43B; }
@@ -169,6 +170,33 @@
   .col a { font-size: 15px; font-weight: 600; color: rgba(255,255,255,.68); }
   .base { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; margin-top: 56px; padding-top: 26px; border-top: 1px solid rgba(255,255,255,.08); }
   .base small { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.4); }
+
+  @media (max-width: 720px) {
+    .bar .wrap { gap: 16px; }
+    a.brand { min-height: 44px; }
+    .tabs a:not(.get) { display: none; }
+    .tabs a.get { padding: 13px 20px; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 48px; padding: 56px 24px 72px; }
+    /* The phone drawings shrink as a whole, so their screens keep the designed proportions. */
+    .phone.big { zoom: .8; }
+    .why, .how, .safety, .faq { padding: 80px 0; }
+    .loops { padding-bottom: 80px; }
+    .cards, .safety .split { grid-template-columns: 1fr; }
+    .why .cards { margin-top: 40px; }
+    .steps { grid-template-columns: 1fr; gap: 56px; margin-top: 48px; }
+    .safety .split { gap: 40px; }
+    .end { padding: 96px 0; }
+    a.store { gap: 10px; padding: 18px 24px; font-size: 16px; }
+    .cols { grid-template-columns: 1fr 1fr; gap: 32px 16px; }
+    .cols > :first-child, .cols > :last-child { grid-column: 1 / -1; }
+    .col { gap: 0; }
+    .col a { padding: 12px 0; line-height: 20px; }
+  }
+  @media (max-width: 359px) {
+    .phone { zoom: .94; }
+    .phone.big { zoom: .72; }
+    a.store { padding: 18px 20px; font-size: 15px; }
+  }
 </style>
 </head>
 <body>

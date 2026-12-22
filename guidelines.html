@@ -79,6 +79,20 @@
   .links { display: flex; flex-wrap: wrap; gap: 20px; }
   .links a { font-size: 14px; font-weight: 600; color: rgba(255,255,255,.68); text-decoration: none; }
   footer small { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.4); }
+  @media (max-width: 720px) {
+    a.brand { min-height: 44px; }
+    .tabs { display: none; }
+    header { padding: 56px 0 48px; }
+    .zero { padding-top: 56px; }
+    .bans { grid-template-columns: 1fr; }
+    main { padding-top: 56px; }
+    .rule { grid-template-columns: 1fr; gap: 12px; }
+    .enforce { padding: 64px 0; }
+    .steps { grid-template-columns: 1fr; gap: 28px; margin-top: 36px; }
+    .help { padding: 56px 24px; }
+    .card { padding: 28px 22px; }
+    .links a { padding: 12px 0; line-height: 20px; }
+  }
 </style>
 </head>
 <body>
