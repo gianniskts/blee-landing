@@ -50,7 +50,12 @@
   footer .links a { font-size: 14px; font-weight: 600; color: rgba(255,255,255,.68); text-decoration: none; }
   footer .links a:hover { color: #fff; }
   footer small { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.4); }
-  @media (max-width: 720px) { .contacts { grid-template-columns: 1fr; } nav a.tab { display: none; } }
+  @media (max-width: 720px) {
+    .contacts { grid-template-columns: 1fr; }
+    nav a.tab { display: none; }
+    .brand { min-height: 44px; }
+    footer .links a { padding: 12px 0; line-height: 20px; }
+  }
 </style>
 </head>
 <body>
