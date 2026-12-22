@@ -16,6 +16,12 @@ Static site, no build step. Every page is plain HTML with its styles in a `<styl
 
 Link previews use `assets/share-card.jpg` (landing) and `assets/invite-card.jpg` (invites), 1200×630.
 
+## App screens
+
+The phones on the landing page show the app itself: `assets/home.webp`, `card.webp` and `chat.webp` are screenshots from an iPhone 17 Pro simulator in demo mode, so the people in them are made up. None of them shows how many people are online: every number on the site has to be real.
+
+`index.html` draws a live globe over the one in `home.webp`. Its faces come from `assets/faces.webp`, 28 in a row, 96 px each, in the order of `PEOPLE` in the script. After retaking `home.webp`, check that the live globe still sits exactly over the old one (`.globe` in the styles, `WIDTH` to `R` in the script).
+
 ## Hosting
 
 Firebase Hosting, in the app's Firebase project (`blee-7a7bf`), configured in `firebase.json`:
