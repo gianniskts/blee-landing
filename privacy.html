@@ -203,7 +203,7 @@
         </div>
         <div class="tr">
           <span>Messages &amp; chat media</span>
-          <span>Delivered to the person you sent them to, and stored so the conversation is still there tomorrow.</span>
+          <span>Delivered to the person you sent them to, checked for what our rules forbid, and stored so the conversation is still there tomorrow.</span>
           <span>Until you or the other person deletes their account. Letting someone go, or blocking them, closes the chat but does not erase it</span>
         </div>
         <div class="tr">
@@ -239,7 +239,7 @@
         <div class="tr">
           <span>Reports &amp; blocks</span>
           <span>Keeps people who broke the rules away from the people who reported them, and lets us act on repeat offenders.</span>
-          <span>Reports: up to 12 months after the case closes. Blocks: until you undo them or delete your account</span>
+          <span>Reports, with the words or voice note they are about: up to 12 months after the case closes. Blocks: until you undo them or delete your account</span>
         </div>
         <div class="tr">
           <span>Crash reports</span>
@@ -277,6 +277,7 @@
       <p>Under the GDPR we need a lawful reason for each use of your data. For running your account, showing your profile, delivering your messages, Blee+ and invite rewards, that reason is performance of our contract with you (Art. 6(1)(b)) — you cannot have a social app without a profile and message delivery.</p>
       <p>The selfie check processes biometric data, which the GDPR treats as a special category. We do it only with your explicit consent (Art. 9(2)(a)): the app tells you what happens to the selfie before you take it, and you start the check yourself. Comparing a photo you add later with one you already had is part of the same check.</p>
       <p>For safety work — checking photos, screening content, acting on reports, enforcing blocks and suspensions, and keeping the service secure — our basis is legitimate interests (Art. 6(1)(f)) in protecting our users, together with our legal obligations as a hosting service under the EU Digital Services Act (<span class="cite">Art. 6(1)(c)</span>).</p>
+      <p>Some of that work is done by AI from Anthropic, Google and Amazon. Before you add your first photo, the app tells you what each of them gets and asks for your permission, and their AI sees nothing of yours before you give it. The checks are the same for everyone, so you cannot use blee without them: to take your permission back, delete your account.</p>
       <p>Usage stats rely on your consent (Art. 6(1)(a)), asked on the first screen. Turning them off in Privacy &amp; safety stops them and clears this phone’s analytics ID. Knowing which ads bring people in is in our legitimate interests (Art. 6(1)(f)): it tells us which ads are worth paying for, without identifying anyone to the advertiser.</p>
       <p>Push notifications rely on the permission you grant in iOS, and you can withdraw it at any time in Settings without losing anything else.</p>
     </section>
@@ -286,7 +287,7 @@
       <p>Other blee users see what you put on your profile, your photos once you have both chosen to reveal them, and the messages you send them. That is the product working as intended. Nobody outside blee gets your data to use for their own purposes.</p>
       <p>We use a small number of processors who handle data strictly on our instructions:</p>
       <ul>
-        <li><span>Google Ireland / Google Cloud (Firebase) — sign-in, database, file storage, server functions, live typing and crash reporting. Our data is hosted in the EU (europe-west8, Milan), with live typing and some scheduled jobs in europe-west1 (Belgium). Google Cloud Vision also screens each profile photo and chat image for nudity and violence, and Google Analytics for Firebase counts usage stats, only if you allow them, with no advertising identifiers.</span></li>
+        <li><span>Google Ireland / Google Cloud (Firebase) — sign-in, database, file storage, server functions, live typing and crash reporting. Our data is hosted in the EU (europe-west8, Milan), with live typing and some scheduled jobs in europe-west1 (Belgium). Google Cloud Vision also screens each profile photo and chat image for nudity and violence. Gemini, Google’s AI, listens to voice notes and reads messages, answers and profiles that are not in plain English, to find what our rules forbid. It does that in the EU, and Google does not train its models on any of it. If Google’s own systems suspect abuse, it may keep what was checked for up to 90 days, and a person there may look at it. Google Analytics for Firebase counts usage stats, only if you allow them, with no advertising identifiers.</span></li>
         <li><span>Anthropic (Claude) — checks each profile photo: that a face is visible, that you are the only person in it, that you look like an adult and that nothing explicit is shown. It also describes your look for your avatar, and when two people both say hi, it writes each of them a suggested first line from their first names, city or country, song and interests. Anthropic does not use this data to train its models.</span></li>
         <li><span>Amazon Web Services (Rekognition, Frankfurt) — compares your selfie with your photos and estimates your age, and compares a photo you add later with one you already had. The selfie is deleted straight after the check, and Amazon may not use it to improve its own services.</span></li>
         <li><span>Apple — Sign in with Apple, push notifications, Blee+ purchases, telling us which Apple Search Ads campaign brought you, telling other ad networks how far an install got (SKAdNetwork and AdAttributionKit), and distributing the app.</span></li>
@@ -334,7 +335,7 @@
 
     <section id="automated">
       <div class="sh"><span>10</span><h2>Automated checks, and asking a person</h2></div>
-      <p>Some decisions are made by software first: whether a photo can go on your profile, whether your selfie matches your photos, and whether a message, a picture or a name is hidden. In a few clear cases software also pauses an account: when several people report it, when someone reports it as under 18, when its date of birth is changed to one under 18, or when what it writes clearly sexualises a minor. A person reviews every one of those pauses. When a check stops you, we tell you what happened and why, and you can ask a person to look again by writing to appeals@bleeapp.com. If the selfie check cannot tell that you are over 18, a person always makes the final call.</p>
+      <p>Some decisions are made by software first: whether a photo can go on your profile, whether your selfie matches your photos, and whether a message, a voice note, a picture or a name is hidden. In a few clear cases software also pauses an account: when several people report it, when someone reports it as under 18, when its date of birth is changed to one under 18, or when what it writes clearly sexualises a minor. A person reviews every one of those pauses. When a check stops you, we tell you what happened and why, and you can ask a person to look again by writing to appeals@bleeapp.com. If the selfie check cannot tell that you are over 18, a person always makes the final call.</p>
     </section>
 
     <section id="changes">
