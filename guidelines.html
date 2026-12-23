@@ -71,7 +71,13 @@
   .card { border: 1px solid rgba(26,11,62,.16); border-radius: 22px; padding: 40px 36px; }
   .label { font-size: 10.5px; font-weight: 800; letter-spacing: .14em; color: rgba(26,11,62,.4); margin-bottom: 14px; }
   .card b { display: block; font-size: 24px; font-weight: 800; letter-spacing: -.035em; margin-bottom: 12px; }
-  .card p { margin: 0; max-width: 60ch; font-size: 17px; line-height: 1.7; font-weight: 500; color: rgba(26,11,62,.75); }
+  .card p, .card ol { margin: 0; max-width: 60ch; font-size: 17px; line-height: 1.7; font-weight: 500; color: rgba(26,11,62,.75); }
+  .card p + p { margin-top: 14px; }
+  .card ol { margin: 14px 0; padding-left: 22px; }
+  .card li { padding-left: 4px; }
+  .card li + li { margin-top: 8px; }
+  .card .btn { display: inline-block; margin-top: 24px; }
+  .card + .card { margin-top: 16px; }
   footer { background: #0D0520; color: #fff; padding: 56px 0 40px; }
   footer .wrap { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; }
   footer a.brand { color: #fff; }
@@ -133,7 +139,7 @@
     <div class="eyebrow">COMMUNITY</div>
     <h1>Community Guidelines</h1>
     <p class="intro">blee only works if it feels safe to say hi to someone new. That is the whole product. These are the rules that protect it — short, blunt, and enforced.</p>
-    <div class="meta"><span>Last updated 23 December 2026</span><span>·</span><span>Part of our <a href="/terms">Terms of Service</a></span></div>
+    <div class="meta"><span>Last updated 24 December 2026</span><span>·</span><span>Part of our <a href="/terms">Terms of Service</a></span></div>
   </div>
 </header>
 
@@ -154,7 +160,7 @@
     <div class="ban">
       <span>INSTANT BAN</span>
       <b>Sexual content sent to anyone</b>
-      <p>Nudes, sexual propositions, unsolicited explicit talk. blee is for making friends, not hookups. Send that here and you are done.</p>
+      <p>Nudes, sexual propositions, unsolicited explicit talk, or a private picture of someone else, real or made with AI. blee is for making friends, not hookups. Send that here and you are done.</p>
     </div>
   </div>
 </section>
@@ -264,6 +270,20 @@
 </section>
 
 <section class="help">
+  <div class="card" id="private-pictures">
+    <div class="label">PRIVATE PICTURES</div>
+    <b>Someone shared a private picture of you? Ask us to take it down.</b>
+    <p>If an intimate picture or video of you is on blee and you did not agree to that, we remove it within 48 hours of your request, with every copy of it we find. That includes pictures made or changed with AI. You do not need an account. A US law, the TAKE IT DOWN Act, asks this of apps like ours; we do it for everyone, wherever you live.</p>
+    <p>Write to <a href="mailto:abuse@bleeapp.com">abuse@bleeapp.com</a> with four things:</p>
+    <ol>
+      <li>Where it is: whose profile or which chat, what it shows, and the day you saw it. Please do not send the picture itself.</li>
+      <li>That you did not agree to it being shared, and anything that helps us see that.</li>
+      <li>How we can reach you.</li>
+      <li>Your full name at the end: it counts as your signature. If you are writing for someone else, say that they asked you to.</li>
+    </ol>
+    <p>We answer with a number for your request, and write again when the picture is gone. If you were under 18 in it, tell us, because we also report it to the authorities.</p>
+    <a class="btn" href="mailto:abuse@bleeapp.com?subject=Take%20down%20a%20private%20picture&amp;body=Where%20it%20is%20%28whose%20profile%20or%20which%20chat%2C%20what%20it%20shows%2C%20the%20day%20I%20saw%20it%29%3A%0D%0A%0D%0A%0D%0AI%20say%20in%20good%20faith%20that%20I%20did%20not%20agree%20to%20it%20being%20shared.%20What%20helps%20to%20see%20that%3A%0D%0A%0D%0A%0D%0AHow%20to%20reach%20me%3A%0D%0A%0D%0A%0D%0AMy%20full%20name%2C%20as%20my%20signature%3A%0D%0A">ask us to take it down</a>
+  </div>
   <div class="card">
     <div class="label">IF YOU ARE STRUGGLING</div>
     <b>Talk to someone who can actually help.</b>
@@ -279,6 +299,7 @@
       <a href="/privacy">privacy</a>
       <a href="/guidelines">guidelines</a>
       <a href="/help">help</a>
+      <a href="/guidelines#private-pictures">remove a private picture</a>
     </div>
     <small>© 2026 blee · Unity Horizon Ltd</small>
   </div>

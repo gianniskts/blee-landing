@@ -137,7 +137,7 @@
 <header>
   <div class="eyebrow">LEGAL</div>
   <h1>Privacy Policy</h1>
-  <div class="meta"><span>Last updated 23 December 2026</span><span>·</span><span>GDPR · Regulation (EU) 2016/679</span></div>
+  <div class="meta"><span>Last updated 24 December 2026</span><span>·</span><span>GDPR · Regulation (EU) 2016/679</span></div>
   <p class="intro">The short version: we collect your phone number or Apple ID and one selfie so we know you are a real adult, the profile and photos you choose to share, and the messages you send so we can deliver them. The selfie is deleted straight after the check. We do not sell any of it, we show no ads, and we do not track you across other apps or websites.</p>
   <div class="pledges">
     <div class="pledge">
@@ -199,13 +199,13 @@
         </div>
         <div class="tr">
           <span>Selfie check</span>
-          <span>One selfie at signup, compared with your photos and used to estimate your age, so every account belongs to a real adult who looks like their photos.</span>
-          <span>The selfie is deleted straight after the check, whatever the result. The result stays until you delete your account</span>
+          <span>One selfie at signup, compared with your photos and used to estimate your age, so every account belongs to a real adult who looks like their photos. Software at Amazon does this by measuring the face in each picture.</span>
+          <span>The selfie and the measurements are deleted straight after the check, whatever the result. The result stays until you delete your account</span>
         </div>
         <div class="tr">
           <span>Messages &amp; chat media</span>
           <span>Delivered to the person you sent them to, checked for what our rules forbid, and stored so the conversation is still there tomorrow.</span>
-          <span>Until you or the other person deletes their account. Letting someone go, or blocking them, closes the chat but does not erase it</span>
+          <span>Until you or the other person deletes their account. Letting someone go, or blocking them, closes the chat but does not erase it. If it was reported, its last words stay with the report</span>
         </div>
         <div class="tr">
           <span>Live typing</span>
@@ -240,7 +240,7 @@
         <div class="tr">
           <span>Reports &amp; blocks</span>
           <span>Keeps people who broke the rules away from the people who reported them, and lets us act on repeat offenders.</span>
-          <span>Reports, with the words or voice note they are about: up to 12 months after the case closes. Blocks: until you undo them or delete your account</span>
+          <span>Reports, with the last words of the chat or the voice note they are about: up to 12 months after the case closes. Blocks: until you undo them or delete your account</span>
         </div>
         <div class="tr">
           <span>Crash reports</span>
@@ -277,6 +277,7 @@
       <div class="sh"><span>03</span><h2>Our legal basis for each use</h2></div>
       <p>Under the GDPR we need a lawful reason for each use of your data. For running your account, showing your profile, delivering your messages, Blee+ and invite rewards, that reason is performance of our contract with you (Art. 6(1)(b)) — you cannot have a social app without a profile and message delivery.</p>
       <p>The selfie check processes biometric data, which the GDPR treats as a special category. We do it only with your explicit consent (Art. 9(2)(a)): the app tells you what happens to the selfie before you take it, and you start the check yourself. Comparing a photo you add later with one you already had is part of the same check.</p>
+      <p id="face-data">Some places, such as Illinois, Texas and Washington, have their own laws on face data, so here it is in full. Software at Amazon, working for us, measures the face in your selfie and your photos, only to check that they show the same person and to estimate how old that person is. The measurements exist while a check runs and are not stored, by us or by Amazon; the selfie is deleted as soon as the check ends. We never sell or trade any of it, and nobody else gets it. The app tells you this in writing before the first check, and your permission there covers us and Amazon.</p>
       <p>For safety work — checking photos, screening content, acting on reports, enforcing blocks and suspensions, and keeping the service secure — our basis is legitimate interests (Art. 6(1)(f)) in protecting our users, together with our legal obligations as a hosting service under the EU Digital Services Act (<span class="cite">Art. 6(1)(c)</span>).</p>
       <p>Some of that work is done by AI from Anthropic, Google and Amazon. Before you add your first photo, the app tells you what each of them gets and asks for your permission, and their AI sees nothing of yours before you give it. The checks are the same for everyone, so you cannot use blee without them: to take your permission back, delete your account.</p>
       <p>Usage stats rely on your consent (Art. 6(1)(a)), asked on the first screen. Turning them off in Privacy &amp; safety stops them and clears this phone’s analytics ID. Knowing which ads bring people in is in our legitimate interests (Art. 6(1)(f)): it tells us which ads are worth paying for, without identifying anyone to the advertiser.</p>
@@ -285,7 +286,7 @@
 
     <section id="sharing">
       <div class="sh"><span>04</span><h2>Who else sees your data</h2></div>
-      <p>Other blee users see what you put on your profile, your photos once you have both chosen to reveal them, and the messages you send them. That is the product working as intended. Someone who reports you hears whether we acted, but not what happened to you. Nobody outside blee gets your data to use for their own purposes.</p>
+      <p>Other blee users see what you put on your profile, your photos once you have both chosen to reveal them, and the messages you send them. That is the product working as intended. Someone who reports you hears whether we acted, but not what happened to you. Nobody outside blee gets your data to use for their own purposes: we do not sell it, or share it for ads, in the sense California law gives those words.</p>
       <p>We use a small number of processors who handle data strictly on our instructions:</p>
       <ul>
         <li><span>Google Ireland / Google Cloud (Firebase) — sign-in, database, file storage, server functions, live typing and crash reporting. Our data is hosted in the EU (europe-west8, Milan), with live typing and some scheduled jobs in europe-west1 (Belgium). Google Cloud Vision also screens each profile photo and chat image for nudity and violence. Gemini, Google’s AI, listens to voice notes and reads messages, answers and profiles that are not in plain English, to find what our rules forbid. It does that in the EU, and Google does not train its models on any of it. If Google’s own systems suspect abuse, it may keep what was checked for up to 90 days, and a person there may look at it. Google Analytics for Firebase counts usage stats, only if you allow them, with no advertising identifiers.</span></li>
@@ -298,18 +299,18 @@
 
     <section id="transfers">
       <div class="sh"><span>05</span><h2>Where your data lives</h2></div>
-      <p>Your profile, photos, messages and media are stored on servers in the European Union, and the selfie check runs in Frankfurt. Anthropic handles photo checks and suggested first lines in the United States, and some of our other providers are US-headquartered, so a limited amount of processing involves transfers outside the EEA. Those transfers rely on the European Commission’s Standard Contractual Clauses and, where applicable, the EU–US Data Privacy Framework.</p>
+      <p>Your profile, photos, messages and media are stored on servers in the European Union, and the selfie check runs in Frankfurt. If you live outside the European Union, your data is sent there. Anthropic handles photo checks and suggested first lines in the United States, and some of our other providers are US-headquartered, so a limited amount of processing involves transfers outside the EEA. Those transfers rely on the European Commission’s Standard Contractual Clauses and, where applicable, the EU–US Data Privacy Framework.</p>
     </section>
 
     <section id="security">
       <div class="sh"><span>06</span><h2>How we protect it</h2></div>
       <p>Traffic between your phone and our servers is encrypted in transit, and stored data is encrypted at rest. Access to our production database is restricted, our security rules deny by default, and every request from the app is attested so scripts pretending to be blee are rejected.</p>
-      <p>No system is perfect. If a breach affects your personal data and creates a real risk to you, we will notify you and the Hellenic Data Protection Authority within 72 hours of becoming aware of it, as the GDPR requires.</p>
+      <p>No system is perfect. If a breach affects your personal data and creates a real risk to you, we will notify you and the Hellenic Data Protection Authority within 72 hours of becoming aware of it, as the GDPR requires, and any other authority the law where you live names.</p>
     </section>
 
     <section id="rights">
       <div class="sh"><span>07</span><h2>Your rights</h2></div>
-      <p>The GDPR gives you the following rights, and you can exercise any of them by writing to privacy@bleeapp.com. We answer within one month.</p>
+      <p>These are the rights the GDPR gives you. You have them wherever you live, and using them never changes how blee treats you. Write to privacy@bleeapp.com for any of them: we answer within one month.</p>
       <ul>
         <li><span>Access — get a copy of the data we hold about you.</span></li>
         <li><span>Rectification — correct anything wrong. Most of it you can change yourself in the app; for your name or date of birth, write to us.</span></li>
@@ -324,13 +325,14 @@
     <section id="minors">
       <div class="sh"><span>08</span><h2>blee is for adults</h2></div>
       <p>blee is 18+. We check your date of birth at signup and the selfie check estimates your age; if it cannot tell that you are over 18, a person reviews it before you can use blee. We do not knowingly collect data from anyone younger, we do not direct the app at children, and “Seems under 18” is a reason to report someone, which pauses their account until a person has looked.</p>
+      <p>In some places, such as Texas and California, the law makes apps ask Apple how old you are. There, your iPhone tells the app the age range on your Apple Account, and the app uses it once, on your phone, to keep out anyone under 18. We do not store it or send it anywhere.</p>
       <p>If we learn an account belongs to someone under 18 we delete the account and its data. Parents and guardians can write to support@bleeapp.com and we will act on it.</p>
     </section>
 
     <section id="retention">
       <div class="sh"><span>09</span><h2>Deleting your account</h2></div>
       <p>Deleting from inside the app removes your profile, your photos, your messages, your uploaded media and your presence record. Encrypted backups may retain fragments for up to 30 days before they cycle out.</p>
-      <p>A few things survive on purpose. If your account is suspended, the record of that and the phone number or Apple ID you signed up with stay until the suspension ends, so a banned user cannot simply come back; the longest one lasts ten years. Reports about you, and the evidence in them, stay for up to 12 months after the case closes. Reports you made stay as long, without your name. The one-way hash that pays each person’s invite reward only once stays for as long as we give those rewards. Usage stats already sent stay in Google Analytics, under an ID rather than your name, until they expire after 14 months.</p>
+      <p>A few things survive on purpose. If your account is suspended, the record of that and the phone number or Apple ID you signed up with stay until the suspension ends, so a banned user cannot simply come back; the longest one lasts ten years. Reports about you, and the evidence in them, stay for up to 12 months after the case closes. Reports you made stay as long, without your name. If one is about a chat, up to 30 of its last messages stay with it, without photos or voice notes: otherwise deleting an account would delete the evidence too. The one-way hash that pays each person’s invite reward only once stays for as long as we give those rewards. Usage stats already sent stay in Google Analytics, under an ID rather than your name, until they expire after 14 months.</p>
       <p>Deleting your account does not cancel Blee+, because Apple manages the subscription: cancel it in your iPhone’s Settings, under your name, then Subscriptions.</p>
     </section>
 
@@ -364,6 +366,7 @@
       <a href="/privacy">privacy</a>
       <a href="/guidelines">guidelines</a>
       <a href="/help">help</a>
+      <a href="/guidelines#private-pictures">remove a private picture</a>
     </div>
     <small>© 2026 blee · Unity Horizon Ltd</small>
   </div>
