@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Terms of Service · blee</title>
 <meta name="description" content="The contract between you and Unity Horizon Ltd, the company that makes blee. Written to be read, not to hide things.">
 <link rel="icon" href="/assets/blee-icon-180.png">
@@ -10,12 +10,13 @@
 <link rel="preload" href="/assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
 <style>
   @font-face { font-family: Manrope; src: url(/assets/Manrope.ttf) format("truetype"); font-weight: 200 800; font-display: swap; }
-  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+  /* --side: the page's side margin, wider when an iPhone on its side has its camera there. */
+  html { --side: max(24px, env(safe-area-inset-left), env(safe-area-inset-right)); scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   body { margin: 0; background: #FAF9FC; color: #1A0B3E; font-family: Manrope, -apple-system, system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
   a { color: #7C3FD0; text-decoration: underline; text-underline-offset: 2px; }
   a:hover { color: #1A0B3E; }
   ::selection { background: #FFD43B; color: #1A0B3E; }
-  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 var(--side); }
   .bar { position: sticky; top: 0; z-index: 60; background: rgba(250,249,252,.82); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid rgba(26,11,62,.1); }
   .bar .wrap { height: 68px; display: flex; align-items: center; gap: 28px; }
   a.brand { display: flex; align-items: center; gap: 11px; color: #1A0B3E; text-decoration: none; }
@@ -25,13 +26,13 @@
   .tabs { display: flex; align-items: center; gap: 22px; }
   .tabs a { font-size: 14px; font-weight: 700; color: rgba(26,11,62,.55); text-decoration: none; }
   .tabs a[aria-current] { font-weight: 800; color: #1A0B3E; }
-  .draft { background: #1A0B3E; color: #fff; padding: 14px 24px; text-align: center; font-size: 13px; font-weight: 700; }
-  header { max-width: 1000px; margin: 0 auto; padding: 76px 24px 0; }
+  .draft { background: #1A0B3E; color: #fff; padding: 14px var(--side); text-align: center; font-size: 13px; font-weight: 700; }
+  header { max-width: 1000px; margin: 0 auto; padding: 76px var(--side) 0; }
   .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .18em; color: #7C3FD0; margin-bottom: 20px; }
   h1 { margin: 0; font-size: clamp(2.4rem, 5.4vw, 4rem); font-weight: 800; letter-spacing: -.05em; line-height: .96; }
   .meta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 22px; font-size: 14px; font-weight: 700; color: rgba(26,11,62,.5); }
   .intro { margin: 28px 0 0; max-width: 60ch; font-size: 19px; line-height: 1.65; font-weight: 500; color: rgba(26,11,62,.72); }
-  main { max-width: 1000px; margin: 64px auto 40px; padding: 0 24px 40px; display: grid; grid-template-columns: 230px 1fr; gap: 56px; align-items: start; }
+  main { max-width: 1000px; margin: 64px auto 40px; padding: 0 var(--side) 40px; display: grid; grid-template-columns: 230px 1fr; gap: 56px; align-items: start; }
   aside { position: sticky; top: 100px; }
   .label { font-size: 10.5px; font-weight: 800; letter-spacing: .14em; color: rgba(26,11,62,.4); margin-bottom: 14px; }
   .toc { display: flex; flex-direction: column; gap: 9px; }
@@ -62,16 +63,31 @@
   .links { display: flex; flex-wrap: wrap; gap: 20px; }
   .links a { font-size: 14px; font-weight: 600; color: rgba(255,255,255,.68); text-decoration: none; }
   footer small { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.4); }
-  @media (max-width: 720px) {
-    a.brand { min-height: 44px; }
-    .tabs { display: none; }
-    header { padding-top: 48px; }
+  /* Tablets held upright, and iPhones on their side: the contents go above the text. */
+  @media (max-width: 960px) {
     main { grid-template-columns: 1fr; gap: 40px; margin-top: 48px; }
     aside { position: static; }
-    .toc { gap: 0; }
-    .toc a { padding: 12px 0; line-height: 20px; }
+    /* Boxes and dividers use the whole width; only the text keeps to a readable line. */
+    article { max-width: none; }
+    section p, section li, .card p { max-width: 64ch; }
+    /* Two columns where they fit. The numbers are equally wide, and a second line starts under the words. */
+    .toc { display: block; columns: 2 290px; column-gap: 24px; }
+    .toc a { display: block; break-inside: avoid; padding: 4.5px 0 4.5px 1.44em; text-indent: -1.44em; font-variant-numeric: tabular-nums; }
+  }
+  @media (max-width: 720px) {
+    header { padding-top: 48px; }
     .card { padding: 28px 22px; }
-    .links a { padding: 12px 0; line-height: 20px; }
+  }
+  @media (max-width: 600px) {
+    .tabs { display: none; }
+    .meta { flex-direction: column; align-items: flex-start; gap: 4px; }
+    .meta span:nth-child(even) { display: none; }
+  }
+  /* Phones and tablets: anything tapped with a finger is at least 44px tall. */
+  @media (max-width: 720px), (pointer: coarse) {
+    a.brand { min-height: 44px; }
+    .toc { gap: 0; }
+    .tabs a, .toc a, .links a { padding-block: 12px; line-height: 20px; }
   }
 </style>
 </head>

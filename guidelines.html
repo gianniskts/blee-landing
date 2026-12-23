@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Community Guidelines · blee</title>
 <meta name="description" content="blee only works if it feels safe to say hi to someone new. These are the rules that protect it — short, blunt, and enforced.">
 <link rel="icon" href="/assets/blee-icon-180.png">
@@ -10,12 +10,13 @@
 <link rel="preload" href="/assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
 <style>
   @font-face { font-family: Manrope; src: url(/assets/Manrope.ttf) format("truetype"); font-weight: 200 800; font-display: swap; }
-  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+  /* --side: the page's side margin, wider when an iPhone on its side has its camera there. */
+  html { --side: max(24px, env(safe-area-inset-left), env(safe-area-inset-right)); scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   body { margin: 0; background: #FAF9FC; color: #1A0B3E; font-family: Manrope, -apple-system, system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
   a { color: #7C3FD0; text-decoration: underline; text-underline-offset: 2px; }
   a:hover { color: #1A0B3E; }
   ::selection { background: #FFD43B; color: #1A0B3E; }
-  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 var(--side); }
   .bar { position: sticky; top: 0; z-index: 60; background: rgba(250,249,252,.82); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid rgba(26,11,62,.1); }
   .bar .wrap { height: 68px; display: flex; align-items: center; gap: 28px; }
   a.brand { display: flex; align-items: center; gap: 11px; color: #1A0B3E; text-decoration: none; }
@@ -32,15 +33,15 @@
   .meta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 26px; font-size: 14px; font-weight: 700; color: rgba(26,11,62,.55); }
   .meta a { color: #1A0B3E; }
   h2 { margin: 0; font-size: clamp(1.8rem, 3.4vw, 2.6rem); font-weight: 800; letter-spacing: -.04em; line-height: 1.05; }
-  .zero { max-width: 1000px; margin: 0 auto; padding: 76px 24px 0; }
+  .zero { max-width: 1000px; margin: 0 auto; padding: 76px var(--side) 0; }
   .zero h2 { margin-bottom: 8px; }
   .zero > p { margin: 0 0 36px; font-size: 18px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.65); max-width: 56ch; }
   .bans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .ban { border: 2px solid #1A0B3E; border-radius: 22px; padding: 28px 26px; background: #fff; }
-  .ban span { display: inline-flex; align-items: center; gap: 7px; background: #1A0B3E; color: #fff; font-size: 9.5px; font-weight: 800; letter-spacing: .12em; padding: 6px 12px; border-radius: 999px; margin-bottom: 18px; }
+  .ban > span { display: inline-flex; align-items: center; gap: 7px; background: #1A0B3E; color: #fff; font-size: 9.5px; font-weight: 800; letter-spacing: .12em; padding: 6px 12px; border-radius: 999px; margin-bottom: 18px; }
   .ban b { display: block; font-size: 21px; font-weight: 800; letter-spacing: -.03em; line-height: 1.15; color: #1A0B3E; }
   .ban p { margin: 12px 0 0; font-size: 15px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.7); }
-  main { max-width: 1000px; margin: 0 auto; padding: 76px 24px 40px; }
+  main { max-width: 1000px; margin: 0 auto; padding: 76px var(--side) 40px; }
   main h2 { margin-bottom: 40px; }
   .rules { display: flex; flex-direction: column; border-bottom: 1px solid rgba(26,11,62,.13); }
   .rule { display: grid; grid-template-columns: 52px 1fr; gap: 24px; padding: 32px 0; border-top: 1px solid rgba(26,11,62,.13); }
@@ -66,7 +67,7 @@
   a.btn:hover { background: #FFE270; color: #1A0B3E; }
   a.btn.ghost { background: none; border: 1.5px solid rgba(255,255,255,.28); color: #fff; padding: 14px 26px; }
   a.btn.ghost:hover { background: rgba(255,255,255,.1); color: #fff; }
-  .help { max-width: 1000px; margin: 0 auto; padding: 76px 24px; }
+  .help { max-width: 1000px; margin: 0 auto; padding: 76px var(--side); }
   .card { border: 1px solid rgba(26,11,62,.16); border-radius: 22px; padding: 40px 36px; }
   .label { font-size: 10.5px; font-weight: 800; letter-spacing: .14em; color: rgba(26,11,62,.4); margin-bottom: 14px; }
   .card b { display: block; font-size: 24px; font-weight: 800; letter-spacing: -.035em; margin-bottom: 12px; }
@@ -79,19 +80,38 @@
   .links { display: flex; flex-wrap: wrap; gap: 20px; }
   .links a { font-size: 14px; font-weight: 600; color: rgba(255,255,255,.68); text-decoration: none; }
   footer small { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.4); }
-  @media (max-width: 720px) {
+  /* Phones and tablets: anything tapped with a finger is at least 44px tall. */
+  @media (max-width: 720px), (pointer: coarse) {
     a.brand { min-height: 44px; }
-    .tabs { display: none; }
+    .tabs a, .links a { padding-block: 12px; line-height: 20px; }
+    /* Inside a sentence the padding widens the target without moving the lines. */
+    .meta a, .card a { padding-block: 13px; }
+    /* Hyphenated words in headings stay whole. */
+    .nobr { white-space: nowrap; }
+  }
+  /* Tablets held upright, and iPhones on their side. */
+  @media (max-width: 960px) {
+    .steps { grid-template-columns: 1fr 1fr; gap: 36px 28px; }
+  }
+  @media (max-width: 720px) {
     header { padding: 56px 0 48px; }
     .zero { padding-top: 56px; }
     .bans { grid-template-columns: 1fr; }
     main { padding-top: 56px; }
-    .rule { grid-template-columns: 1fr; gap: 12px; }
     .enforce { padding: 64px 0; }
-    .steps { grid-template-columns: 1fr; gap: 28px; margin-top: 36px; }
-    .help { padding: 56px 24px; }
+    .steps { margin-top: 36px; }
+    .help { padding-block: 56px; }
     .card { padding: 28px 22px; }
-    .links a { padding: 12px 0; line-height: 20px; }
+  }
+  @media (max-width: 600px) {
+    .tabs { display: none; }
+    .meta { flex-direction: column; align-items: flex-start; gap: 4px; }
+    .meta span:nth-child(even) { display: none; }
+    .rule { grid-template-columns: 1fr; gap: 12px; }
+    .steps { grid-template-columns: 1fr; gap: 28px; }
+  }
+  @media (max-width: 359px) {
+    .pills span { gap: 6px; padding: 8px 10px; font-size: 12px; letter-spacing: -.01em; }
   }
 </style>
 </head>
@@ -128,7 +148,7 @@
     </div>
     <div class="ban">
       <span>INSTANT BAN</span>
-      <b>Threats of real-world violence</b>
+      <b>Threats of <span class="nobr">real-world</span> violence</b>
       <p>Threatening to hurt or kill someone, or telling anyone to. Credible threats to life go to law enforcement, not just to our moderation queue.</p>
     </div>
     <div class="ban">
@@ -193,7 +213,7 @@
     <div class="rule">
       <span>🩹</span>
       <div>
-        <h3>Graphic and self-harm content</h3>
+        <h3>Graphic and <span class="nobr">self-harm</span> content</h3>
         <p>Do not send violent or gory imagery, and do not glorify, encourage or give instructions for self-harm, eating disorders or suicide. Talking honestly about your own mental health is fine and welcome — pushing someone toward harm is not.</p>
         <div class="pills"><span class="dont">gore, pro-self-harm content</span><span class="do">check in on someone who seems off</span></div>
       </div>

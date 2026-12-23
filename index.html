@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>blee — meet the world. make real ones.</title>
 <meta name="description" content="A whole planet of people is online right now. Spin the globe, tap someone, start talking. No swiping for love, just real friends, everywhere. Free on iPhone.">
 <meta name="apple-itunes-app" content="app-id=APP_APPLE_ID">
@@ -19,7 +19,8 @@
 <link rel="preload" href="/assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
 <style>
   @font-face { font-family: Manrope; src: url(/assets/Manrope.ttf) format("truetype"); font-weight: 200 800; font-display: swap; }
-  html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+  /* --side: the page's side margin, wider when an iPhone on its side has its camera there. */
+  html { --side: max(24px, env(safe-area-inset-left), env(safe-area-inset-right)); scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   body { margin: 0; background: #120A2A; color: #fff; font-family: Manrope, -apple-system, system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
   a { color: #FFD43B; text-decoration: none; }
   a:hover { color: #fff; }
@@ -33,7 +34,7 @@
   }
   /* clip, not hidden: a hidden overflow would stop the bar from sticking. */
   .page { max-width: 100%; overflow-x: clip; }
-  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 var(--side); }
   .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .18em; color: #FFD43B; margin-bottom: 22px; }
   h2 { margin: 0; font-size: clamp(2.2rem, 4.4vw, 3.9rem); font-weight: 800; letter-spacing: -.045em; line-height: .98; color: #fff; }
   .lede { margin: 22px 0 0; max-width: 40ch; font-size: 20px; line-height: 1.6; font-weight: 500; color: rgba(255,255,255,.7); }
@@ -54,7 +55,7 @@
   .glow { position: absolute; pointer-events: none; }
   .hero .sun { top: -20%; right: -10%; width: 70vw; height: 70vw; background: radial-gradient(closest-side, rgba(255,212,59,.13), transparent); }
   .hero .rose { bottom: -30%; left: -15%; width: 60vw; height: 60vw; background: radial-gradient(closest-side, rgba(255,95,176,.12), transparent); }
-  .hero .wrap { position: relative; padding: 96px 24px 104px; display: grid; grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr); gap: 56px; align-items: center; }
+  .hero .wrap { position: relative; padding-block: 96px 104px; display: grid; grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr); gap: 56px; align-items: center; }
   .hero h1 { margin: 0; font-size: clamp(3rem, 6.1vw, 5.4rem); font-weight: 800; letter-spacing: -.048em; line-height: .93; color: #fff; }
   .hero h1 span { color: #FFD43B; }
   .hero .lede { margin-top: 26px; max-width: 30ch; font-size: 19px; }
@@ -139,7 +140,7 @@
   .faq summary::-webkit-details-marker { display: none; }
   .faq summary::after { content: "+"; flex-shrink: 0; font-size: 22px; font-weight: 800; letter-spacing: normal; color: #FFD43B; }
   .faq details[open] summary::after { content: "−"; }
-  .faq summary:hover { opacity: .75; }
+  @media (hover: hover) { .faq summary:hover { opacity: .75; } }
   .faq details p { margin: 0; padding: 0 0 28px; max-width: 62ch; font-size: 17px; line-height: 1.65; font-weight: 500; color: rgba(255,255,255,.68); }
 
   .end { position: relative; overflow: hidden; background: radial-gradient(90% 100% at 50% 100%, #4A2C86, #2B1558 45%, #120A2A); padding: 130px 0; }
@@ -165,28 +166,61 @@
   .base { display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; margin-top: 56px; padding-top: 26px; border-top: 1px solid rgba(255,255,255,.08); }
   .base small { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.4); }
 
+  /* Phones and tablets: anything tapped with a finger is at least 44px tall. */
+  @media (max-width: 720px), (pointer: coarse) {
+    a.brand { min-height: 44px; }
+    .tabs a { padding: 12px 0; line-height: 20px; }
+    .tabs a.get { padding: 12px 20px; }
+    .col { gap: 0; }
+    .col a { padding: 12px 0; line-height: 20px; }
+  }
+  /* Tablets held upright, and iPhones on their side. */
+  @media (max-width: 960px) {
+    /* Headlines shrink with their column, so they break where they're meant to: 100cqw is the
+       column, divided by the length of the longest line in ems. */
+    .wrap, .hero .wrap > :first-child, .steps > div { container-type: inline-size; }
+    .hero h1 { font-size: min(max(3rem, 6.1vw), 100cqw / 7.1); }
+    .step h3 { font-size: min(27px, (100cqw - 31px) / 6.5); } /* 31px: its number and the gap after it */
+    .cols { grid-template-columns: repeat(3, 1fr); }
+    .cols > :first-child { grid-column: 1 / -1; }
+  }
+  /* Three narrow cards side by side share their rows, so the headings line up when a line above wraps. */
+  @media (min-width: 721px) and (max-width: 960px) {
+    .why .cards { row-gap: 0; }
+    .why .card { display: grid; grid-row: span 4; grid-template-rows: subgrid; }
+  }
   @media (max-width: 720px) {
     .bar .wrap { gap: 16px; }
-    a.brand { min-height: 44px; }
-    .tabs a:not(.get) { display: none; }
-    .tabs a.get { padding: 13px 20px; }
-    .hero .wrap { grid-template-columns: 1fr; gap: 48px; padding: 56px 24px 72px; }
+    h2, .safety h2 { font-size: min(2.2rem, 100cqw / 10.2); }
+    .faq h2 { font-size: min(2rem, 100cqw / 10.2); }
+    .end h2 { font-size: min(2.4rem, 100cqw / 8.6); }
+    .hero .wrap { gap: 40px; padding-block: 56px 72px; }
     .phone.big { max-width: 272px; }
     .why, .how, .safety, .faq { padding: 80px 0; }
     .loops { padding-bottom: 80px; }
     .cards, .safety .split { grid-template-columns: 1fr; }
     .why .cards { margin-top: 40px; }
-    .steps { grid-template-columns: 1fr; gap: 56px; margin-top: 48px; }
+    .steps { gap: 24px; margin-top: 48px; }
     .safety .split { gap: 40px; }
     .end { padding: 96px 0; }
+    .end .lede { text-wrap: balance; }
     a.store { gap: 10px; padding: 18px 24px; font-size: 16px; }
-    .cols { grid-template-columns: 1fr 1fr; gap: 32px 16px; }
-    .cols > :first-child, .cols > :last-child { grid-column: 1 / -1; }
-    .col { gap: 0; }
-    .col a { padding: 12px 0; line-height: 20px; }
+    .cols { gap: 32px 24px; }
+  }
+  @media (max-width: 600px) {
+    .tabs a:not(.get) { display: none; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 48px; }
+    .steps { grid-template-columns: 1fr; gap: 56px; }
+    .cols { grid-template-columns: minmax(0, 1fr) minmax(max-content, 1fr); column-gap: 16px; }
+    .cols > :last-child { grid-column: 1 / -1; }
   }
   @media (max-width: 359px) {
     a.store { padding: 18px 20px; font-size: 15px; }
+  }
+  /* An iPhone on its side is too short to centre the words beside the phone: both start at the top. */
+  @media (pointer: coarse) and (max-height: 500px) {
+    .hero .wrap { align-items: start; padding-block: 40px 64px; }
+    .phone.big { max-width: 272px; }
   }
 </style>
 </head>
