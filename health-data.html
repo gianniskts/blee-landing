@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>Consumer Health Data Privacy Policy · blee</title>
+<meta name="description" content="For people in Washington State: what blee does with consumer health data, and your rights.">
+<link rel="icon" href="/assets/blee-icon-180.png">
+<link rel="apple-touch-icon" href="/assets/blee-icon-180.png">
+<link rel="preload" href="/assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+  @font-face { font-family: Manrope; src: url(/assets/Manrope.ttf) format("truetype"); font-weight: 200 800; font-display: swap; }
+  /* --side: the page's side margin, wider when an iPhone on its side has its camera there. */
+  html { --side: max(24px, env(safe-area-inset-left), env(safe-area-inset-right)); scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { margin: 0; background: #FAF9FC; color: #1A0B3E; font-family: Manrope, -apple-system, system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
+  a { color: #7C3FD0; text-decoration: underline; text-underline-offset: 2px; }
+  a:hover { color: #1A0B3E; }
+  ::selection { background: #FFD43B; color: #1A0B3E; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 var(--side); }
+  .bar { position: sticky; top: 0; z-index: 60; background: rgba(250,249,252,.82); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid rgba(26,11,62,.1); }
+  .bar .wrap { height: 68px; display: flex; align-items: center; gap: 28px; }
+  a.brand { display: flex; align-items: center; gap: 11px; color: #1A0B3E; text-decoration: none; }
+  .brand img { width: 32px; height: 32px; border-radius: 9px; display: block; }
+  .brand span { font-size: 25px; font-weight: 800; letter-spacing: -.05em; line-height: 1; }
+  .fill { flex: 1; }
+  .tabs { display: flex; align-items: center; gap: 22px; }
+  .tabs a { font-size: 14px; font-weight: 700; color: rgba(26,11,62,.55); text-decoration: none; }
+  .tabs a[aria-current] { font-weight: 800; color: #1A0B3E; }
+  header { max-width: 1000px; margin: 0 auto; padding: 76px var(--side) 0; }
+  .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .18em; color: #7C3FD0; margin-bottom: 20px; }
+  h1 { margin: 0; font-size: clamp(2.4rem, 5.4vw, 4rem); font-weight: 800; letter-spacing: -.05em; line-height: .96; }
+  .meta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 22px; font-size: 14px; font-weight: 700; color: rgba(26,11,62,.5); }
+  .intro { margin: 28px 0 0; max-width: 60ch; font-size: 19px; line-height: 1.65; font-weight: 500; color: rgba(26,11,62,.72); }
+  main { max-width: 1000px; margin: 64px auto 40px; padding: 0 var(--side) 40px; display: grid; grid-template-columns: 230px 1fr; gap: 56px; align-items: start; }
+  aside { position: sticky; top: 100px; }
+  .label { font-size: 10.5px; font-weight: 800; letter-spacing: .14em; color: rgba(26,11,62,.4); margin-bottom: 14px; }
+  .toc { display: flex; flex-direction: column; gap: 9px; }
+  .toc a { font-size: 14px; font-weight: 700; color: rgba(26,11,62,.6); text-decoration: none; }
+  article { max-width: 68ch; }
+  section { padding-bottom: 44px; border-bottom: 1px solid rgba(26,11,62,.1); margin-bottom: 44px; }
+  .sh { display: flex; align-items: baseline; gap: 14px; margin-bottom: 16px; }
+  .sh span { font-size: 13px; font-weight: 800; letter-spacing: .1em; color: #FFC400; }
+  h2 { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.1; }
+  section p { margin: 0 0 16px; font-size: 17px; line-height: 1.72; font-weight: 500; color: rgba(26,11,62,.82); }
+  section ul { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 11px; }
+  /* the text sits in a span so a link inside an item stays inline */
+  section li { display: flex; gap: 12px; font-size: 17px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.82); }
+  section li::before { content: "◆"; color: #FFC400; font-weight: 800; flex-shrink: 0; }
+  .card { border: 1px solid rgba(26,11,62,.16); border-radius: 22px; padding: 36px 34px; }
+  .card b { display: block; font-size: 22px; font-weight: 800; letter-spacing: -.03em; margin-bottom: 10px; }
+  .card p { margin: 0 0 18px; font-size: 16px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.7); }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+  a.btn { background: #FFD43B; color: #1A0B3E; font-size: 15px; font-weight: 800; padding: 13px 22px; border-radius: 999px; text-decoration: none; }
+  a.btn:hover { background: #FFE270; color: #1A0B3E; }
+  a.btn.ghost { background: none; border: 1.5px solid rgba(26,11,62,.2); padding: 12px 22px; }
+  a.btn.ghost:hover { background: rgba(26,11,62,.06); }
+  footer { background: #0D0520; color: #fff; padding: 56px 0 40px; margin-top: 40px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; }
+  footer a.brand { color: #fff; }
+  footer .brand img { width: 30px; height: 30px; border-radius: 8px; }
+  footer .brand span { font-size: 23px; line-height: normal; }
+  .links { display: flex; flex-wrap: wrap; gap: 20px; }
+  .links a { font-size: 14px; font-weight: 600; color: rgba(255,255,255,.68); text-decoration: none; }
+  footer small { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.4); }
+  /* Tablets held upright, and iPhones on their side: the contents go above the text. */
+  @media (max-width: 960px) {
+    main { grid-template-columns: 1fr; gap: 40px; margin-top: 48px; }
+    aside { position: static; }
+    /* Boxes and dividers use the whole width; only the text keeps to a readable line. */
+    article { max-width: none; }
+    section p, section li, .card p { max-width: 64ch; }
+    /* Two columns where they fit. The numbers are equally wide, and a second line starts under the words. */
+    .toc { display: block; columns: 2 290px; column-gap: 24px; }
+    .toc a { display: block; break-inside: avoid; padding: 4.5px 0 4.5px 1.44em; text-indent: -1.44em; font-variant-numeric: tabular-nums; }
+  }
+  @media (max-width: 720px) {
+    header { padding-top: 48px; }
+    .card { padding: 28px 22px; }
+  }
+  @media (max-width: 600px) {
+    .tabs { display: none; }
+    .meta { flex-direction: column; align-items: flex-start; gap: 4px; }
+    .meta span:nth-child(even) { display: none; }
+  }
+  /* Phones and tablets: anything tapped with a finger is at least 44px tall. */
+  @media (max-width: 720px), (pointer: coarse) {
+    a.brand { min-height: 44px; }
+    .toc { gap: 0; }
+    .tabs a, .toc a, .links a { padding-block: 12px; line-height: 20px; }
+  }
+</style>
+</head>
+<body>
+<nav class="bar">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <div class="fill"></div>
+    <div class="tabs">
+      <a href="/terms">terms</a>
+      <a href="/privacy">privacy</a>
+      <a href="/guidelines">guidelines</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="eyebrow">LEGAL</div>
+  <h1>Consumer Health Data Privacy Policy</h1>
+  <div class="meta"><span>Last updated 24 December 2026</span><span>·</span><span>Washington My Health My Data Act</span></div>
+  <p class="intro">This policy is for people in Washington State. Its law counts pictures and measurements of a face, and recordings of a voice, as health data.</p>
+</header>
+
+<main>
+  <aside>
+    <div class="label">CONTENTS</div>
+    <nav class="toc">
+      <a href="#collect">01 What we collect, and why</a>
+      <a href="#sources">02 Where it comes from</a>
+      <a href="#share">03 What we share, and with whom</a>
+      <a href="#rights">04 Your rights</a>
+    </nav>
+  </aside>
+
+  <article>
+    <section id="collect">
+      <div class="sh"><span>01</span><h2>What we collect, and why</h2></div>
+      <p>Pictures of your face and recordings of your voice: the selfie you take at signup, your profile photos, and the photos and voice notes you send. We use them to check that you are the person in your photos and an adult, to draw your avatar, to check them against our rules (the ones in a chat only if you have both said yes to that), and to show or deliver them to the people you choose. The selfie is deleted as soon as the check ends.</p>
+      <p>Measurements of your face (biometric data). Only if you tap “Agree &amp; Start” before the selfie check. We use them to check that the selfie and your photos show the same person, to estimate whether you are an adult, and later to compare a photo you add with one you already had. They exist while a check runs and are not stored.</p>
+      <p>Anything about your health that you choose to write, say or show on blee: in your profile, your photos, your messages, a report or an email. We use it to deliver what you send, to check it against our rules (in a chat, only if you have both said yes to that), to act on reports, starting with the ones about someone in danger, and to answer you. We never sort people by it.</p>
+    </section>
+
+    <section id="sources">
+      <div class="sh"><span>02</span><h2>Where it comes from</h2></div>
+      <p>From you: your selfie, your photos, and what you write, say or send. The measurements are made from your pictures by software that Amazon Web Services runs for us. If someone reports you, from them too.</p>
+    </section>
+
+    <section id="share">
+      <div class="sh"><span>03</span><h2>What we share, and with whom</h2></div>
+      <p>Measurements of your face: with nobody.</p>
+      <p>Your selfie: with nobody.</p>
+      <p>Your photos, your voice notes, and what you choose to write, say or show about your health: with the people on blee you send or show them to, and with law enforcement or regulators where the law requires it.</p>
+      <p>Amazon Web Services, Google, Anthropic, Slack and the company behind our email process data for us, only on our instructions. We have no affiliates that receive it. We do not sell consumer health data.</p>
+    </section>
+
+    <section id="rights">
+      <div class="sh"><span>04</span><h2>Your rights</h2></div>
+      <p>You can ask whether we collect, share or sell consumer health data about you, get a copy of it, and get a list of everyone we shared or sold it to, with an email address or another way to reach them online.</p>
+      <p>You can take back your consent. For the face check, write to us: from then on a person compares your new photos instead. For your chats, turn off Chat checks in Privacy &amp; safety.</p>
+      <p>You can have it deleted. We delete it from our records, tell everyone we shared it with to do the same, and remove it from backups within six months.</p>
+      <p>Write to privacy@bleeapp.com for any of these, or delete your account in the app. It is free twice a year. We answer within 45 days, and if we need up to 45 more, we tell you why within the first 45.</p>
+      <p>If we say no, you can appeal by writing to appeals@bleeapp.com. We answer in writing within 45 days, with our reasons. If the answer is still no, you can complain to the Washington State Attorney General at <a href="https://www.atg.wa.gov/file-complaint">atg.wa.gov/file-complaint</a>.</p>
+    </section>
+
+    <div class="card">
+      <div class="label">WHO WE ARE</div>
+      <b>“UNITY HORIZON” LTD (ЮНИТИ ХОРАЙЗЪН ЕООД)</b>
+      <p>ЕИК 207706939 · Ivan Mihaylov St. 1A, floor 3, office 5, 2700 Blagoevgrad, Bulgaria</p>
+      <div class="buttons">
+        <a class="btn" href="mailto:privacy@bleeapp.com">privacy@bleeapp.com</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <div class="links">
+      <a href="/terms">terms</a>
+      <a href="/privacy">privacy</a>
+      <a href="/guidelines">guidelines</a>
+      <a href="/help">help</a>
+      <a href="/guidelines#private-pictures">remove a private picture</a>
+      <a href="/health-data">washington health data</a>
+    </div>
+    <small>© 2026 blee · Unity Horizon Ltd</small>
+  </div>
+</footer>
+</body>
+</html>

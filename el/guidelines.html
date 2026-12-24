@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Κανόνες της κοινότητας · blee</title>
+<meta name="description" content="Οι κανόνες που κάνουν το blee ασφαλές μέρος για να πεις γεια.">
+<link rel="alternate" hreflang="en" href="https://bleeapp.com/guidelines">
+<link rel="alternate" hreflang="el" href="https://bleeapp.com/el/guidelines">
+<link rel="icon" href="/assets/blee-icon-180.png">
+<link rel="apple-touch-icon" href="/assets/blee-icon-180.png">
+<link rel="preload" href="/assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+  @font-face { font-family: Manrope; src: url(/assets/Manrope.ttf) format("truetype"); font-weight: 200 800; font-display: swap; }
+  /* --side: the page's side margin, wider when an iPhone on its side has its camera there. */
+  html { --side: max(24px, env(safe-area-inset-left), env(safe-area-inset-right)); scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { margin: 0; background: #FAF9FC; color: #1A0B3E; font-family: Manrope, -apple-system, system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
+  a { color: #7C3FD0; text-decoration: underline; text-underline-offset: 2px; }
+  a:hover { color: #1A0B3E; }
+  ::selection { background: #FFD43B; color: #1A0B3E; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 var(--side); }
+  .bar { position: sticky; top: 0; z-index: 60; background: rgba(250,249,252,.82); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid rgba(26,11,62,.1); }
+  .bar .wrap { height: 68px; display: flex; align-items: center; gap: 28px; }
+  a.brand { display: flex; align-items: center; gap: 11px; color: #1A0B3E; text-decoration: none; }
+  .brand img { width: 32px; height: 32px; border-radius: 9px; display: block; }
+  .brand span { font-size: 25px; font-weight: 800; letter-spacing: -.05em; line-height: 1; }
+  .fill { flex: 1; }
+  .tabs { display: flex; align-items: center; gap: 22px; }
+  .tabs a { font-size: 14px; font-weight: 700; color: rgba(26,11,62,.55); text-decoration: none; }
+  .tabs a[aria-current] { font-weight: 800; color: #1A0B3E; }
+  header { background: #FFD43B; padding: 80px 0 72px; }
+  .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .18em; color: rgba(26,11,62,.6); margin-bottom: 20px; }
+  h1 { margin: 0; font-size: clamp(2.4rem, 5.4vw, 4rem); font-weight: 800; letter-spacing: -.05em; line-height: .96; color: #1A0B3E; }
+  .intro { margin: 26px 0 0; max-width: 56ch; font-size: 20px; line-height: 1.6; font-weight: 600; color: rgba(26,11,62,.75); }
+  .meta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 26px; font-size: 14px; font-weight: 700; color: rgba(26,11,62,.55); }
+  .meta a { color: #1A0B3E; }
+  h2 { margin: 0; font-size: clamp(1.8rem, 3.4vw, 2.6rem); font-weight: 800; letter-spacing: -.04em; line-height: 1.05; }
+  .zero { max-width: 1000px; margin: 0 auto; padding: 76px var(--side) 0; }
+  .zero h2 { margin-bottom: 8px; }
+  .zero > p { margin: 0 0 36px; font-size: 18px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.65); max-width: 56ch; }
+  .bans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .ban { border: 2px solid #1A0B3E; border-radius: 22px; padding: 28px 26px; background: #fff; }
+  .ban > span { display: inline-flex; align-items: center; gap: 7px; background: #1A0B3E; color: #fff; font-size: 9.5px; font-weight: 800; letter-spacing: .12em; padding: 6px 12px; border-radius: 999px; margin-bottom: 18px; }
+  .ban b { display: block; font-size: 21px; font-weight: 800; letter-spacing: -.03em; line-height: 1.15; color: #1A0B3E; }
+  .ban p { margin: 12px 0 0; font-size: 15px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.7); }
+  main { max-width: 1000px; margin: 0 auto; padding: 76px var(--side) 40px; }
+  main h2 { margin-bottom: 40px; }
+  .rules { display: flex; flex-direction: column; border-bottom: 1px solid rgba(26,11,62,.13); }
+  .rule { display: grid; grid-template-columns: 52px 1fr; gap: 24px; padding: 32px 0; border-top: 1px solid rgba(26,11,62,.13); }
+  .rule > span { font-size: 32px; line-height: 1; }
+  h3 { margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -.035em; line-height: 1.15; color: #1A0B3E; }
+  .rule p { margin: 12px 0 0; font-size: 17px; line-height: 1.7; font-weight: 500; color: rgba(26,11,62,.8); max-width: 64ch; }
+  .pills { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
+  .pills span { display: flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 800; padding: 8px 14px; border-radius: 999px; }
+  .pills .dont { background: rgba(240,67,107,.1); color: #C4234A; }
+  .pills .dont::before { content: "✕"; }
+  .pills .do { background: rgba(54,201,140,.13); color: #1E8F60; }
+  .pills .do::before { content: "✓"; }
+  .enforce { background: #1A0B3E; color: #fff; padding: 88px 0; }
+  .enforce .eyebrow { color: #FFD43B; }
+  .enforce h2 { max-width: 26ch; font-size: clamp(1.9rem, 3.8vw, 2.9rem); line-height: 1.02; }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 52px; }
+  .steps span { display: block; font-size: 12px; font-weight: 800; letter-spacing: .12em; color: #FFD43B; margin-bottom: 14px; }
+  .steps b { display: block; font-size: 19px; font-weight: 800; letter-spacing: -.03em; line-height: 1.2; color: #fff; }
+  .steps p { margin: 10px 0 0; font-size: 15px; line-height: 1.6; font-weight: 500; color: rgba(255,255,255,.66); }
+  .note { margin: 48px 0 0; max-width: 64ch; font-size: 17px; line-height: 1.7; font-weight: 500; color: rgba(255,255,255,.72); }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+  a.btn { background: #FFD43B; color: #1A0B3E; font-size: 16px; font-weight: 800; padding: 15px 26px; border-radius: 999px; text-decoration: none; }
+  a.btn:hover { background: #FFE270; color: #1A0B3E; }
+  a.btn.ghost { background: none; border: 1.5px solid rgba(255,255,255,.28); color: #fff; padding: 14px 26px; }
+  a.btn.ghost:hover { background: rgba(255,255,255,.1); color: #fff; }
+  .help { max-width: 1000px; margin: 0 auto; padding: 76px var(--side); }
+  .card { border: 1px solid rgba(26,11,62,.16); border-radius: 22px; padding: 40px 36px; }
+  .label { font-size: 10.5px; font-weight: 800; letter-spacing: .14em; color: rgba(26,11,62,.4); margin-bottom: 14px; }
+  .card b { display: block; font-size: 24px; font-weight: 800; letter-spacing: -.035em; margin-bottom: 12px; }
+  .card p, .card ol { margin: 0; max-width: 60ch; font-size: 17px; line-height: 1.7; font-weight: 500; color: rgba(26,11,62,.75); }
+  .card p + p { margin-top: 14px; }
+  .card ol { margin: 14px 0; padding-left: 22px; }
+  .card li { padding-left: 4px; }
+  .card li + li { margin-top: 8px; }
+  .card .btn { display: inline-block; margin-top: 24px; }
+  .card + .card { margin-top: 16px; }
+  footer { background: #0D0520; color: #fff; padding: 56px 0 40px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; }
+  footer a.brand { color: #fff; }
+  footer .brand img { width: 30px; height: 30px; border-radius: 8px; }
+  footer .brand span { font-size: 23px; line-height: normal; }
+  .links { display: flex; flex-wrap: wrap; gap: 20px; }
+  .links a { font-size: 14px; font-weight: 600; color: rgba(255,255,255,.68); text-decoration: none; }
+  footer small { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.4); }
+  /* Phones and tablets: anything tapped with a finger is at least 44px tall. */
+  @media (max-width: 720px), (pointer: coarse) {
+    a.brand { min-height: 44px; }
+    .tabs a, .links a { padding-block: 12px; line-height: 20px; }
+    /* Inside a sentence the padding widens the target without moving the lines. */
+    .meta a, .card a { padding-block: 13px; }
+    /* Hyphenated words in headings stay whole. */
+    .nobr { white-space: nowrap; }
+  }
+  /* Tablets held upright, and iPhones on their side. */
+  @media (max-width: 960px) {
+    .steps { grid-template-columns: 1fr 1fr; gap: 36px 28px; }
+  }
+  @media (max-width: 720px) {
+    header { padding: 56px 0 48px; }
+    .zero { padding-top: 56px; }
+    .bans { grid-template-columns: 1fr; }
+    main { padding-top: 56px; }
+    .enforce { padding: 64px 0; }
+    .steps { margin-top: 36px; }
+    .help { padding-block: 56px; }
+    .card { padding: 28px 22px; }
+  }
+  @media (max-width: 600px) {
+    .tabs { display: none; }
+    .meta { flex-direction: column; align-items: flex-start; gap: 4px; }
+    .meta span:nth-child(even) { display: none; }
+    .rule { grid-template-columns: 1fr; gap: 12px; }
+    .steps { grid-template-columns: 1fr; gap: 28px; }
+  }
+  @media (max-width: 359px) {
+    .pills span { gap: 6px; padding: 8px 10px; font-size: 12px; letter-spacing: -.01em; }
+  }
+</style>
+</head>
+<body>
+<nav class="bar">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <div class="fill"></div>
+    <div class="tabs">
+      <a href="/el/terms">όροι</a>
+      <a href="/el/privacy">απόρρητο</a>
+      <a href="/el/guidelines" aria-current="page">κανόνες</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">ΚΟΙΝΟΤΗΤΑ</div>
+    <h1>Κανόνες της κοινότητας</h1>
+    <p class="intro">Το blee λειτουργεί μόνο αν νιώθεις ασφαλής να πεις γεια σε κάποιον καινούργιο. Αυτό είναι όλο το προϊόν. Αυτοί είναι οι κανόνες που το προστατεύουν: σύντομοι, ξεκάθαροι, και εφαρμόζονται.</p>
+    <div class="meta"><span>Τελευταία ενημέρωση 24 Δεκεμβρίου 2026</span><span>·</span><span>Μέρος των <a href="/el/terms">Όρων χρήσης</a></span><span>·</span><a href="/guidelines" lang="en" hreflang="en">English</a></div>
+  </div>
+</header>
+
+<section class="zero">
+  <h2>Οι τρεις που μετράνε περισσότερο</h2>
+  <p>Αν παραβιάσεις έναν από αυτούς, ο λογαριασμός σου μπορεί να φύγει την ίδια μέρα, χωρίς προειδοποίηση. Σου λέμε γιατί, και μπορείς να κάνεις ένσταση.</p>
+  <div class="bans">
+    <div class="ban">
+      <span>ΑΜΕΣΟΣ ΑΠΟΚΛΕΙΣΜΟΣ</span>
+      <b>Οτιδήποτε σεξουαλικό με ανήλικο</b>
+      <p>Περιεχόμενο, αιτήματα, αποπλάνηση, ή να ζητάς φωτογραφίες από ανήλικο. Το αναφέρουμε στις αρχές και κρατάμε τα στοιχεία.</p>
+    </div>
+    <div class="ban">
+      <span>ΑΜΕΣΟΣ ΑΠΟΚΛΕΙΣΜΟΣ</span>
+      <b>Απειλές για πραγματική βία</b>
+      <p>Να απειλείς ότι θα χτυπήσεις ή θα σκοτώσεις κάποιον, ή να του λες να το κάνει ο ίδιος. Οι σοβαρές απειλές κατά της ζωής πάνε στην αστυνομία, όχι μόνο σε εμάς.</p>
+    </div>
+    <div class="ban">
+      <span>ΑΜΕΣΟΣ ΑΠΟΚΛΕΙΣΜΟΣ</span>
+      <b>Σεξουαλικό περιεχόμενο σε οποιονδήποτε</b>
+      <p>Γυμνές φωτογραφίες, σεξουαλικές προτάσεις, χυδαία λόγια που δεν ζήτησε κανείς, ή προσωπική φωτογραφία άλλου, αληθινή ή φτιαγμένη με AI. Το blee είναι για φίλους, όχι για σεξ. Αν το στείλεις εδώ, τελείωσες.</p>
+    </div>
+  </div>
+</section>
+
+<main>
+  <h2>Οι υπόλοιποι</h2>
+  <div class="rules">
+    <div class="rule">
+      <span>💬</span>
+      <div>
+        <h3>Μίλα σαν άνθρωπος</h3>
+        <p>Πες γεια όπως θα έλεγες σε κάποιον που περιμένει δίπλα σου στη στάση. Κανείς δεν σου χρωστάει απάντηση, φωτογραφία ή τον χρόνο του, και αν σταματήσει να απαντά, αυτή είναι η απάντηση. Το να πιέζεις κάποιον που σώπασε είναι παρενόχληση, όχι επιμονή.</p>
+        <div class="pills"><span class="dont">«είσαι εκεί;; ΕΙΣΑΙ ΕΚΕΙ;;;» ξανά και ξανά</span><span class="do">ρώτα κάτι που μπορεί να απαντήσει</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>🪪</span>
+      <div>
+        <h3>Να είσαι ο εαυτός σου</h3>
+        <p>Αληθινό μικρό όνομα, αληθινή ηλικία, φωτογραφία ή avatar που είσαι όντως εσύ. Αν παριστάνεις άλλον, μια διασημότητα, άλλον χρήστη, άλλη ηλικία ή το προσωπικό του blee, ο λογαριασμός φεύγει. Ονόματα όπως Blee, Support και Admin είναι δεσμευμένα.</p>
+        <div class="pills"><span class="dont">ψεύτικο προφίλ ή ψεύτικη ηλικία</span><span class="do">ένα προφίλ που σου μοιάζει</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>🚫</span>
+      <div>
+        <h3>Όχι μίσος, όχι βρισιές για το ποιος είναι ο άλλος</h3>
+        <p>Το να επιτίθεσαι σε ανθρώπους για τη φυλή, την καταγωγή, την εθνικότητα, τη θρησκεία, την αναπηρία, το φύλο, την ταυτότητα φύλου ή τον σεξουαλικό προσανατολισμό τους δεν είναι άποψη που φιλοξενούμε. Ισχύει και για «αστεία», υπονοούμενα και προκλητικά ονόματα.</p>
+        <div class="pills"><span class="dont">υβριστικοί χαρακτηρισμοί, σύμβολα μίσους</span><span class="do">διαφώνησε χωρίς να μειώνεις</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>🔐</span>
+      <div>
+        <h3>Τα προσωπικά των άλλων δεν είναι δικά σου</h3>
+        <p>Μη βγάζεις screenshot από μια συνομιλία για να το ανεβάσεις αλλού. Μη μοιράζεσαι τον αριθμό, τη διεύθυνση, τη σχολή, τη δουλειά, τα social ή τις φωτογραφίες κάποιου χωρίς την άδειά του. Ό,τι γίνεται σε μια συνομιλία στο blee μένει εκεί, εκτός αν το αναφέρεις: το να δείξεις μια συνομιλία σε εμάς, στην αστυνομία ή σε κάποιον που εμπιστεύεσαι όταν δεν νιώθεις ασφαλής είναι πάντα εντάξει.</p>
+        <div class="pills"><span class="dont">διαρροή screenshot ή προσωπικών στοιχείων</span><span class="do">ρώτα πριν μοιραστείς κάτι δικό τους</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>💸</span>
+      <div>
+        <h3>Κανείς δεν ήρθε για να του πουλήσουν</h3>
+        <p>Όχι διαφημίσεις, όχι εκπτωτικοί κωδικοί, όχι crypto, όχι «στείλε μου για συνεργασία», όχι να τραβάς κόσμο σε άλλη εφαρμογή, και ποτέ να ζητάς χρήματα. Οι απάτες με έρωτες και επενδύσεις είναι ο πιο συχνός λόγος αποκλεισμού σε εφαρμογές σαν αυτή, και τις προσέχουμε.</p>
+        <div class="pills"><span class="dont">προωθήσεις, σύνδεσμοι, αιτήματα για χρήματα</span><span class="do">μίλα με κάποιον επειδή το θέλεις</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>💔</span>
+      <div>
+        <h3>Δεν είναι εφαρμογή γνωριμιών</h3>
+        <p>Το blee υπάρχει για να κάνεις φίλους. Μην το χρησιμοποιείς για ραντεβού, για σεξ ή για να βρεις σύντροφο, και μην παίρνεις το προφίλ κάποιου για πρόσκληση. Αν ψάχνεις έρωτα, υπάρχουν εκατό εφαρμογές γι’ αυτό. Αυτή δεν είναι μία από αυτές.</p>
+        <div class="pills"><span class="dont">φλερτ ή προτάσεις για ραντεβού</span><span class="do">κάνε έναν αληθινό φίλο</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>🩹</span>
+      <div>
+        <h3>Βίαιο περιεχόμενο και αυτοτραυματισμός</h3>
+        <p>Μη στέλνεις βίαιες ή αιματηρές εικόνες, και μην εξυμνείς, μην ενθαρρύνεις και μη δίνεις οδηγίες για αυτοτραυματισμό, διατροφικές διαταραχές ή αυτοκτονία. Το να μιλάς ειλικρινά για την ψυχική σου υγεία είναι εντάξει και ευπρόσδεκτο. Το να σπρώχνεις κάποιον προς το κακό δεν είναι.</p>
+        <div class="pills"><span class="dont">αιματηρές εικόνες, προτροπή σε αυτοτραυματισμό</span><span class="do">ρώτα τι κάνει όποιος δεν φαίνεται καλά</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>🤖</span>
+      <div>
+        <h3>Παίξε καθαρά με την εφαρμογή</h3>
+        <p>Ένας λογαριασμός για κάθε άνθρωπο. Όχι bots, όχι αυτοματισμοί, όχι μαζική άντληση από την υδρόγειο, όχι scripts στους servers μας, και μην προσπαθείς να χαλάσεις την εφαρμογή για τους άλλους. Αν ξαναμπείς με νέο αριθμό ενώ είσαι αποκλεισμένος, είναι η ίδια παράβαση που συνεχίζεται.</p>
+        <div class="pills"><span class="dont">bots, scrapers, δεύτεροι λογαριασμοί</span><span class="do">ανέφερε ένα σφάλμα αντί να το εκμεταλλευτείς</span></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<section class="enforce">
+  <div class="wrap">
+    <div class="eyebrow">ΕΦΑΡΜΟΓΗ</div>
+    <h2>Τι γίνεται όταν κάποιος σε αναφέρει</h2>
+    <div class="steps">
+      <div>
+        <span>01</span>
+        <b>Το μπλοκάρισμα είναι άμεσο</b>
+        <p>Τη στιγμή που κάποιος σε μπλοκάρει, εξαφανίζεστε ο ένας για τον άλλον παντού: υδρόγειο, συνομιλίες, αιτήματα. Γίνεται στους servers μας και αμέσως.</p>
+      </div>
+      <div>
+        <span>02</span>
+        <b>Η αναφορά μπαίνει σε σειρά</b>
+        <p>Οι αναφορές έχουν στοιχεία: το μήνυμα, το προφίλ, τι έγινε πριν. Λογισμικό τις βάζει σε σειρά σοβαρότητας και στόχος μας είναι να τις βλέπουμε μέσα σε 24 ώρες.</p>
+      </div>
+      <div>
+        <span>03</span>
+        <b>Αποφασίζει άνθρωπος</b>
+        <p>Ανάλογα με το τι έγινε: τίποτα, αφαίρεση περιεχομένου, περιορισμός λειτουργιών, παύση ή διαγραφή του λογαριασμού. Μετράνε και η σοβαρότητα και το ιστορικό. Ένας αποκλεισμός κρατάει έως τρία χρόνια, ή έως δέκα αν κάποιος μπήκε σε κίνδυνο.</p>
+      </div>
+      <div>
+        <span>04</span>
+        <b>Σου λέμε γιατί</b>
+        <p>Παίρνεις αιτιολόγηση με το τι βρέθηκε και τι κάναμε, και αν το εντόπισε λογισμικό, και πώς να το αμφισβητήσεις.</p>
+      </div>
+    </div>
+    <p class="note">Αν πάρουμε μέτρα για τον λογαριασμό σου, σου λέμε τι κάναμε και γιατί, όπως απαιτεί η Πράξη για τις Ψηφιακές Υπηρεσίες της ΕΕ. Για να το αμφισβητήσεις, γράψε στο appeals@bleeapp.com και θα το διαβάσει άνθρωπος. Αν κάναμε λάθος, το διορθώνουμε.</p>
+    <p class="note"><b>Αναφορά χωρίς λογαριασμό.</b> Δεν χρειάζεται να είσαι στο blee για να μας πεις για κάτι παράνομο σε αυτό. Γράψε στο abuse@bleeapp.com πού βρίσκεται, γιατί πιστεύεις ότι είναι παράνομο, το όνομα και το email σου, και ότι όσα λες είναι αληθινά απ’ όσο ξέρεις. Αν αφορά σεξουαλική κακοποίηση παιδιού, δεν χρειάζεται να πεις το όνομά σου. Επιβεβαιώνουμε ότι το λάβαμε, αποφασίζει άνθρωπος, και σου λέμε τι αποφασίσαμε και πώς να διαφωνήσεις.</p>
+    <div class="buttons">
+      <a class="btn" href="mailto:abuse@bleeapp.com">ανέφερε κάτι σοβαρό</a>
+      <a class="btn ghost" href="mailto:appeals@bleeapp.com">κάνε ένσταση</a>
+    </div>
+  </div>
+</section>
+
+<section class="help">
+  <div class="card" id="private-pictures">
+    <div class="label">ΠΡΟΣΩΠΙΚΕΣ ΦΩΤΟΓΡΑΦΙΕΣ</div>
+    <b>Κάποιος μοιράστηκε προσωπική φωτογραφία σου; Ζήτησέ μας να την κατεβάσουμε.</b>
+    <p>Αν μια φωτογραφία ή ένα βίντεό σου με ερωτικό περιεχόμενο βρίσκεται στο blee χωρίς να έχεις συμφωνήσει, το αφαιρούμε μέσα σε 48 ώρες από το αίτημά σου, μαζί με κάθε αντίγραφο που θα βρούμε. Ισχύει και για εικόνες που φτιάχτηκαν ή αλλάχτηκαν με AI. Δεν χρειάζεσαι λογαριασμό. Το ζητάει ένας νόμος των ΗΠΑ, ο TAKE IT DOWN Act, από εφαρμογές σαν τη δική μας. Εμείς το κάνουμε για όλους, όπου κι αν ζουν.</p>
+    <p>Γράψε στο <a href="mailto:abuse@bleeapp.com">abuse@bleeapp.com</a> τέσσερα πράγματα:</p>
+    <ol>
+      <li>Πού βρίσκεται: στο προφίλ ποιου ή σε ποια συνομιλία, τι δείχνει και ποια μέρα την είδες. Μη στείλεις την ίδια την εικόνα.</li>
+      <li>Ότι δεν συμφώνησες να τη μοιραστούν, και ό,τι μας βοηθάει να το καταλάβουμε.</li>
+      <li>Πώς μπορούμε να σε βρούμε.</li>
+      <li>Το πλήρες όνομά σου στο τέλος: μετράει ως υπογραφή. Αν γράφεις για κάποιον άλλον, πες ότι σου το ζήτησε.</li>
+    </ol>
+    <p>Σου απαντάμε με έναν αριθμό για το αίτημά σου και σου ξαναγράφουμε όταν φύγει η εικόνα. Αν ήσουν κάτω των 18 σε αυτήν, πες το μας, γιατί το αναφέρουμε και στις αρχές.</p>
+    <a class="btn" href="mailto:abuse@bleeapp.com?subject=Take%20down%20a%20private%20picture">ζήτησε να την κατεβάσουμε</a>
+  </div>
+  <div class="card">
+    <div class="label">ΑΝ ΠΕΡΝΑΣ ΔΥΣΚΟΛΑ</div>
+    <b>Μίλα με κάποιον που μπορεί να βοηθήσει.</b>
+    <p>Το blee δεν είναι υπηρεσία για κρίσεις και δεν έχουμε τα μέσα να γίνουμε. Αν σκέφτεσαι να κάνεις κακό στον εαυτό σου, κάλεσε τον αριθμό έκτακτης ανάγκης της χώρας σου ή βρες μια γραμμή βοήθειας στο <a href="https://www.iasp.info/resources/Crisis_Centres/">iasp.info</a>, από τη Διεθνή Ένωση για την Πρόληψη της Αυτοκτονίας. Αν ανησυχείς για κάποιον στο blee, ανέφερε το μήνυμα: τις αναφορές για αυτοτραυματισμό τις παίρνουμε σοβαρά και τις διαβάζουμε πρώτες.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <div class="links">
+      <a href="/el/terms">όροι</a>
+      <a href="/el/privacy">απόρρητο</a>
+      <a href="/el/guidelines">κανόνες</a>
+      <a href="/help">βοήθεια (αγγλικά)</a>
+      <a href="/el/guidelines#private-pictures">αφαίρεση προσωπικής φωτογραφίας</a>
+    </div>
+    <small>© 2026 blee · Unity Horizon Ltd</small>
+  </div>
+</footer>
+</body>
+</html>

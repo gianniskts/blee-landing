@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>Όροι χρήσης · blee</title>
+<meta name="description" content="Η σύμβαση ανάμεσα σε εσένα και την Unity Horizon Ltd, την εταιρεία που φτιάχνει το blee.">
+<link rel="alternate" hreflang="en" href="https://bleeapp.com/terms">
+<link rel="alternate" hreflang="el" href="https://bleeapp.com/el/terms">
+<link rel="icon" href="/assets/blee-icon-180.png">
+<link rel="apple-touch-icon" href="/assets/blee-icon-180.png">
+<link rel="preload" href="/assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+  @font-face { font-family: Manrope; src: url(/assets/Manrope.ttf) format("truetype"); font-weight: 200 800; font-display: swap; }
+  /* --side: the page's side margin, wider when an iPhone on its side has its camera there. */
+  html { --side: max(24px, env(safe-area-inset-left), env(safe-area-inset-right)); scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { margin: 0; background: #FAF9FC; color: #1A0B3E; font-family: Manrope, -apple-system, system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
+  a { color: #7C3FD0; text-decoration: underline; text-underline-offset: 2px; }
+  a:hover { color: #1A0B3E; }
+  ::selection { background: #FFD43B; color: #1A0B3E; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 var(--side); }
+  .bar { position: sticky; top: 0; z-index: 60; background: rgba(250,249,252,.82); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid rgba(26,11,62,.1); }
+  .bar .wrap { height: 68px; display: flex; align-items: center; gap: 28px; }
+  a.brand { display: flex; align-items: center; gap: 11px; color: #1A0B3E; text-decoration: none; }
+  .brand img { width: 32px; height: 32px; border-radius: 9px; display: block; }
+  .brand span { font-size: 25px; font-weight: 800; letter-spacing: -.05em; line-height: 1; }
+  .fill { flex: 1; }
+  .tabs { display: flex; align-items: center; gap: 22px; }
+  .tabs a { font-size: 14px; font-weight: 700; color: rgba(26,11,62,.55); text-decoration: none; }
+  .tabs a[aria-current] { font-weight: 800; color: #1A0B3E; }
+  header { max-width: 1000px; margin: 0 auto; padding: 76px var(--side) 0; }
+  .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .18em; color: #7C3FD0; margin-bottom: 20px; }
+  h1 { margin: 0; font-size: clamp(2.4rem, 5.4vw, 4rem); font-weight: 800; letter-spacing: -.05em; line-height: .96; }
+  .meta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 22px; font-size: 14px; font-weight: 700; color: rgba(26,11,62,.5); }
+  .intro { margin: 28px 0 0; max-width: 60ch; font-size: 19px; line-height: 1.65; font-weight: 500; color: rgba(26,11,62,.72); }
+  main { max-width: 1000px; margin: 64px auto 40px; padding: 0 var(--side) 40px; display: grid; grid-template-columns: 230px 1fr; gap: 56px; align-items: start; }
+  aside { position: sticky; top: 100px; }
+  .label { font-size: 10.5px; font-weight: 800; letter-spacing: .14em; color: rgba(26,11,62,.4); margin-bottom: 14px; }
+  .toc { display: flex; flex-direction: column; gap: 9px; }
+  .toc a { font-size: 14px; font-weight: 700; color: rgba(26,11,62,.6); text-decoration: none; }
+  article { max-width: 68ch; }
+  section { padding-bottom: 44px; border-bottom: 1px solid rgba(26,11,62,.1); margin-bottom: 44px; }
+  .sh { display: flex; align-items: baseline; gap: 14px; margin-bottom: 16px; }
+  .sh span { font-size: 13px; font-weight: 800; letter-spacing: .1em; color: #FFC400; }
+  h2 { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.1; }
+  section p { margin: 0 0 16px; font-size: 17px; line-height: 1.72; font-weight: 500; color: rgba(26,11,62,.82); }
+  section ul { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 11px; }
+  /* the text sits in a span so a link inside an item stays inline */
+  section li { display: flex; gap: 12px; font-size: 17px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.82); }
+  section li::before { content: "◆"; color: #FFC400; font-weight: 800; flex-shrink: 0; }
+  .card { border: 1px solid rgba(26,11,62,.16); border-radius: 22px; padding: 36px 34px; }
+  .card b { display: block; font-size: 22px; font-weight: 800; letter-spacing: -.03em; margin-bottom: 10px; }
+  .card p { margin: 0 0 18px; font-size: 16px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.7); }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+  a.btn { background: #FFD43B; color: #1A0B3E; font-size: 15px; font-weight: 800; padding: 13px 22px; border-radius: 999px; text-decoration: none; }
+  a.btn:hover { background: #FFE270; color: #1A0B3E; }
+  a.btn.ghost { background: none; border: 1.5px solid rgba(26,11,62,.2); padding: 12px 22px; }
+  a.btn.ghost:hover { background: rgba(26,11,62,.06); }
+  footer { background: #0D0520; color: #fff; padding: 56px 0 40px; margin-top: 40px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; }
+  footer a.brand { color: #fff; }
+  footer .brand img { width: 30px; height: 30px; border-radius: 8px; }
+  footer .brand span { font-size: 23px; line-height: normal; }
+  .links { display: flex; flex-wrap: wrap; gap: 20px; }
+  .links a { font-size: 14px; font-weight: 600; color: rgba(255,255,255,.68); text-decoration: none; }
+  footer small { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.4); }
+  /* Tablets held upright, and iPhones on their side: the contents go above the text. */
+  @media (max-width: 960px) {
+    main { grid-template-columns: 1fr; gap: 40px; margin-top: 48px; }
+    aside { position: static; }
+    /* Boxes and dividers use the whole width; only the text keeps to a readable line. */
+    article { max-width: none; }
+    section p, section li, .card p { max-width: 64ch; }
+    /* Two columns where they fit. The numbers are equally wide, and a second line starts under the words. */
+    .toc { display: block; columns: 2 290px; column-gap: 24px; }
+    .toc a { display: block; break-inside: avoid; padding: 4.5px 0 4.5px 1.44em; text-indent: -1.44em; font-variant-numeric: tabular-nums; }
+  }
+  @media (max-width: 720px) {
+    header { padding-top: 48px; }
+    .card { padding: 28px 22px; }
+  }
+  @media (max-width: 600px) {
+    .tabs { display: none; }
+    .meta { flex-direction: column; align-items: flex-start; gap: 4px; }
+    .meta span:nth-child(even) { display: none; }
+  }
+  /* Phones and tablets: anything tapped with a finger is at least 44px tall. */
+  @media (max-width: 720px), (pointer: coarse) {
+    a.brand { min-height: 44px; }
+    .toc { gap: 0; }
+    .tabs a, .toc a, .links a { padding-block: 12px; line-height: 20px; }
+  }
+</style>
+</head>
+<body>
+<nav class="bar">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <div class="fill"></div>
+    <div class="tabs">
+      <a href="/el/terms" aria-current="page">όροι</a>
+      <a href="/el/privacy">απόρρητο</a>
+      <a href="/el/guidelines">κανόνες</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="eyebrow">ΝΟΜΙΚΑ</div>
+  <h1>Όροι χρήσης</h1>
+  <div class="meta"><span>Τελευταία ενημέρωση 24 Δεκεμβρίου 2026</span><span>·</span><span>Ισχύουν από 24 Δεκεμβρίου 2026</span><span>·</span><span>Unity Horizon Ltd</span><span>·</span><a href="/terms" lang="en" hreflang="en">English</a></div>
+  <p class="intro">Οι όροι αυτοί είναι σύμβαση ανάμεσα σε εσένα και την Unity Horizon Ltd, την εταιρεία που φτιάχνει το blee. Γράφτηκαν για να διαβάζονται, όχι για να κρύβουν πράγματα. Αν μία ενότητα μετράει περισσότερο από τις άλλες, είναι η 4: τι σε βγάζει από το blee.</p>
+</header>
+
+<main>
+  <aside>
+    <div class="label">ΠΕΡΙΕΧΟΜΕΝΑ</div>
+    <nav class="toc">
+      <a href="#who">01 Ποιοι είμαστε και τι είναι το blee</a>
+      <a href="#age">02 Πρέπει να είσαι 18 και πάνω</a>
+      <a href="#account">03 Ο λογαριασμός σου</a>
+      <a href="#rules">04 Τι σε βγάζει από το blee</a>
+      <a href="#content">05 Το περιεχόμενό σου και τι το κάνουμε</a>
+      <a href="#moderation">06 Αναφορές, έλεγχος και ενστάσεις</a>
+      <a href="#availability">07 Η υπηρεσία θα αλλάζει</a>
+      <a href="#money">08 Blee+ και δώρα για προσκλήσεις</a>
+      <a href="#ending">09 Πώς τελειώνει</a>
+      <a href="#liability">10 Τα όρια της ευθύνης, με απλά λόγια</a>
+      <a href="#law">11 Δίκαιο, διαφορές και αλλαγές στους όρους</a>
+      <a href="#app-store">12 Αν πήρες το blee από το App Store</a>
+    </nav>
+  </aside>
+
+  <article>
+    <section id="who">
+      <div class="sh"><span>01</span><h2>Ποιοι είμαστε και τι είναι το blee</h2></div>
+      <p>Το blee είναι εφαρμογή για iPhone. Τη λειτουργεί η “UNITY HORIZON” LTD (ЮНИТИ ХОРАЙЗЪН ЕООД), εταιρεία εγγεγραμμένη στη Βουλγαρία με αριθμό μητρώου (ЕИК) 207706939, με έδρα Ivan Mihaylov St. 1A, 3ος όροφος, γραφείο 5, 2700 Blagoevgrad, Βουλγαρία. Στους όρους αυτούς, «εμείς» και «blee» είναι αυτή η εταιρεία και «εσύ» είναι όποιος χρησιμοποιεί την εφαρμογή.</p>
+      <p>Το blee σε βοηθάει να γνωρίσεις και να μιλήσεις με νέους ανθρώπους που είναι online την ίδια ώρα με εσένα. Είναι υπηρεσία για φίλους. Δεν είναι υπηρεσία γνωριμιών, δεν είναι συνομιλία με τυχαίους αγνώστους και δεν είναι μέρος για να βρεις ερωτικό σύντροφο.</p>
+    </section>
+
+    <section id="age">
+      <div class="sh"><span>02</span><h2>Πρέπει να είσαι 18 και πάνω</h2></div>
+      <p>Το blee είναι για 18 και πάνω, και δεν μπορείς να φτιάξεις λογαριασμό αν είσαι μικρότερος. Ζητάμε την ημερομηνία γέννησής σου στην εγγραφή, ένα λογισμικό ή ένας άνθρωπος ελέγχει την ηλικία σου από τη selfie, και όταν μας αναφέρουν ότι κάποιος είναι ανήλικος, το εξετάζουμε.</p>
+      <p>Αν μάθουμε ότι ένας λογαριασμός ανήκει σε άτομο κάτω των 18, τον διαγράφουμε μαζί με τα δεδομένα του. Αν πιστεύεις ότι ένας ανήλικος έχει λογαριασμό, γράψε μας στο support@bleeapp.com και θα κάνουμε ό,τι πρέπει.</p>
+    </section>
+
+    <section id="account">
+      <div class="sh"><span>03</span><h2>Ο λογαριασμός σου</h2></div>
+      <p>Για να γραφτείς χρειάζεται ένας αριθμός κινητού που επιβεβαιώνουμε με SMS, ή Sign in with Apple, 2 έως 6 φωτογραφίες σου και ένας έλεγχος με selfie ότι είσαι εσύ σε αυτές. Τον κάνει λογισμικό αν συμφωνήσεις, ή άνθρωπος αν το προτιμάς. Ένας άνθρωπος, ένας λογαριασμός. Έχεις την ευθύνη για ό,τι γίνεται στον λογαριασμό σου, οπότε κράτα ασφαλή τον αριθμό ή το Apple ID σου.</p>
+      <p>Συμφωνείς να μας δίνεις σωστά στοιχεία: το αληθινό μικρό σου όνομα ή το όνομα που σε φωνάζουν, την αληθινή ημερομηνία γέννησής σου και φωτογραφίες που δείχνουν εσένα. Δεν επιτρέπεται να παριστάνεις άλλον άνθρωπο, μια μάρκα ή το ίδιο το blee.</p>
+    </section>
+
+    <section id="rules">
+      <div class="sh"><span>04</span><h2>Τι σε βγάζει από το blee</h2></div>
+      <p>Οι <a href="/el/guidelines">Κανόνες της κοινότητας</a> είναι μέρος αυτών των όρων και περιγράφουν αναλυτικά τι περιμένουμε. Με λίγα λόγια, δεν μπορείς να χρησιμοποιείς το blee για να:</p>
+      <ul>
+        <li><span>Παρενοχλείς, απειλείς, παρακολουθείς, εκφοβίζεις ή τρομάζεις οποιονδήποτε.</span></li>
+        <li><span>Στέλνεις ή ζητάς σεξουαλικό περιεχόμενο ή να αντιμετωπίζεις κάποιον σαν σεξουαλικό αντικείμενο, και ποτέ τίποτα που αφορά ανήλικο. Το υλικό σεξουαλικής κακοποίησης παιδιών το αναφέρουμε αμέσως στις αρχές, χωρίς καμία εξαίρεση.</span></li>
+        <li><span>Δημοσιεύεις ρητορική μίσους ή επιτίθεσαι σε ανθρώπους γι’ αυτό που είναι: φυλή, εθνοτική καταγωγή, εθνικότητα, θρησκεία, αναπηρία, φύλο, ταυτότητα φύλου ή σεξουαλικό προσανατολισμό.</span></li>
+        <li><span>Μοιράζεσαι προσωπικά στοιχεία, φωτογραφίες ή μηνύματα άλλων χωρίς να έχουν συμφωνήσει, ούτε τις φωτογραφίες που σου έδειξαν.</span></li>
+        <li><span>Διαφημίζεις, στέλνεις spam, πουλάς, προωθείς άλλη υπηρεσία, στήνεις απάτη ή ζητάς χρήματα.</span></li>
+        <li><span>Μοιράζεσαι βίαιο ή αποκρουστικό περιεχόμενο ή περιεχόμενο αυτοτραυματισμού, ή παρακινείς κάποιον να κάνει κακό στον εαυτό του.</span></li>
+        <li><span>Αυτοματοποιείς τη χρήση, αντλείς μαζικά δεδομένα, αποσυμπιλείς την εφαρμογή ή εμποδίζεις την ίδια, τους servers μας ή τους άλλους που τη χρησιμοποιούν. Ό,τι σου επιτρέπει ρητά ο νόμος, σου το επιτρέπουμε κι εμείς.</span></li>
+        <li><span>Φτιάχνεις ψεύτικους λογαριασμούς, ή ψεύτικες προσκλήσεις ή ανταλλαγές προσκλήσεων για να πάρεις δώρα.</span></li>
+        <li><span>Βρίσκεις ραντεβού, σεξ ή σύντροφο.</span></li>
+      </ul>
+    </section>
+
+    <section id="content">
+      <div class="sh"><span>05</span><h2>Το περιεχόμενό σου και τι το κάνουμε</h2></div>
+      <p>Ό,τι γράφεις και ανεβάζεις μένει δικό σου. Μας δίνεις μόνο την άδεια που χρειάζεται για να λειτουργεί η υπηρεσία, δωρεάν και μόνο για όσο το περιεχόμενό σου είναι στο blee: να αποθηκεύουμε το προφίλ και τις φωτογραφίες σου, να παραδίδουμε τα μηνύματά σου σε όποιον τα στέλνεις και να δείχνουμε το προφίλ σου σε όσους μπορούν να σε δουν. Τίποτα παραπάνω. Δεν χρησιμοποιούμε το περιεχόμενό σου σε διαφημίσεις και δεν το πουλάμε.</p>
+      <p>Επειδή το blee φιλοξενεί ό,τι ανεβάζει ο κόσμος, το ελέγχουμε αυτόματα. Οι φωτογραφίες του προφίλ ελέγχονται πριν τις δει οποιοσδήποτε άλλος, και τα ονόματα και το υπόλοιπο προφίλ λίγο αφού αποθηκευτούν. Οι συνομιλίες είναι δικές σας: ελέγχονται μόνο αν έχετε πει ναι και οι δύο, οι φωτογραφίες και τα ηχητικά πριν εμφανιστούν και τα μηνύματα την ώρα που στέλνονται. Χωρίς αυτό, η συνομιλία είναι μόνο με λόγια. Ό,τι παραβιάζει τους κανόνες κρύβεται ή απορρίπτεται και σου λέμε γιατί. Τα σοβαρά τα βλέπει άνθρωπος.</p>
+    </section>
+
+    <section id="moderation">
+      <div class="sh"><span>06</span><h2>Αναφορές, έλεγχος και ενστάσεις</h2></div>
+      <p>Μπορείς να αναφέρεις ή να μπλοκάρεις οποιονδήποτε από την κάρτα του, το προφίλ του, τη συνομιλία σας ή το αίτημά του. Το μπλοκάρισμα γίνεται στους servers μας και ισχύει και για τους δύο: παύετε να βλέπετε ο ένας τον άλλον παντού στην εφαρμογή.</p>
+      <p>Οι αναφορές μπαίνουν σε μια σειρά και στόχος μας είναι να τις βλέπουμε μέσα σε 24 ώρες. Ανάλογα με το τι θα βρούμε, μπορεί να μην κάνουμε τίποτα, να αφαιρέσουμε περιεχόμενο, να περιορίσουμε λειτουργίες, να βάλουμε τον λογαριασμό σε παύση ή να τον διαγράψουμε οριστικά. Κρατάμε κάποιον έξω δέκα χρόνια το πολύ αν έβαλε άλλον σε κίνδυνο, τρία χρόνια το πολύ για οτιδήποτε άλλο, και μέχρι να γίνει 18 αν το μόνο που έκανε ήταν να γραφτεί πολύ νωρίς. Όταν παίρνουμε μέτρα για τον λογαριασμό ή το περιεχόμενό σου, σου λέμε τι κάναμε και γιατί. Όταν αναφέρεις κάποιον, σου λέμε στην εφαρμογή αν κάναμε κάτι, όχι όμως τι έγινε με εκείνον. Αν κάποιος μοιραστεί προσωπική σου φωτογραφία ερωτικού περιεχομένου χωρίς να έχεις συμφωνήσει, την κατεβάζουμε μέσα σε 48 ώρες από το αίτημά σου: <a href="/el/guidelines#private-pictures">δες πώς το ζητάς</a>. Αν πιστεύεις ότι κάναμε λάθος, γράψε στο appeals@bleeapp.com και θα το ξαναδεί άνθρωπος. Μπορείς επίσης να πας στα δικαστήρια.</p>
+    </section>
+
+    <section id="availability">
+      <div class="sh"><span>07</span><h2>Η υπηρεσία θα αλλάζει</h2></div>
+      <p>Το blee είναι νέο προϊόν. Προσθέτουμε και αφαιρούμε λειτουργίες, και πού και πού κάτι χαλάει. Μπορεί να αλλάξουμε ή να σταματήσουμε οποιοδήποτε κομμάτι της εφαρμογής, ή να τη διακόψουμε για συντήρηση. Αν έχεις Blee+ και μια αλλαγή το κάνει καθαρά χειρότερο για εσένα, θα σου το πούμε τουλάχιστον 30 ημέρες πριν. Τότε μπορείς να σταματήσεις το Blee+ και να πάρεις πίσω τα χρήματα για τον χρόνο που δεν χρησιμοποίησες (η <a href="#money">ενότητα 8</a> λέει πώς).</p>
+      <p>Το blee εξαρτάται από το internet, από την Apple και από υποδομές που δεν ελέγχουμε. Δεν υποσχόμαστε ότι θα είναι πάντα διαθέσιμο ή ότι τα μηνύματα θα φτάνουν πάντα αμέσως.</p>
+    </section>
+
+    <section id="money">
+      <div class="sh"><span>08</span><h2>Blee+ και δώρα για προσκλήσεις</h2></div>
+      <p>Το blee είναι δωρεάν και δεν έχει διαφημίσεις. Το Blee+ είναι προαιρετική συνδρομή που προσθέτει απεριόριστα hello, να βλέπεις ποιος σου είπε γεια, να αναιρείς μια κάρτα που προσπέρασες, περισσότερες διασώσεις streak και περισσότερες θέσεις για φίλους. Πωλείται από το App Store, για μία εβδομάδα, έναν μήνα ή έξι μήνες, στην τιμή που σου δείχνει η εφαρμογή πριν αγοράσεις.</p>
+      <p>Η πληρωμή χρεώνεται στο Apple ID σου όταν επιβεβαιώσεις την αγορά. Το Blee+ ανανεώνεται αυτόματα για την ίδια διάρκεια και στην ίδια τιμή, εκτός αν κλείσεις την αυτόματη ανανέωση τουλάχιστον 24 ώρες πριν τελειώσει η περίοδος που τρέχει. Η χρέωση της ανανέωσης γίνεται μέσα στις 24 ώρες πριν από το τέλος. Μπορείς να τη διαχειριστείς ή να την ακυρώσεις στις Ρυθμίσεις του iPhone, στο όνομά σου και μετά στις Συνδρομές. Την πληρωμή την παίρνει η Apple, οπότε εκείνη κάνει και τις επιστροφές: ζήτησέ την στο <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Αν οι όροι αυτοί σου υπόσχονται χρήματα πίσω και η Apple δεν τα δώσει, γράψε μας και θα τα πληρώσουμε εμείς μέσα σε 14 ημέρες, χωρίς κανένα κόστος για εσένα. Αν είσαι καταναλωτής στην ΕΕ ή στο Ηνωμένο Βασίλειο, μπορείς επίσης να αλλάξεις γνώμη μέσα σε 14 ημέρες από την πρώτη αγορά του Blee+, χωρίς να πεις τον λόγο: στον λογαριασμό σου Apple άνοιξε το ιστορικό αγορών, διάλεξε Blee+ και πάτα την επιλογή υπαναχώρησης («Withdraw»). Η Apple το επιβεβαιώνει με email. Μπορείς να το πεις και σε εμάς και θα βοηθήσουμε. Αν διαγράψεις τον λογαριασμό σου στο blee, το Blee+ δεν ακυρώνεται.</p>
+      <p>Όταν ένας φίλος σου μπει στο blee με τον σύνδεσμό σου και περάσει τον έλεγχο με τη selfie, παίρνετε και οι δύο μία εβδομάδα Blee+, μία φορά για κάθε άτομο. Τα δώρα δεν έχουν χρηματική αξία, δεν ανταλλάσσονται και δεν μεταβιβάζονται, και μπορεί να μη δώσουμε ή να πάρουμε πίσω δώρα που κερδήθηκαν με παραβίαση των όρων.</p>
+    </section>
+
+    <section id="ending">
+      <div class="sh"><span>09</span><h2>Πώς τελειώνει</h2></div>
+      <p>Μπορείς να διαγράψεις τον λογαριασμό σου όποτε θέλεις μέσα από την εφαρμογή: στο Profile, ή στο μενού «…» όσο περιμένεις να ανοίξει το blee. Η διαγραφή αφαιρεί το προφίλ, τις φωτογραφίες, τα μηνύματα και τα αρχεία σου από τα συστήματά μας. Κάποια στοιχεία μένουν σε αντίγραφα ασφαλείας έως 180 ημέρες, και κρατάμε τα ελάχιστα που χρειάζονται για να ισχύσει μια παύση ή για να τηρήσουμε τον νόμο.</p>
+      <p>Μπορούμε να βάλουμε σε παύση ή να κλείσουμε τον λογαριασμό σου αν παραβιάσεις τους όρους, αν μας υποχρεώνει ο νόμος ή αν βάζει άλλους σε κίνδυνο. Σου λέμε γιατί και πώς να το αμφισβητήσεις, εκτός αν μας το απαγορεύει ο νόμος.</p>
+    </section>
+
+    <section id="liability">
+      <div class="sh"><span>10</span><h2>Τα όρια της ευθύνης, με απλά λόγια</h2></div>
+      <p>Λειτουργούμε το blee με φροντίδα, όμως πέρα από τον έλεγχο με τη selfie και τον έλεγχο των αναφορών δεν ερευνούμε όσους είναι εδώ, και δεν μπορούμε να υποσχεθούμε ότι κάποιος είναι αυτός που λέει. Να έχεις τον νου σου: μη στέλνεις χρήματα, μη δίνεις τη διεύθυνσή σου και πρόσεχε αν συναντήσεις κάποιον από κοντά.</p>
+      <p>Όσο το επιτρέπει ο νόμος, δεν ευθυνόμαστε για έμμεσες ή αποθετικές ζημίες ούτε για όσα κάνουν άλλοι χρήστες. Τίποτα εδώ δεν περιορίζει την ευθύνη μας για δόλο ή βαριά αμέλεια, για θάνατο ή σωματική βλάβη, ή κάθε άλλη ευθύνη που δεν μπορεί να περιοριστεί κατά το ελληνικό ή το ενωσιακό δίκαιο ή τον νόμο του τόπου όπου ζεις. Το ίδιο ισχύει για τα δικαιώματα που σου δίνει ο νόμος ως καταναλωτή.</p>
+    </section>
+
+    <section id="law">
+      <div class="sh"><span>11</span><h2>Δίκαιο, διαφορές και αλλαγές στους όρους</h2></div>
+      <p>Οι όροι αυτοί διέπονται από το ελληνικό δίκαιο και αρμόδια είναι τα ελληνικά δικαστήρια. Αν είσαι καταναλωτής, μπορείς να προσφύγεις και στα δικαστήρια του τόπου όπου ζεις, εμείς μπορούμε να στραφούμε εναντίον σου μόνο εκεί, και κρατάς κάθε δικαίωμα που σου δίνει ο νόμος του τόπου σου.</p>
+      <p>Αλλάζουμε τους όρους μόνο για καλό λόγο, όπως μια νέα λειτουργία, ένας νέος νόμος ή η ασφάλεια του κόσμου. Όταν η αλλαγή είναι ουσιαστική, σε ειδοποιούμε στην εφαρμογή τουλάχιστον 30 ημέρες πριν ισχύσει, ή με μικρότερη προθεσμία αν το απαιτεί ο νόμος ή ένας επείγων κίνδυνος. Αν δεν συμφωνείς, μπορείς να διαγράψεις τον λογαριασμό σου πριν από τότε και να πάρεις πίσω τα χρήματα για το Blee+ που δεν χρησιμοποίησες (<a href="#money">ενότητα 8</a>). Αν μείνεις, ισχύει η νέα έκδοση. Οι όροι υπάρχουν στα ελληνικά και στα <a href="/terms">αγγλικά</a>: αν κάπου διαφέρουν, ισχύει αυτό που είναι καλύτερο για εσένα. Το σημείο επαφής μας για την Πράξη για τις Ψηφιακές Υπηρεσίες (DSA) και για τις αρχές είναι το dsa@bleeapp.com, στα αγγλικά ή στα ελληνικά. Το δικό σου είναι το support@bleeapp.com.</p>
+    </section>
+
+    <section id="app-store">
+      <div class="sh"><span>12</span><h2>Αν πήρες το blee από το App Store</h2></div>
+      <p>Οι όροι αυτοί είναι ανάμεσα σε εσένα και εμάς, όχι την Apple. Υπεύθυνοι για το blee και για ό,τι υπάρχει σε αυτό είμαστε εμείς, όχι η Apple. Μπορείς να χρησιμοποιείς το blee σε κάθε συσκευή Apple που είναι δική σου ή ελέγχεις, όπως επιτρέπουν οι κανόνες του App Store, αλλά δεν μπορείς να μεταβιβάσεις αυτό το δικαίωμα σε άλλον.</p>
+      <p>Η Apple δεν έχει υποχρέωση να συντηρεί ή να υποστηρίζει το blee. Αν το blee δεν λειτουργεί όπως πρέπει, μπορείς να το πεις στην Apple, που θα σου επιστρέψει ό,τι πλήρωσες για την εφαρμογή, αν πλήρωσες κάτι. Όσο το επιτρέπει ο νόμος, αυτό είναι όλο όσο σου οφείλει η Apple. Κάθε άλλη αξίωση για το blee την αντιμετωπίζουμε εμείς: ότι έχει ελάττωμα, ότι παραβιάζει έναν νόμο ή ότι προσβάλλει δικαιώματα άλλου.</p>
+      <p>Χρησιμοποιώντας το blee βεβαιώνεις ότι δεν βρίσκεσαι σε χώρα υπό εμπάργκο των ΗΠΑ ή σε χώρα που οι ΗΠΑ έχουν καταγράψει ότι υποστηρίζει την τρομοκρατία, και ότι δεν είσαι σε κατάλογο των ΗΠΑ με απαγορευμένα ή περιορισμένα πρόσωπα. Όσο χρησιμοποιείς το blee, τήρησε και τους όρους που έχεις με άλλους, όπως με την εταιρεία κινητής σου. Η Apple και οι θυγατρικές της είναι τρίτοι ωφελούμενοι αυτών των όρων: μόλις τους αποδεχτείς, η Apple μπορεί να τους επικαλεστεί απέναντί σου.</p>
+    </section>
+
+    <div class="card">
+      <div class="label">ΕΡΩΤΗΣΕΙΣ ΓΙΑ ΤΟΥΣ ΟΡΟΥΣ</div>
+      <b>Γράψε σε άνθρωπο.</b>
+      <p>“UNITY HORIZON” LTD (ЮНИТИ ХОРАЙЗЪН ЕООД) · ЕИК 207706939 · ΑΦΜ/ΦΠΑ BG207706939 · Ivan Mihaylov St. 1A, 3ος όροφος, γραφείο 5, 2700 Blagoevgrad, Βουλγαρία. Απαντάμε στα email υποστήριξης μέσα σε δύο εργάσιμες ημέρες.</p>
+      <div class="buttons">
+        <a class="btn" href="mailto:support@bleeapp.com">support@bleeapp.com</a>
+        <a class="btn ghost" href="mailto:dsa@bleeapp.com">Σημείο επαφής DSA</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <div class="links">
+      <a href="/el/terms">όροι</a>
+      <a href="/el/privacy">απόρρητο</a>
+      <a href="/el/guidelines">κανόνες</a>
+      <a href="/help">βοήθεια (αγγλικά)</a>
+      <a href="/el/guidelines#private-pictures">αφαίρεση προσωπικής φωτογραφίας</a>
+    </div>
+    <small>© 2026 blee · Unity Horizon Ltd</small>
+  </div>
+</footer>
+</body>
+</html>
