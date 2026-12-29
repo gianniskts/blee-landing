@@ -636,19 +636,22 @@
           ctx.globalAlpha = Math.min(1, (depth - .05) * 5);
           ctx.drawImage(badges[i], x - side / 2, y - side / 2, side, side);
         }
-        ctx.globalAlpha = 1;
 
-        // Three names at most, whoever's online and nearest first, and only where there's room:
-        // over nobody's face and no other name.
+        // Three names at most, only of people online, nearest first and where there's room: over
+        // no other name and nobody's face or, of whoever has stepped back, the head in its middle.
         ctx.font = '800 11px Manrope';
         ctx.textBaseline = 'middle';
-        const taken = front.map(({ x, y, size }) => [x - 26 * size, y - 26 * size, x + 26 * size, y + 26 * size]);
-        for (const { name, country, x, y, size } of front.reverse()) {
+        const taken = front.map(({ i, x, y, size }) => {
+          const r = (i % 2 ? 13 : 26) * size;
+          return [x - r, y - r, x + r, y + r];
+        });
+        for (const { name, country, x, y, depth, size } of front.filter(({ i }) => i % 2 === 0).reverse()) {
           const w = ctx.measureText(name).width, width = w + ctx.measureText(country).width + 17;
           const left = x - width / 2, middle = y + 26 * size + 13;
           const tag = [left, middle - 8.5, left + width, middle + 8.5];
           if (taken.some(([l, t, r, b]) => l < tag[2] && tag[0] < r && t < tag[3] && tag[1] < b)) continue;
           if (taken.push(tag) > front.length + 3) break;
+          ctx.globalAlpha = Math.min(1, (depth - .05) * 5);
           ctx.fillStyle = '#fff';
           ctx.beginPath();
           ctx.roundRect(left, middle - 8.5, width, 17, 8);
@@ -658,6 +661,7 @@
           ctx.fillStyle = '#6F6685';
           ctx.fillText(country, left + 10 + w, middle);
         }
+        ctx.globalAlpha = 1;
       };
 
       // The surface follows the finger, and a flick keeps it turning.
