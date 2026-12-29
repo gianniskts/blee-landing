@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>blee — meet the world. make real ones.</title>
-<meta name="description" content="A whole planet of people is online right now. Spin the globe, tap someone, start talking. No swiping for love, just real friends, everywhere. Free on iPhone.">
+<meta name="description" content="A whole planet of people to meet. Spin the globe, tap someone, start talking. No swiping for love, just real friends, everywhere. Free on iPhone.">
 <meta name="apple-itunes-app" content="app-id=APP_APPLE_ID">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="blee">
 <meta property="og:title" content="blee — meet the world. make real ones.">
-<meta property="og:description" content="A whole planet of people is online right now. Spin the globe, tap someone, start talking. Free on iPhone.">
+<meta property="og:description" content="A whole planet of people to meet. Spin the globe, tap someone, start talking. Free on iPhone.">
 <meta property="og:image" content="https://bleeapp.com/assets/share-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -247,7 +247,7 @@
   <div class="wrap">
     <div>
       <h1>meet the world.<br>make <span>real ones</span>.</h1>
-      <p class="lede">there's a whole planet of people online <em>right now</em>. spin it, tap someone, start talking. no swiping for love, just real friends, everywhere. 🌍</p>
+      <p class="lede">there's a whole planet of people <em>to meet</em>. spin it, tap someone, start talking. no swiping for love, just real friends, everywhere. 🌍</p>
       <div class="ctas">
         <a class="cta" href="#get"><svg width="17" height="20" viewBox="0 0 14 17" fill="#1A0B3E" aria-hidden="true"><path d="M11.6 8.9c0-2 1.6-2.9 1.7-3-.9-1.4-2.4-1.5-2.9-1.6-1.2-.1-2.3.7-2.9.7-.6 0-1.5-.7-2.5-.7C3.7 4.3 2.4 5.1 1.7 6.3.3 8.8 1.3 12.5 2.7 14.5c.7 1 1.5 2.1 2.5 2 1-.1 1.3-.6 2.5-.6s1.5.6 2.5.6 1.7-1 2.4-2c.5-.7.7-1.1 1.1-1.9-2.1-.8-2.1-3.6-2.1-3.7zM9.6 2.9c.5-.6.9-1.5.8-2.4-.8 0-1.7.5-2.3 1.2-.5.6-.9 1.5-.8 2.3.9.1 1.8-.4 2.3-1.1z"/></svg>Download for iPhone</a>
         <a class="ghost" href="#how">see how it works</a>
@@ -297,7 +297,7 @@
   <div class="wrap reveal">
     <div class="eyebrow">WHY BLEE</div>
     <h2>every other app asks<br>“do you like this face?”</h2>
-    <p class="lede">blee asks <em>who's awake right now</em> — and puts them on a planet you can spin.</p>
+    <p class="lede">blee asks <em>who's out there</em> — and puts them on a planet you can spin.</p>
     <div class="cards">
       <div class="card">
         <span>🌍</span>
@@ -308,8 +308,8 @@
       <div class="card">
         <span>⚡</span>
         <s>matches that never message</s>
-        <b>people online this second</b>
-        <p>no “matched 3 weeks ago.” everyone on the globe is awake and in the app right now, so a hi gets answered.</p>
+        <b>people who are around</b>
+        <p>no “matched 3 weeks ago.” everyone on the globe was here in the last three days, and the green mark shows who’s in the app right now.</p>
       </div>
       <div class="card">
         <span>💬</span>
@@ -339,7 +339,7 @@
           </div>
         </div>
         <div class="step"><span>01</span><h3>spin the world</h3></div>
-        <p>in the app, every face is a real person online right now, and the shaded side is where it’s night. drag the planet, watch it turn, see who's up in Lagos, Osaka, São Paulo.</p>
+        <p>in the app, every face is a real person, the green mark shows who’s online right now, and the shaded side is where it’s night. drag the planet, watch it turn, see who's up in Lagos, Osaka, São Paulo.</p>
       </div>
 
       <div class="reveal">
@@ -375,8 +375,8 @@
     <div class="cards">
       <div class="card">
         <div><span>🌍</span><small style="color:#5BFFC0">THE GLOBE</small></div>
-        <h3>who’s awake, everywhere</h3>
-        <p>everyone online on one little earth, roughly where they live, never at an address. filter by country, age or vibe if you want — or just spin.</p>
+        <h3>who’s around, everywhere</h3>
+        <p>everyone on one little earth, whoever’s online first, roughly where they live, never at an address. filter by country, age or vibe if you want — or just spin.</p>
       </div>
       <div class="card">
         <div><span>👋</span><small style="color:#FFD43B">INSTANT</small></div>
@@ -437,7 +437,7 @@
     </details>
     <details name="faq">
       <summary>what does the globe actually show?</summary>
-      <p>real people who have blee open right now. when someone closes it, their face leaves the globe within minutes — that is the whole point.</p>
+      <p>real people who were here in the last three days. a green mark means they have blee open right now, and they come first. when someone closes it, the mark goes within minutes.</p>
     </details>
     <details name="faq">
       <summary>do i need a phone number?</summary>
@@ -519,6 +519,7 @@
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     // Who's on the globe, in the order of faces.webp: name, country, and their spot on the sphere.
+    // Every other one is online.
     const PEOPLE = [
       ['Aiko', 'JP', -.491, .577, -.653], ['Leo', 'IT', .802, .550, .234], ['Jordan', 'NG', .963, .240, -.121],
       ['Eleni', 'GR', .658, .632, -.409], ['Sam', 'US', -.036, .718, .695], ['Zuri', 'KE', .715, .034, -.699],
@@ -570,6 +571,13 @@
         g.fill();
         g.shadowColor = 'transparent';
         g.drawImage(faces, i * 96, 0, 96, 96, BADGE / 2 - 23, BADGE / 2 - 23, 46, 46);
+        if (i % 2) return c;
+        for (const [color, r] of [['#fff', 5.5], ['#1FBF84', 3.3]]) {
+          g.fillStyle = color;
+          g.beginPath();
+          g.arc(BADGE / 2 + 16.6, BADGE / 2 + 16.6, r, 0, TURN);
+          g.fill();
+        }
         return c;
       };
 
@@ -620,22 +628,27 @@
 
         const front = PEOPLE.map(([name, country, ...spot], i) => {
           const [x, y, depth] = turn(spot);
-          return { name, country, i, x: X + x * R, y: Y - y * R, depth };
-        }).filter((p) => p.depth > .05).sort((a, b) => a.depth - b.depth);
+          return { name, country, i, x: X + x * R, y: Y - y * R, depth, size: (30 + 16 * depth) / 46 * (i % 2 ? .7 : 1) };
+        }).filter((p) => p.depth > .05).sort((a, b) => b.i % 2 - a.i % 2 || a.depth - b.depth);
 
-        for (const { i, x, y, depth } of front) {
-          const size = (30 + 16 * depth) / 46 * BADGE;
+        for (const { i, x, y, depth, size } of front) {
+          const side = BADGE * size;
           ctx.globalAlpha = Math.min(1, (depth - .05) * 5);
-          ctx.drawImage(badges[i], x - size / 2, y - size / 2, size, size);
+          ctx.drawImage(badges[i], x - side / 2, y - side / 2, side, side);
         }
         ctx.globalAlpha = 1;
 
-        // The three nearest wear their names, above every face.
+        // Three names at most, whoever's online and nearest first, and only where there's room:
+        // over nobody's face and no other name.
         ctx.font = '800 11px Manrope';
         ctx.textBaseline = 'middle';
-        for (const { name, country, x, y, depth } of front.slice(-3)) {
+        const taken = front.map(({ x, y, size }) => [x - 26 * size, y - 26 * size, x + 26 * size, y + 26 * size]);
+        for (const { name, country, x, y, size } of front.reverse()) {
           const w = ctx.measureText(name).width, width = w + ctx.measureText(country).width + 17;
-          const left = x - width / 2, middle = y + 29 + 8 * depth;
+          const left = x - width / 2, middle = y + 26 * size + 13;
+          const tag = [left, middle - 8.5, left + width, middle + 8.5];
+          if (taken.some(([l, t, r, b]) => l < tag[2] && tag[0] < r && t < tag[3] && tag[1] < b)) continue;
+          if (taken.push(tag) > front.length + 3) break;
           ctx.fillStyle = '#fff';
           ctx.beginPath();
           ctx.roundRect(left, middle - 8.5, width, 17, 8);
