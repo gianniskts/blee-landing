@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aide et contact · blee</title>
+<meta name="description" content="Des réponses sur les coucous, les photos, la vérification par selfie, les invitations, Blee+ et ton compte, et comment écrire aux personnes qui font blee.">
+<meta name="theme-color" content="#FAF9FC">
+<link rel="alternate" hreflang="en" href="https://bleeapp.com/help">
+<link rel="alternate" hreflang="es" href="https://bleeapp.com/es/help">
+<link rel="alternate" hreflang="fr" href="https://bleeapp.com/fr/help">
+<link rel="icon" href="/assets/blee-icon-180.png">
+<link rel="apple-touch-icon" href="/assets/blee-icon-180.png">
+<link rel="preload" href="/assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+  @font-face { font-family: Manrope; src: url(/assets/Manrope.ttf) format("truetype"); font-weight: 200 800; font-display: swap; }
+  * { box-sizing: border-box; }
+  /* --side: the page's side margin, wider when an iPhone on its side has its camera there. */
+  html { --side: max(24px, env(safe-area-inset-left), env(safe-area-inset-right)); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { margin: 0; background: #FAF9FC; color: #1A0B3E; font-family: Manrope, -apple-system, system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
+  a { color: #7C3FD0; text-underline-offset: 2px; }
+  a:hover { color: #1A0B3E; }
+  a:focus-visible, summary:focus-visible { outline: 3px solid #7C3FD0; outline-offset: 3px; border-radius: 6px; }
+  ::selection { background: #FFD43B; color: #1A0B3E; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 var(--side); }
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(250,249,252,.82); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid rgba(26,11,62,.1); }
+  nav .wrap { height: 68px; display: flex; align-items: center; gap: 22px; }
+  .brand { display: flex; align-items: center; gap: 11px; margin-right: auto; color: #1A0B3E; text-decoration: none; }
+  .brand img { width: 32px; height: 32px; border-radius: 9px; display: block; }
+  .brand span { font-size: 25px; font-weight: 800; letter-spacing: -.05em; line-height: 1; }
+  nav a.tab { font-size: 14px; font-weight: 700; color: rgba(26,11,62,.55); text-decoration: none; }
+  nav a.tab:hover { color: #1A0B3E; }
+  header { padding: 72px 0 0; }
+  .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .18em; color: #7C3FD0; margin-bottom: 20px; }
+  h1 { margin: 0; font-size: clamp(2.4rem, 5.4vw, 4rem); font-weight: 800; letter-spacing: -.05em; line-height: .96; }
+  .langs { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 22px; font-size: 14px; font-weight: 700; }
+  .intro { margin: 24px 0 0; max-width: 56ch; font-size: 19px; line-height: 1.65; font-weight: 500; color: rgba(26,11,62,.72); }
+  .contacts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 36px; }
+  .contact { display: block; border: 1px solid rgba(26,11,62,.14); border-radius: 18px; padding: 22px 20px; text-decoration: none; color: #1A0B3E; transition: border-color .15s ease, background-color .15s ease; }
+  .contact:hover { border-color: rgba(124,63,208,.5); background: rgba(124,63,208,.04); color: #1A0B3E; }
+  .contact b { display: block; font-size: 16px; font-weight: 800; letter-spacing: -.02em; overflow-wrap: anywhere; }
+  .contact span { display: block; margin-top: 8px; font-size: 14px; line-height: 1.5; font-weight: 600; color: rgba(26,11,62,.62); }
+  h2 { margin: 72px 0 18px; font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 800; letter-spacing: -.035em; }
+  details { border-top: 1px solid rgba(26,11,62,.12); }
+  details:last-of-type { border-bottom: 1px solid rgba(26,11,62,.12); }
+  summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 20px 0; font-size: 18px; font-weight: 800; letter-spacing: -.02em; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; flex-shrink: 0; font-size: 24px; font-weight: 600; color: #7C3FD0; transition: transform .2s ease; }
+  details[open] summary::after { transform: rotate(45deg); }
+  details p { margin: 0 0 20px; max-width: 64ch; font-size: 16.5px; line-height: 1.7; font-weight: 500; color: rgba(26,11,62,.8); }
+  .fine { margin: 56px 0 0; font-size: 14px; line-height: 1.6; font-weight: 600; color: rgba(26,11,62,.55); }
+  footer { background: #0D0520; color: #fff; padding: 56px 0 40px; margin-top: 88px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; }
+  footer .brand { margin: 0; color: #fff; }
+  footer .links { display: flex; flex-wrap: wrap; gap: 20px; }
+  footer .links a { font-size: 14px; font-weight: 600; color: rgba(255,255,255,.68); text-decoration: none; }
+  footer .links a:hover { color: #fff; }
+  footer small { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.4); }
+  /* Phones and tablets: anything tapped with a finger is at least 44px tall. */
+  @media (max-width: 720px), (pointer: coarse) {
+    .brand { min-height: 44px; }
+    nav a.tab, .langs a, footer .links a { padding-block: 12px; line-height: 20px; }
+    /* Inside a sentence the padding widens the target without moving the lines. */
+    p a { padding-block: 13px; }
+  }
+  @media (max-width: 720px) {
+    .contacts { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    nav a.tab { display: none; }
+  }
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <a class="tab" href="/fr/terms">conditions</a>
+    <a class="tab" href="/fr/privacy">confidentialité</a>
+    <a class="tab" href="/fr/guidelines">règles</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header>
+    <div class="eyebrow">AIDE</div>
+    <h1>Aide et contact</h1>
+    <div class="langs"><a href="/help" lang="en" hreflang="en">English</a><a href="/es/help" lang="es" hreflang="es">Español</a></div>
+    <p class="intro">la plupart des réponses sont plus bas. si tu ne trouves pas la tienne, écris à <a href="mailto:hello@unity-horizon.com?subject=blee">hello@unity-horizon.com</a> : une personne lit chaque e‑mail et répond sous deux jours ouvrés.</p>
+    <div class="contacts">
+      <a class="contact" href="mailto:hello@unity-horizon.com?subject=blee"><b>demander de l’aide</b><span>questions, bugs, ton compte, Blee+</span></a>
+      <a class="contact" href="mailto:hello@unity-horizon.com?subject=blee%20report"><b>signaler</b><span>quelqu’un ou quelque chose que tu as vu. dans l’app, c’est plus rapide : Bloquer et signaler, sur son profil</span></a>
+      <a class="contact" href="mailto:hello@unity-horizon.com?subject=blee%20appeal"><b>contester</b><span>nous avons limité ton compte ou retiré quelque chose, et tu penses que c’est une erreur</span></a>
+    </div>
+  </header>
+
+  <h2>Utiliser blee</h2>
+  <details>
+    <summary>comment marchent les coucous ?</summary>
+    <p>tu as 5 coucous par jour, pour le globe et Instant ensemble. ils reviennent à minuit, heure locale. avec Blee+, ils sont illimités. répondre à une demande de discussion ne coûte jamais de coucou.</p>
+  </details>
+  <details>
+    <summary>pourquoi je ne vois pas ses photos ?</summary>
+    <p>les photos restent privées jusqu’à ce que vous choisissiez tous les deux de les révéler. quand le Hi Score d’une discussion atteint 25, l’un de vous peut le demander, et les photos n’apparaissent que si vous dites oui tous les deux.</p>
+  </details>
+  <details>
+    <summary>c’est quoi, la vérification des discussions ?</summary>
+    <p>un logiciel qui cherche les abus dans une discussion avant qu’ils s’affichent. il ne regarde que si vous avez dit oui tous les deux, et on te pose la question à la première discussion que tu ouvres. les photos et les notes vocales ont besoin de vos deux oui : si tu ne peux pas en envoyer, il en manque un. les mots passent toujours : sans la vérification, ton iPhone masque tout seul les pires, en anglais seulement.</p>
+    <p>change ta réponse quand tu veux : ouvre Profil, puis Confidentialité et sécurité, puis Vérification des discussions.</p>
+  </details>
+  <details>
+    <summary>mon mini‑moi n’a pas ma couleur de peau</summary>
+    <p>un logiciel la devine à partir de ta photo principale, et il peut se tromper. choisis la tienne dans Profil, puis À propos de toi. elle reste, quelle que soit la photo que tu ajoutes ensuite.</p>
+  </details>
+  <details>
+    <summary>c’est quoi, la vérification par selfie ?</summary>
+    <p>à l’inscription, blee prend un selfie, vérifie que c’est bien toi sur tes photos et que tu as 18 ans ou plus, puis le supprime. pour cela, un logiciel d’Amazon mesure ton visage, si tu l’acceptes. tu as 3 essais par jour ; ensuite, réessaie le lendemain. s’il estime que tu as moins de 18 ans, une personne vérifie.</p>
+    <p>tu préfères qu’on ne mesure pas ton visage ? touche « Vérification humaine (24 h max) », et une personne de chez blee regarde le selfie sous 24 heures. les photos que tu ajoutes ensuite sont vérifiées de la même façon.</p>
+  </details>
+  <details>
+    <summary>combien d’amis puis-je avoir ?</summary>
+    <p>7 à la fois, ou 15 avec Blee+. quand il n’y a plus de place, tu peux en faire en laissant partir quelqu’un, et on ne lui dira pas que c’était toi.</p>
+  </details>
+
+  <details>
+    <summary>le code n’arrive pas. que faire ?</summary>
+    <p>il y a des pays où nous ne pouvons pas encore envoyer de SMS. touche « Continuer avec Apple », sous le numéro : pas besoin de SMS. si tu as déjà un compte avec ton numéro, écris à hello@unity-horizon.com.</p>
+  </details>
+
+  <h2>Invitations</h2>
+  <details>
+    <summary>comment marchent les invitations ?</summary>
+    <p>partage ton lien depuis l’app. quand un ami l’utilise pour s’inscrire et réussit la vérification par selfie, vous recevez chacun une semaine de Blee+. chaque personne compte une seule fois. avec 3 amis, tu obtiens l’anneau doré.</p>
+  </details>
+  <details>
+    <summary>j’ai installé blee grâce à une invitation. comment l’ajouter ?</summary>
+    <p>copie le lien que ton ami t’a envoyé, ouvre blee et touche Coller sur le premier écran. ou touche à nouveau le lien une fois blee installé, et il s’ouvre avec ton invitation.</p>
+  </details>
+
+  <h2>Blee+ et paiements</h2>
+  <details>
+    <summary>comment résilier Blee+ ?</summary>
+    <p>Blee+ est facturé par Apple. sur ton iPhone, ouvre Réglages, touche ton nom, puis Abonnements, puis Blee+, et désactive-le au moins 24 heures avant le renouvellement. supprimer ton compte blee ne le résilie pas.</p>
+  </details>
+  <details>
+    <summary>comment demander un remboursement ?</summary>
+    <p>Apple gère tous les paiements et remboursements. fais ta demande sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. dans l’UE et au Royaume-Uni, tu peux changer d’avis dans les 14 jours suivant ton premier achat de Blee+, sans donner de raison : dans ton compte Apple, ouvre l’historique d’achats, choisis Blee+ et touche l’option de rétractation (« Withdraw »).</p>
+  </details>
+  <details>
+    <summary>j’ai payé, mais je n’ai pas Blee+</summary>
+    <p>ouvre Blee+ dans l’app et touche Restaurer. si ça ne suffit pas, écris à hello@unity-horizon.com avec la date de l’achat.</p>
+  </details>
+
+  <h2>Ta sécurité et ton compte</h2>
+  <details>
+    <summary>comment bloquer ou signaler quelqu’un ?</summary>
+    <p>touche le drapeau sur sa carte ou dans la discussion, ou ouvre son profil et touche Bloquer et signaler, ou touche Bloquer sur une demande de discussion. le blocage marche dans les deux sens et commence tout de suite. nous faisons de notre mieux pour qu’une personne lise chaque signalement sous 24 heures, et nous te disons dans l’app si nous avons agi. si quelqu’un est en danger, appelle d’abord le numéro d’urgence de ton pays.</p>
+  </details>
+  <details>
+    <summary>mon compte a été limité</summary>
+    <p>l’app te dit ce que nous avons fait et pourquoi. si tu penses que c’est une erreur, écris à hello@unity-horizon.com depuis n’importe quelle adresse, avec le numéro de téléphone ou le compte Apple de ton inscription, et une personne réexaminera la décision.</p>
+  </details>
+  <details>
+    <summary>j’ai mis une mauvaise date de naissance et je ne peux pas entrer</summary>
+    <p>sur cet écran, touche « contacter l’assistance ». l’e‑mail qui s’ouvre a un code dans son objet : laisse-le, et donne-nous ta vraie date de naissance. une personne le lit et te rouvre l’accès à blee.</p>
+  </details>
+  <details>
+    <summary>blee dit que mon compte Apple est celui d’une personne de moins de 18 ans</summary>
+    <p>dans certains endroits, comme au Texas, la loi oblige les apps à demander ton âge à Apple. si ta date de naissance y est fausse, corrige-la sur ton iPhone : ouvre Réglages, touche ton nom, puis Informations personnelles, puis ta date de naissance. ensuite, ouvre blee et touche à nouveau Commencer.</p>
+  </details>
+  <details>
+    <summary>quelqu’un a partagé une image intime de moi</summary>
+    <p>nous la retirons sous 48 heures, que tu aies un compte ou non. <a href="/fr/guidelines#private-pictures">voici comment le demander</a>.</p>
+  </details>
+  <details>
+    <summary>comment corriger mon prénom ou ma date de naissance ?</summary>
+    <p>écris à hello@unity-horizon.com et une personne le change. qui tu es, avec qui tu veux faire connaissance, où tu vis et ce que tu aimes, tu peux le changer toi-même dans l’app : ouvre Profil, puis À propos de toi.</p>
+  </details>
+  <details>
+    <summary>comment supprimer mon compte ?</summary>
+    <p>dans l’app, ouvre Profil et touche Supprimer le compte. tu attends encore l’ouverture de blee ? c’est dans le menu « … », en haut. c’est immédiat, et ton profil, tes photos et tes messages partent avec. ce que nous gardons ensuite, et pourquoi, est dans la <a href="/fr/privacy">politique de confidentialité</a>.</p>
+  </details>
+
+  <p class="fine">autorités, injonctions de retrait de contenus terroristes et point de contact du règlement européen sur les services numériques : <a href="mailto:hello@unity-horizon.com?subject=blee%20DSA">hello@unity-horizon.com</a>, en anglais, en grec ou en bulgare. blee est une application de « UNITY HORIZON » LTD (ЮНИТИ ХОРАЙЗЪН ЕООД), Ivan Mihaylov St. 1A, 3e étage, bureau 5, 2700 Blagoevgrad, Bulgarie.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <div class="links">
+      <a href="/fr/terms">conditions</a>
+      <a href="/fr/privacy">confidentialité</a>
+      <a href="/fr/guidelines">règles</a>
+      <a href="mailto:hello@unity-horizon.com?subject=blee">assistance</a>
+      <a href="/fr/guidelines#private-pictures">retirer une image intime</a>
+      <a href="/health-data">données de santé (washington)</a>
+    </div>
+    <small>© 2026 blee · Unity Horizon Ltd</small>
+  </div>
+</footer>
+</body>
+</html>

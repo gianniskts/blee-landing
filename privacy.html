@@ -8,6 +8,8 @@
 <meta name="description" content="How blee handles your data: no ads, no cross-app tracking, no GPS, one-tap account deletion. GDPR · Regulation (EU) 2016/679.">
 <link rel="alternate" hreflang="en" href="https://bleeapp.com/privacy">
 <link rel="alternate" hreflang="el" href="https://bleeapp.com/el/privacy">
+<link rel="alternate" hreflang="es" href="https://bleeapp.com/es/privacy">
+<link rel="alternate" hreflang="fr" href="https://bleeapp.com/fr/privacy">
 <link rel="icon" href="/assets/blee-icon-180.png">
 <link rel="apple-touch-icon" href="/assets/blee-icon-180.png">
 <link rel="preload" href="/assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
@@ -33,6 +35,7 @@
   .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .18em; color: #7C3FD0; margin-bottom: 20px; }
   h1 { margin: 0; font-size: clamp(2.4rem, 5.4vw, 4rem); font-weight: 800; letter-spacing: -.05em; line-height: .96; }
   .meta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 22px; font-size: 14px; font-weight: 700; color: rgba(26,11,62,.5); }
+  .langs { display: flex; flex-wrap: wrap; gap: 14px; }
   .intro { margin: 28px 0 0; max-width: 60ch; font-size: 19px; line-height: 1.65; font-weight: 500; color: rgba(26,11,62,.72); }
   .pledges { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 34px; }
   .pledge { border: 1px solid rgba(26,11,62,.14); border-radius: 18px; padding: 22px 20px; }
@@ -112,7 +115,7 @@
   @media (max-width: 720px), (pointer: coarse) {
     a.brand { min-height: 44px; }
     .toc { gap: 0; }
-    .tabs a, .toc a, .links a { padding-block: 12px; line-height: 20px; }
+    .tabs a, .langs a, .toc a, .links a { padding-block: 12px; line-height: 20px; }
     /* Hyphenated words in headings stay whole. */
     .nobr { white-space: nowrap; }
   }
@@ -134,7 +137,7 @@
 <header>
   <div class="eyebrow">LEGAL</div>
   <h1>Privacy Policy</h1>
-  <div class="meta"><span>Last updated 29 December 2026</span><span>·</span><span>GDPR · Regulation (EU) 2016/679</span><span>·</span><a href="/el/privacy" lang="el" hreflang="el">Ελληνικά</a></div>
+  <div class="meta"><span>Last updated 1 January 2027</span><span>·</span><span>GDPR · Regulation (EU) 2016/679</span><span>·</span><div class="langs"><a href="/el/privacy" lang="el" hreflang="el">Ελληνικά</a><a href="/es/privacy" lang="es" hreflang="es">Español</a><a href="/fr/privacy" lang="fr" hreflang="fr">Français</a></div></div>
   <p class="intro">The short version: we collect your phone number or Apple ID and one selfie so we know you are a real adult, the profile and photos you choose to share, and the messages you send so we can deliver them. The selfie is deleted as soon as the check ends. We do not sell any of it, we show no ads, and we do not track you across other apps or websites.</p>
   <div class="pledges">
     <div class="pledge">
@@ -197,7 +200,7 @@
         <div class="tr">
           <span>Selfie check</span>
           <span>At signup your phone asks you to turn your head, to see that you are really there. That video never leaves your phone; one still picture does. If you agree, software at Amazon measures the face in it and in your photos (this is biometric data), to check that they show the same person and to estimate your age. If you would rather not, a person at blee compares them by eye instead.</span>
-          <span>The measurements are never stored. The selfie is deleted as soon as the check ends, or as soon as a person has decided, whatever the result, and within a day if the check is cut off. The result, and which text you agreed to and when, stay until you delete your account</span>
+          <span>The measurements are never stored. The selfie is deleted as soon as the check ends, or as soon as a person has decided, whatever the result, and within a day if the check is cut off. The result, and which text you agreed to, in which language and when, stay until you delete your account</span>
         </div>
         <div class="tr">
           <span>Messages &amp; chat media</span>
@@ -211,7 +214,7 @@
         </div>
         <div class="tr">
           <span>Hellos, friends and streaks</span>
-          <span>Who you said hi to or passed on, who you are friends with, your streaks and Hi Scores. The app needs them to count your hellos, keep your friendships and make your weekly recap.</span>
+          <span>Who you said hi to or passed on and which language you had blee in, who you are friends with, your streaks and Hi Scores. The app needs them to count your hellos, suggest a first line in your language, keep your friendships and make your weekly recap.</span>
           <span>Hellos and passes: 30 days. The rest until you delete your account</span>
         </div>
         <div class="tr">
@@ -304,7 +307,7 @@
       <p>These companies help us run blee. Google, Anthropic, Amazon and Slack are our processors: they handle your data only on our instructions. Apple works under its own terms with you.</p>
       <ul>
         <li><span>Google Ireland / Google Cloud (Firebase) — sign-in, database, file storage, server functions, live typing, push notifications and crash reporting. Our database, files and server functions are in the EU (europe-west8, Milan), with live typing and some scheduled jobs in europe-west1 (Belgium). Sign-in runs in the United States. Push notifications, crash reports and Google Cloud Vision, which screens each profile photo, and the photos in chats with checks, for nudity and violence, can run wherever Google has servers. Gemini, Google’s AI, reads profiles that are not in plain English, to find what our rules forbid. In chats where you have both said yes to checks, it does the same with messages and answers, and listens to voice notes. It does that in the EU, and Google does not train its models on any of it. If Google’s own systems suspect abuse, it may keep what was checked for up to 90 days, and a person there may look at it. Google Analytics for Firebase counts usage stats, only if you allow them, with no advertising identifiers. Google Workspace keeps the emails you send us.</span></li>
-        <li><span>Anthropic (Claude) — checks each profile photo: that a face is visible, that you are the only person in it, that you look like an adult and that nothing explicit is shown. It also describes your look for your avatar (skin tone, hair, glasses, an earring, a hat), which we use only to draw it (you can pick another skin tone in the app), and when two people both say hi, it writes each of them a suggested first line from their first names, city or country, song and interests. Anthropic does not use this data to train its models. It deletes it within 30 days, unless it has to keep something longer to enforce its rules or because the law says so.</span></li>
+        <li><span>Anthropic (Claude) — checks each profile photo: that a face is visible, that you are the only person in it, that you look like an adult and that nothing explicit is shown. It also describes your look for your avatar (skin tone, hair, glasses, an earring, a hat), which we use only to draw it (you can pick another skin tone in the app), and when two people both say hi, it writes each of them a suggested first line from their first names, city or country, song and interests, in the language they both use blee in or else in English. Anthropic does not use this data to train its models. It deletes it within 30 days, unless it has to keep something longer to enforce its rules or because the law says so.</span></li>
         <li><span>Amazon Web Services (Rekognition, Frankfurt) — if you agree to the face check, compares your selfie with your photos and estimates your age, and compares a photo you add later with one you already had. The selfie is deleted as soon as the check ends, and Amazon may not use it to improve its own services.</span></li>
         <li><span>Apple — Sign in with Apple, push notifications, Blee+ purchases, telling us which Apple Search Ads campaign brought you, telling other ad networks how far an install got (SKAdNetwork and AdAttributionKit), and distributing the app.</span></li>
         <li><span>Slack — tells our team that a report has come in and what it is about, without saying who is in it.</span></li>

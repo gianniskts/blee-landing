@@ -6,6 +6,9 @@
 <title>Help & contact · blee</title>
 <meta name="description" content="Answers about hellos, reveals, the selfie check, invites, Blee+ and your account, and how to reach the people behind blee.">
 <meta name="theme-color" content="#FAF9FC">
+<link rel="alternate" hreflang="en" href="https://bleeapp.com/help">
+<link rel="alternate" hreflang="es" href="https://bleeapp.com/es/help">
+<link rel="alternate" hreflang="fr" href="https://bleeapp.com/fr/help">
 <link rel="icon" href="/assets/blee-icon-180.png">
 <link rel="apple-touch-icon" href="/assets/blee-icon-180.png">
 <link rel="preload" href="/assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
@@ -30,6 +33,7 @@
   header { padding: 72px 0 0; }
   .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .18em; color: #7C3FD0; margin-bottom: 20px; }
   h1 { margin: 0; font-size: clamp(2.4rem, 5.4vw, 4rem); font-weight: 800; letter-spacing: -.05em; line-height: .96; }
+  .langs { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 22px; font-size: 14px; font-weight: 700; }
   .intro { margin: 24px 0 0; max-width: 56ch; font-size: 19px; line-height: 1.65; font-weight: 500; color: rgba(26,11,62,.72); }
   .contacts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 36px; }
   .contact { display: block; border: 1px solid rgba(26,11,62,.14); border-radius: 18px; padding: 22px 20px; text-decoration: none; color: #1A0B3E; transition: border-color .15s ease, background-color .15s ease; }
@@ -55,7 +59,7 @@
   /* Phones and tablets: anything tapped with a finger is at least 44px tall. */
   @media (max-width: 720px), (pointer: coarse) {
     .brand { min-height: 44px; }
-    nav a.tab, footer .links a { padding-block: 12px; line-height: 20px; }
+    nav a.tab, .langs a, footer .links a { padding-block: 12px; line-height: 20px; }
     /* Inside a sentence the padding widens the target without moving the lines. */
     p a { padding-block: 13px; }
   }
@@ -81,6 +85,7 @@
   <header>
     <div class="eyebrow">HELP</div>
     <h1>Help &amp; contact</h1>
+    <div class="langs"><a href="/es/help" lang="es" hreflang="es">Español</a><a href="/fr/help" lang="fr" hreflang="fr">Français</a></div>
     <p class="intro">most answers are below. if yours isn't, write to <a href="mailto:hello@unity-horizon.com?subject=blee">hello@unity-horizon.com</a>: a person reads every email and replies within two business days.</p>
     <div class="contacts">
       <a class="contact" href="mailto:hello@unity-horizon.com?subject=blee"><b>get help</b><span>questions, bugs, your account, Blee+</span></a>
@@ -119,7 +124,7 @@
 
   <details>
     <summary>the code doesn't arrive. what now?</summary>
-    <p>there are countries we can't text yet. tap "or continue with Apple" under the number instead: it needs no text. if you already have an account with your number, write to hello@unity-horizon.com.</p>
+    <p>there are countries we can't text yet. tap "Continue with Apple" under the number instead: it needs no text. if you already have an account with your number, write to hello@unity-horizon.com.</p>
   </details>
 
   <h2>Invites</h2>

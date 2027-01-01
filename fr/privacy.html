@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>Politique de confidentialité · blee</title>
+<meta name="description" content="Comment blee traite tes données : pas de publicité, pas de suivi entre applications, pas de GPS, un compte supprimé en un geste. RGPD · Règlement (UE) 2016/679.">
+<link rel="alternate" hreflang="en" href="https://bleeapp.com/privacy">
+<link rel="alternate" hreflang="el" href="https://bleeapp.com/el/privacy">
+<link rel="alternate" hreflang="es" href="https://bleeapp.com/es/privacy">
+<link rel="alternate" hreflang="fr" href="https://bleeapp.com/fr/privacy">
+<link rel="icon" href="/assets/blee-icon-180.png">
+<link rel="apple-touch-icon" href="/assets/blee-icon-180.png">
+<link rel="preload" href="/assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+  @font-face { font-family: Manrope; src: url(/assets/Manrope.ttf) format("truetype"); font-weight: 200 800; font-display: swap; }
+  /* --side: the page's side margin, wider when an iPhone on its side has its camera there. */
+  html { --side: max(24px, env(safe-area-inset-left), env(safe-area-inset-right)); scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { margin: 0; background: #FAF9FC; color: #1A0B3E; font-family: Manrope, -apple-system, system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
+  a { color: #7C3FD0; text-decoration: underline; text-underline-offset: 2px; }
+  a:hover { color: #1A0B3E; }
+  ::selection { background: #FFD43B; color: #1A0B3E; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 var(--side); }
+  .bar { position: sticky; top: 0; z-index: 60; background: rgba(250,249,252,.82); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid rgba(26,11,62,.1); }
+  .bar .wrap { height: 68px; display: flex; align-items: center; gap: 28px; }
+  a.brand { display: flex; align-items: center; gap: 11px; color: #1A0B3E; text-decoration: none; }
+  .brand img { width: 32px; height: 32px; border-radius: 9px; display: block; }
+  .brand span { font-size: 25px; font-weight: 800; letter-spacing: -.05em; line-height: 1; }
+  .fill { flex: 1; }
+  .tabs { display: flex; align-items: center; gap: 22px; }
+  .tabs a { font-size: 14px; font-weight: 700; color: rgba(26,11,62,.55); text-decoration: none; }
+  .tabs a[aria-current] { font-weight: 800; color: #1A0B3E; }
+  header { max-width: 1000px; margin: 0 auto; padding: 76px var(--side) 0; }
+  .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .18em; color: #7C3FD0; margin-bottom: 20px; }
+  h1 { margin: 0; font-size: clamp(2.4rem, 5.4vw, 4rem); font-weight: 800; letter-spacing: -.05em; line-height: .96; }
+  .meta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 22px; font-size: 14px; font-weight: 700; color: rgba(26,11,62,.5); }
+  .langs { display: flex; flex-wrap: wrap; gap: 14px; }
+  .intro { margin: 28px 0 0; max-width: 60ch; font-size: 19px; line-height: 1.65; font-weight: 500; color: rgba(26,11,62,.72); }
+  .pledges { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 34px; }
+  .pledge { border: 1px solid rgba(26,11,62,.14); border-radius: 18px; padding: 22px 20px; }
+  .pledge > span { display: block; font-size: 26px; margin-bottom: 12px; }
+  .pledge b { display: block; font-size: 17px; font-weight: 800; letter-spacing: -.025em; line-height: 1.2; }
+  .pledge p { margin: 8px 0 0; font-size: 14px; line-height: 1.55; font-weight: 600; color: rgba(26,11,62,.62); }
+  main { max-width: 1000px; margin: 64px auto 40px; padding: 0 var(--side) 40px; display: grid; grid-template-columns: 230px 1fr; gap: 56px; align-items: start; }
+  aside { position: sticky; top: 100px; }
+  .label { font-size: 10.5px; font-weight: 800; letter-spacing: .14em; color: rgba(26,11,62,.4); margin-bottom: 14px; }
+  .toc { display: flex; flex-direction: column; gap: 9px; }
+  .toc a { font-size: 14px; font-weight: 700; color: rgba(26,11,62,.6); text-decoration: none; }
+  article { max-width: 68ch; }
+  section { padding-bottom: 44px; border-bottom: 1px solid rgba(26,11,62,.1); margin-bottom: 44px; }
+  .sh { display: flex; align-items: baseline; gap: 14px; margin-bottom: 16px; }
+  .sh span { font-size: 13px; font-weight: 800; letter-spacing: .1em; color: #FFC400; }
+  h2 { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.1; }
+  /* Manrope draws (c) as ©, which is wrong in a citation. */
+  .cite { font-variant-ligatures: none; }
+  section p { margin: 0 0 16px; font-size: 17px; line-height: 1.72; font-weight: 500; color: rgba(26,11,62,.82); }
+  .table { border: 1px solid rgba(26,11,62,.14); border-radius: 16px; overflow: hidden; margin-top: 8px; }
+  .th, .tr { display: grid; grid-template-columns: 1.1fr 1.4fr 1fr; }
+  .th { background: rgba(26,11,62,.05); padding: 13px 18px; font-size: 10.5px; font-weight: 800; letter-spacing: .12em; color: rgba(26,11,62,.55); }
+  .tr { padding: 15px 18px; border-top: 1px solid rgba(26,11,62,.1); font-size: 14.5px; line-height: 1.5; }
+  .tr span:nth-child(1) { font-weight: 800; color: #1A0B3E; padding-right: 12px; }
+  .tr span:nth-child(2) { font-weight: 500; color: rgba(26,11,62,.75); padding-right: 12px; }
+  .tr span:nth-child(3) { font-weight: 700; color: rgba(26,11,62,.6); }
+  section ul { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 11px; }
+  /* the text sits in a span so a link inside an item stays inline */
+  section li { display: flex; gap: 12px; font-size: 17px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.82); }
+  section li::before { content: "◆"; color: #FFC400; font-weight: 800; flex-shrink: 0; }
+  .card { border: 1px solid rgba(26,11,62,.16); border-radius: 22px; padding: 36px 34px; }
+  .card b { display: block; font-size: 22px; font-weight: 800; letter-spacing: -.03em; margin-bottom: 10px; }
+  .card p { margin: 0 0 18px; font-size: 16px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.7); }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+  a.btn { background: #FFD43B; color: #1A0B3E; font-size: 15px; font-weight: 800; padding: 13px 22px; border-radius: 999px; text-decoration: none; }
+  a.btn:hover { background: #FFE270; color: #1A0B3E; }
+  a.btn.ghost { background: none; border: 1.5px solid rgba(26,11,62,.2); padding: 12px 22px; }
+  a.btn.ghost:hover { background: rgba(26,11,62,.06); }
+  footer { background: #0D0520; color: #fff; padding: 56px 0 40px; margin-top: 40px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; }
+  footer a.brand { color: #fff; }
+  footer .brand img { width: 30px; height: 30px; border-radius: 8px; }
+  footer .brand span { font-size: 23px; line-height: normal; }
+  .links { display: flex; flex-wrap: wrap; gap: 20px; }
+  .links a { font-size: 14px; font-weight: 600; color: rgba(255,255,255,.68); text-decoration: none; }
+  footer small { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.4); }
+  /* Tablets held upright, and iPhones on their side: the contents go above the text. */
+  @media (max-width: 960px) {
+    main { grid-template-columns: 1fr; gap: 40px; margin-top: 48px; }
+    aside { position: static; }
+    /* Boxes and dividers use the whole width; only the text keeps to a readable line. */
+    article { max-width: none; }
+    section p, section li, .card p { max-width: 64ch; }
+    /* Two columns where they fit. The numbers are equally wide, and a second line starts under the words. */
+    .toc { display: block; columns: 2 290px; column-gap: 24px; }
+    .toc a { display: block; break-inside: avoid; padding: 4.5px 0 4.5px 1.44em; text-indent: -1.44em; font-variant-numeric: tabular-nums; }
+  }
+  @media (max-width: 720px) {
+    header { padding-top: 48px; }
+    .pledges { grid-template-columns: 1fr; }
+    /* Each row stacks: the item, then why we keep it and for how long, each with its label. */
+    .th { display: none; }
+    .th + .tr { border-top: 0; }
+    .tr { grid-template-columns: 1fr; }
+    .tr span:nth-child(1), .tr span:nth-child(2) { padding-right: 0; }
+    .tr span:nth-child(2)::before, .tr span:nth-child(3)::before { display: block; margin: 12px 0 4px; font-size: 10.5px; font-weight: 800; letter-spacing: .12em; color: rgba(26,11,62,.55); }
+    .tr span:nth-child(2)::before { content: "POURQUOI"; }
+    .tr span:nth-child(3)::before { content: "DURÉE"; }
+    .card { padding: 28px 22px; }
+  }
+  @media (max-width: 600px) {
+    .tabs { display: none; }
+    .meta { flex-direction: column; align-items: flex-start; gap: 4px; }
+    .meta span:nth-child(even) { display: none; }
+  }
+  /* Phones and tablets: anything tapped with a finger is at least 44px tall. */
+  @media (max-width: 720px), (pointer: coarse) {
+    a.brand { min-height: 44px; }
+    .toc { gap: 0; }
+    .tabs a, .langs a, .toc a, .links a { padding-block: 12px; line-height: 20px; }
+    /* Hyphenated words in headings stay whole. */
+    .nobr { white-space: nowrap; }
+  }
+</style>
+</head>
+<body>
+<nav class="bar">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <div class="fill"></div>
+    <div class="tabs">
+      <a href="/fr/terms">conditions</a>
+      <a href="/fr/privacy" aria-current="page">confidentialité</a>
+      <a href="/fr/guidelines">règles</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="eyebrow">JURIDIQUE</div>
+  <h1>Politique de confidentialité</h1>
+  <div class="meta"><span>Dernière mise à jour : 1er janvier 2027</span><span>·</span><span>RGPD · Règlement (UE) 2016/679</span><span>·</span><div class="langs"><a href="/privacy" lang="en" hreflang="en">English</a><a href="/el/privacy" lang="el" hreflang="el">Ελληνικά</a><a href="/es/privacy" lang="es" hreflang="es">Español</a></div></div>
+  <p class="intro">En bref : nous recueillons ton numéro de téléphone ou ton compte Apple et un selfie pour savoir que tu es une vraie personne adulte, le profil et les photos que tu choisis de partager, et les messages que tu envoies pour pouvoir les remettre. Le selfie est supprimé dès que la vérification est terminée. Nous ne vendons rien de tout cela, nous n’affichons aucune publicité et nous ne te suivons pas sur d’autres applications ou sites web.</p>
+  <div class="pledges">
+    <div class="pledge">
+      <span>🚫</span>
+      <b>Pas de publicité, pas de suivi entre applications</b>
+      <p>Pas de SDK publicitaire et pas d’IDFA. blee n’affiche jamais la demande de suivi, car il n’a rien à demander.</p>
+    </div>
+    <div class="pledge">
+      <span>📍</span>
+      <b>Pas de GPS</b>
+      <p>Le globe te situe par pays et par fuseau horaire, pas en te suivant à la trace.</p>
+    </div>
+    <div class="pledge">
+      <span>🗑️</span>
+      <b>Tu supprimes ton compte toi-même</b>
+      <p>Directement dans l’application. Sans e‑mail, sans formulaire, sans nous attendre.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <aside>
+    <div class="label">SOMMAIRE</div>
+    <nav class="toc">
+      <a href="#collect">01 Ce que nous recueillons, et pourquoi</a>
+      <a href="#notcollect">02 Ce que nous ne recueillons pas</a>
+      <a href="#legal-basis">03 Notre base légale pour chaque usage</a>
+      <a href="#sharing">04 Qui d’autre voit tes données</a>
+      <a href="#transfers">05 Où se trouvent tes données</a>
+      <a href="#security">06 Comment nous les protégeons</a>
+      <a href="#rights">07 Tes droits</a>
+      <a href="#minors">08 blee est réservé aux adultes</a>
+      <a href="#retention">09 Supprimer ton compte</a>
+      <a href="#automated">10 Contrôles automatiques, et comment demander l’intervention d’une personne</a>
+      <a href="#changes">11 Changements de cette politique</a>
+    </nav>
+  </aside>
+
+  <article>
+    <section id="collect">
+      <div class="sh"><span>01</span><h2>Ce que nous recueillons, et pourquoi</h2></div>
+      <p>À quoi sert chaque chose, et combien de temps nous la gardons.</p>
+      <div class="table">
+        <div class="th"><span>QUOI</span><span>POURQUOI</span><span>DURÉE</span></div>
+        <div class="tr">
+          <span>Numéro de téléphone ou compte Apple</span>
+          <span>Prouve que tu es une vraie personne et identifie ton compte : un numéro que nous vérifions par SMS, ou Se connecter avec Apple. Une personne, un compte.</span>
+          <span>Jusqu’à ce que tu supprimes ton compte</span>
+        </div>
+        <div class="tr">
+          <span>Profil</span>
+          <span>Prénom, date de naissance, genre, avec qui tu veux faire connaissance, pays, ta ville si tu l’ajoutes, le fuseau horaire de ton iPhone, avatar, chanson et centres d’intérêt, et ton numéro OG si tu as rejoint blee parmi les premiers. Montré aux autres utilisateurs pour qu’ils décident s’ils te disent coucou, sauf qu’ils voient ton âge au lieu de ta date de naissance, et jamais avec qui tu veux faire connaissance.</span>
+          <span>Jusqu’à ce que tu le supprimes ou le modifies</span>
+        </div>
+        <div class="tr">
+          <span>Photos</span>
+          <span>2 à 6 photos de toi. Privées : personne ne les voit tant que vous n’avez pas tous les deux choisi de vous les révéler, sauf une personne de chez blee quand elle vérifie que c’est bien toi ou examine un signalement qui te concerne. Une photo ajoutée plus tard est comparée à une photo que tu avais déjà, pour que ton profil reste le tien : par un logiciel si tu as accepté la vérification du visage, par une personne sinon.</span>
+          <span>Jusqu’à ce que tu les supprimes ou que tu supprimes ton compte. La dernière que tu retires est gardée, cachée aux autres, jusqu’à ce qu’une nouvelle passe la vérification ou, si tu ne termines jamais ton inscription, 30 jours au plus</span>
+        </div>
+        <div class="tr">
+          <span>Vérification par selfie</span>
+          <span>À l’inscription, ton téléphone te demande de tourner la tête, pour voir que tu es vraiment là. Cette vidéo ne quitte jamais ton téléphone ; une seule image fixe le quitte. Si tu l’acceptes, un logiciel d’Amazon mesure le visage sur cette image et sur tes photos (ce sont des données biométriques), pour vérifier que c’est la même personne et estimer ton âge. Si tu ne le souhaites pas, une personne de chez blee les compare à l’œil nu.</span>
+          <span>Les mesures ne sont jamais enregistrées. Le selfie est supprimé dès que la vérification est terminée, ou dès qu’une personne a décidé, quel que soit le résultat, et en moins d’un jour si la vérification est interrompue. Le résultat, ainsi que le texte que tu as accepté, dans quelle langue et quand, sont gardés jusqu’à ce que tu supprimes ton compte</span>
+        </div>
+        <div class="tr">
+          <span>Messages et médias des discussions</span>
+          <span>Remis à la personne à qui tu les envoies, et gardés pour que la discussion soit encore là demain. Un logiciel n’y cherche ce que nos règles interdisent que si vous avez dit oui tous les deux (sections 3 et 10).</span>
+          <span>Jusqu’à ce que l’un de vous supprime son compte. Laisser partir quelqu’un, ou le bloquer, ferme la discussion mais ne l’efface pas. Si elle a été signalée, ses derniers messages restent avec le signalement. Ta réponse sur la vérification des discussions, et quand tu l’as donnée : jusqu’à ce que tu supprimes ton compte</span>
+        </div>
+        <div class="tr">
+          <span>Saisie en direct</span>
+          <span>Ce que tu écris dans une discussion, montré à l’autre personne pendant que tu l’écris, seulement quand vous avez tous les deux cette discussion ouverte et la saisie en direct activée.</span>
+          <span>Pas gardé : chaque brouillon remplace le précédent et disparaît quand tu quittes la discussion</span>
+        </div>
+        <div class="tr">
+          <span>Coucous, amis et séries</span>
+          <span>À qui tu as dit coucou, les profils que tu as passés et dans quelle langue tu avais blee, qui sont tes amis, tes séries et tes Hi Scores. L’application en a besoin pour compter tes coucous, te proposer une première phrase dans ta langue, garder tes amitiés et préparer ton récap de la semaine.</span>
+          <span>À qui tu as dit coucou et les profils que tu as passés : 30 jours. Le reste jusqu’à ce que tu supprimes ton compte</span>
+        </div>
+        <div class="tr">
+          <span>Présence</span>
+          <span>Si l’application est ouverte en ce moment, et quand tu l’as utilisée pour la dernière fois. Tu apparais sur le globe jusqu’à trois jours après avoir eu l’application ouverte, et les autres voient une marque verte tant qu’elle l’est. Désactive « Apparaître sur le globe » dans Confidentialité et sécurité, et ni l’un ni l’autre ne s’affiche.</span>
+          <span>Remplacé au fur et à mesure ; aucun historique n’est gardé</span>
+        </div>
+        <div class="tr">
+          <span>Blee+</span>
+          <span>L’identifiant de transaction de l’App Store et la date d’expiration, pour savoir qui a Blee+. Tes données de paiement ne nous parviennent jamais.</span>
+          <span>Jusqu’à ce que tu supprimes ton compte</span>
+        </div>
+        <div class="tr">
+          <span>Invitations</span>
+          <span>Qui a invité qui, pour que vous receviez tous les deux la récompense, et une empreinte à sens unique (hash) du numéro de téléphone ou du compte Apple de la personne invitée, pour que la récompense de chacun ne soit versée qu’une fois. Le numéro lui-même n’est pas gardé.</span>
+          <span>L’invitation jusqu’à ce que tu supprimes ton compte ; l’empreinte jusqu’à 24 mois après ton inscription</span>
+        </div>
+        <div class="tr">
+          <span>Jeton de notification</span>
+          <span>Nous permet de te prévenir d’un nouveau message, d’une demande de discussion ou d’une série. La notification d’un message contient le nom de la personne qui l’envoie et, si vous avez tous les deux dit oui à la vérification des discussions, ses premiers mots. Si tu supprimes l’application, il ne fonctionne plus.</span>
+          <span>Jusqu’à ce que tu te déconnectes ou supprimes le compte</span>
+        </div>
+        <div class="tr">
+          <span>Signalements et blocages</span>
+          <span>Tient les personnes qui ont enfreint les règles loin de celles qui les ont signalées, et nous permet d’agir en cas de récidive.</span>
+          <span>Les signalements, avec les derniers messages de la discussion ou la note vocale concernée : jusqu’à 12 mois après la clôture du dossier. Les blocages : jusqu’à ce que tu les annules ou supprimes ton compte</span>
+        </div>
+        <div class="tr">
+          <span>Rapports de plantage</span>
+          <span>Nous disent que l’application a planté, à peu près où, et les dernières choses que tu as faites juste avant, pour que nous puissions la réparer.</span>
+          <span>90 jours</span>
+        </div>
+        <div class="tr">
+          <span>Une inscription que tu ne termines pas</span>
+          <span>Ce que tu avais saisi et envoyé jusqu’à ce que tu t’arrêtes, pour que tu puisses reprendre où tu en étais. Si la date de naissance saisie est celle d’une personne de moins de 18 ans, rien de ce que tu as saisi n’est gardé : seulement un code aléatoire sur ton iPhone, pour qu’on ne puisse pas réessayer avec une autre date.</span>
+          <span>Jusqu’à 30 jours après ta dernière ouverture de blee. Le code jusqu’à ce que l’assistance le retire</span>
+        </div>
+        <div class="tr">
+          <span>E-mails que tu nous envoies</span>
+          <span>Ton adresse et ce que tu écris, pour pouvoir te répondre et prouver que nous l’avons fait.</span>
+          <span>Jusqu’à 12 mois après la clôture de ta demande</span>
+        </div>
+        <div class="tr">
+          <span>Données de connexion</span>
+          <span>Ton adresse IP, le modèle de ton téléphone et la version de l’application, qui parviennent à nos serveurs et à ceux de Google chaque fois que l’application se connecte. Elles protègent l’accès au compte, empêchent les abus et nous aident à trouver les pannes.</span>
+          <span>Jusqu’à 30 jours dans nos journaux, et quelques semaines dans ceux de Google pour la connexion au compte</span>
+        </div>
+        <div class="tr">
+          <span>Statistiques d’utilisation</span>
+          <span>Seulement si tu les autorises sur le premier écran : quels écrans tu ouvres et ce que tu touches, pour voir ce qui marche. Jamais tes messages ni tes photos, rien pour la publicité, et tu peux les désactiver dans Confidentialité et sécurité.</span>
+          <span>14 mois, dans Google Analytics</span>
+        </div>
+        <div class="tr">
+          <span>Ton arrivée sur blee</span>
+          <span>Seulement si tu autorises les statistiques d’utilisation : si une publicité Apple Search Ads t’a fait découvrir blee, Apple nous dit quelle campagne, pour savoir quelles publicités valent leur prix.</span>
+          <span>Jusqu’à ce que tu supprimes ton compte</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="notcollect">
+      <div class="sh"><span>02</span><h2>Ce que nous ne recueillons pas</h2></div>
+      <p>Cette liste compte autant que la précédente.</p>
+      <ul>
+        <li><span>Ta position GPS précise. Au départ, ton pays est celui de ton numéro de téléphone, ou la région de ton iPhone si tu te connectes avec Apple, et tu peux le changer. Le globe te situe par pays et par fuseau horaire, pas par rue.</span></li>
+        <li><span>Tes contacts ou ton carnet d’adresses.</span></li>
+        <li><span>Ton identifiant publicitaire (IDFA). Nous ne te suivons pas d’une application ou d’un site à l’autre, donc blee n’affiche jamais la demande App Tracking Transparency.</span></li>
+        <li><span>Tes données de paiement. Blee+ est facturé par Apple ; nous savons seulement que tu l’as, et jusqu’à quand.</span></li>
+        <li><span>Les statistiques d’utilisation, sauf si tu les autorises. Et même alors, jamais tes messages ni tes photos.</span></li>
+        <li><span>Des données pour les réseaux publicitaires. Si une publicité t’a fait découvrir blee, Apple indique à ce réseau les étapes franchies (inscription, premier ami, retour, achat de Blee+) sous la forme d’un nombre, sans rien qui t’identifie.</span></li>
+      </ul>
+    </section>
+
+    <section id="legal-basis">
+      <div class="sh"><span>03</span><h2>Notre base légale pour chaque usage</h2></div>
+      <p>Selon le RGPD, il nous faut une raison légale pour chaque usage de tes données. Pour gérer ton compte, montrer ton profil, remettre tes messages et fournir Blee+ et les récompenses d’invitation, cette raison est l’exécution de notre contrat avec toi (art. 6, par. 1, point b) : une application sociale ne peut pas exister sans profil ni remise des messages.</p>
+      <p>La vérification par selfie traite des données biométriques, que le RGPD classe dans une catégorie particulière. Nous ne la faisons qu’avec ton consentement explicite (art. 9, par. 2, point a), que l’application demande sur un écran à part, juste avant la vérification. Tu es libre de dire non : une personne de chez blee compare alors à l’œil nu le selfie, et toute photo que tu ajoutes ensuite, avec tes photos ; rien n’est mesuré, et tu as le même blee. Ton consentement couvre aussi la comparaison d’une photo ajoutée plus tard avec une photo que tu avais déjà. Tu peux le retirer à tout moment en écrivant à hello@unity-horizon.com, et dès lors tes nouvelles photos ne sont plus mesurées : une personne les compare.</p>
+      <p id="face-data">Certains endroits, comme l’Illinois, le Texas, l’État de Washington et le Colorado, ont leurs propres lois sur les données du visage ; voici donc tout en détail. C’est aussi notre politique publique sur la durée de conservation des données du visage et le moment de leur destruction. Un logiciel d’Amazon, qui travaille pour nous, mesure le visage sur ton selfie et tes photos, uniquement pour vérifier que c’est la même personne et estimer son âge. Les mesures existent le temps d’une vérification et ne sont enregistrées ni par nous ni par Amazon ; le selfie est supprimé dès que la vérification est terminée, ou dès qu’une personne a décidé, et en moins d’un jour si la vérification est interrompue. Nous ne vendons ni n’échangeons jamais rien de tout cela, et personne d’autre ne le reçoit. L’application le résume par écrit juste avant la première vérification, avec un lien vers cette politique, et « Accepter et commencer » y vaut consentement écrit de ta part, pour nous et pour Amazon. Si tu es dans l’État de Washington, il existe aussi une <a href="/health-data">politique à part</a> (en anglais).</p>
+      <p>Pour la sécurité (vérifier les photos et les profils, donner suite aux signalements, appliquer les blocages et les suspensions, et sécuriser le service), notre base est notre intérêt légitime (art. 6, par. 1, point f) à protéger nos utilisateurs. C’est la même pour les rapports de plantage et pour les e‑mails que tu nous envoies : nous voulons réparer ce qui casse et pouvoir te répondre. Pour traiter les signalements, expliquer nos décisions et répondre aux autorités, ce sont nos obligations légales en tant que service d’hébergement selon le règlement européen sur les services numériques (<span class="cite">art. 6, par. 1, point c</span>).</p>
+      <p id="chat-checks">Ce que deux personnes s’écrivent a sa propre protection (directive 2002/58/CE, art. 5, par. 1 ; en Grèce, loi 3471/2006). Un logiciel ne regarde donc les messages, les réponses, les notes vocales et les photos d’une discussion que si vous avez dit oui tous les deux. L’application te pose la question sur un écran à part, à la première discussion que tu ouvres, et dire non est aussi simple que dire oui. Sans vos deux oui, vous pouvez quand même discuter, avec des mots : ni notre logiciel ni celui de Google ne les lisent, et chaque téléphone masque tout seul les pires, en anglais seulement. Les photos et les notes vocales ont besoin de ce oui, car sinon personne ne pourrait savoir ce qu’elles contiennent avant qu’elles s’affichent. Tu peux changer ta réponse à tout moment, dans Vérification des discussions, sous Confidentialité et sécurité, et elle vaut dès lors pour toutes tes discussions.</p>
+      <p>Avec qui tu veux faire connaissance n’est pas une question d’attirance : blee sert seulement à se faire des amis. Tu n’as pas à y répondre, le choix de départ est « Tous ». Personne d’autre ne voit ta réponse, et nous l’utilisons seulement pour choisir qui te présenter, jamais pour déduire autre chose sur toi.</p>
+      <p>Une partie de ce travail est faite par l’IA d’Anthropic, de Google et d’Amazon. Avant que tu ajoutes ta première photo, l’application te demande ton autorisation pour Anthropic et Google, et juste avant la vérification du visage, pour Amazon. Leur IA ne voit rien de toi avant que tu donnes cette autorisation. Sur blee, on parle à des inconnus : les vérifications des photos et des profils sont donc les mêmes pour tous, et blee ne fonctionne pas sans elles. Pour retirer cette autorisation, supprime ton compte. La vérification du visage et celle des discussions sont différentes : tu peux refuser l’une ou l’autre et continuer à utiliser blee.</p>
+      <p>Les statistiques d’utilisation, et savoir quelle publicité de l’App Store t’a fait découvrir blee, reposent sur ton consentement (art. 6, par. 1, point a), demandé sur le premier écran. Les désactiver dans Confidentialité et sécurité les arrête et efface l’identifiant d’analyse de ce téléphone. Ce qu’Apple dit aux autres réseaux publicitaires (<a href="#notcollect">section 2</a>) relève de notre intérêt légitime (art. 6, par. 1, point f) : c’est un nombre qui n’identifie personne.</p>
+      <p>Les notifications reposent sur l’autorisation que tu donnes dans iOS, et tu peux la retirer à tout moment dans Réglages sans rien perdre d’autre.</p>
+    </section>
+
+    <section id="sharing">
+      <div class="sh"><span>04</span><h2>Qui d’autre voit tes données</h2></div>
+      <p>Les autres utilisateurs de blee voient ce que tu mets sur ton profil, tes photos une fois que vous avez tous les deux choisi de les révéler, et les messages que tu leur envoies. C’est le fonctionnement normal de blee. Une personne qui te signale apprend si nous avons agi, mais pas ce qui t’est arrivé. Personne en dehors de blee ne reçoit tes données pour ses propres besoins : nous ne les vendons pas et ne les partageons pas pour la publicité, au sens que la loi californienne donne à ces mots.</p>
+      <p>Ces entreprises nous aident à faire fonctionner blee. Google, Anthropic, Amazon et Slack sont nos sous-traitants : ils ne traitent tes données que sur nos instructions. Apple travaille selon ses propres conditions avec toi.</p>
+      <ul>
+        <li><span>Google Ireland / Google Cloud (Firebase) : connexion au compte, base de données, stockage des fichiers, fonctions serveur, saisie en direct, notifications et rapports de plantage. Notre base de données, nos fichiers et nos fonctions serveur sont dans l’UE (europe-west8, Milan), avec la saisie en direct et quelques tâches programmées en europe-west1 (Belgique). La connexion au compte fonctionne aux États-Unis. Les notifications, les rapports de plantage et Google Cloud Vision, qui cherche la nudité et la violence dans chaque photo de profil et dans les photos des discussions vérifiées, peuvent fonctionner partout où Google a des serveurs. Gemini, l’IA de Google, lit les profils qui ne sont pas en anglais simple, pour trouver ce que nos règles interdisent. Dans les discussions où vous avez tous les deux dit oui à la vérification, elle fait de même avec les messages et les réponses, et écoute les notes vocales. Elle le fait dans l’UE, et Google n’entraîne ses modèles sur rien de tout cela. Si les propres systèmes de Google soupçonnent un abus, Google peut garder jusqu’à 90 jours ce qui a été vérifié, et une personne de chez Google peut le consulter. Google Analytics for Firebase compte les statistiques d’utilisation, seulement si tu les autorises, sans identifiant publicitaire. Google Workspace garde les e‑mails que tu nous envoies.</span></li>
+        <li><span>Anthropic (Claude) : son IA vérifie sur chaque photo de profil qu’un visage est visible, que tu es la seule personne, que tu as l’air adulte et que rien d’explicite n’est montré. Elle décrit aussi ton apparence pour ton avatar (couleur de peau, cheveux, lunettes, une boucle d’oreille, un chapeau), ce que nous n’utilisons que pour le dessiner (tu peux choisir une autre couleur de peau dans l’application). Quand deux personnes se disent coucou, elle suggère à chacune une première phrase à partir de leurs prénoms, de leur ville ou de leur pays, de leur chanson et de leurs centres d’intérêt, dans la langue qu’elles utilisent toutes les deux sur blee ou, si ce n’est pas la même, en anglais. Anthropic n’utilise pas ces données pour entraîner ses modèles et les supprime sous 30 jours, sauf s’il faut garder quelque chose plus longtemps pour faire respecter ses règles ou parce que la loi l’exige.</span></li>
+        <li><span>Amazon Web Services (Rekognition, Francfort) : si tu acceptes la vérification du visage, ce service compare ton selfie avec tes photos et estime ton âge, et compare une photo ajoutée plus tard avec une photo que tu avais déjà. Le selfie est supprimé dès que la vérification est terminée, et Amazon ne peut pas l’utiliser pour améliorer ses propres services.</span></li>
+        <li><span>Apple : Se connecter avec Apple, les notifications, les achats de Blee+, nous dire quelle campagne Apple Search Ads t’a fait découvrir blee, indiquer aux autres réseaux publicitaires les étapes franchies après une installation (SKAdNetwork et AdAttributionKit), et distribuer l’application.</span></li>
+        <li><span>Slack : prévient notre équipe qu’un signalement est arrivé et de quoi il s’agit, sans dire qui est concerné.</span></li>
+        <li><span>La police ou les autorités de contrôle, mais seulement quand la loi nous y oblige, et seulement le minimum. Nous signalons les contenus qui semblent montrer des abus sexuels sur mineurs et les menaces crédibles contre la vie sans attendre qu’on nous le demande.</span></li>
+      </ul>
+    </section>
+
+    <section id="transfers">
+      <div class="sh"><span>05</span><h2>Où se trouvent tes données</h2></div>
+      <p>Ton profil, tes photos, tes messages et tes médias sont stockés sur des serveurs dans l’Union européenne, et la vérification par selfie se fait à Francfort. Si tu vis en dehors de l’Union européenne, tes données y sont envoyées. Une partie du travail se fait hors de l’Espace économique européen. Google gère la connexion au compte aux États-Unis, et peut garder nos e‑mails et traiter les notifications, les rapports de plantage et la recherche de nudité et de violence partout où il a des serveurs. Anthropic traite les vérifications de photos et les premières phrases suggérées aux États-Unis, où Slack garde aussi nos alertes. Ces transferts reposent sur les clauses contractuelles types de la Commission européenne et, le cas échéant, sur le cadre de protection des données UE–États-Unis. Écris à hello@unity-horizon.com pour recevoir une copie des clauses.</p>
+    </section>
+
+    <section id="security">
+      <div class="sh"><span>06</span><h2>Comment nous les protégeons</h2></div>
+      <p>Le trafic entre ton téléphone et nos serveurs est chiffré, et les données stockées le sont aussi. L’accès à notre base de données de production est restreint, nos règles de sécurité refusent par défaut, et chaque requête de l’application est attestée, pour rejeter les scripts qui se font passer pour blee.</p>
+      <p>Aucun système n’est parfait. Si une violation de données met tes données personnelles en danger, nous préviendrons l’autorité de protection des données dans les 72 heures après en avoir eu connaissance, comme l’exige le RGPD, ainsi que toute autre autorité désignée par la loi du lieu où tu vis. Si le risque pour toi est élevé, nous te préviendrons aussi, dans les meilleurs délais.</p>
+    </section>
+
+    <section id="rights">
+      <div class="sh"><span>07</span><h2>Tes droits</h2></div>
+      <p>Voici les droits que le RGPD te donne. Tu les as où que tu vives, et les utiliser ne change jamais la façon dont blee te traite. Écris à hello@unity-horizon.com pour n’importe lequel : nous répondons sous un mois.</p>
+      <ul>
+        <li><span>Accès : obtenir une copie des données que nous avons sur toi.</span></li>
+        <li><span>Rectification : corriger ce qui est faux. Tu peux changer presque tout toi-même dans l’application ; pour ton prénom ou ta date de naissance, écris-nous.</span></li>
+        <li><span>Effacement : supprimer ton compte et ses données. Profil → Supprimer le compte le fait immédiatement, sans avoir à nous le demander. Pendant que tu attends l’ouverture de blee, c’est dans le menu « … ».</span></li>
+        <li><span>Limitation et opposition : nous dire d’arrêter un usage précis, y compris tout traitement fondé sur l’intérêt légitime.</span></li>
+        <li><span>Portabilité : recevoir tes données dans un format lisible par une machine.</span></li>
+        <li><span>Retrait du consentement : pour tout ce que nous faisons sur cette base. Il n’annule pas ce qui a été fait avant.</span></li>
+        <li><span>Demander l’intervention d’une personne : quand un logiciel décide seul de quelque chose d’important pour toi, comme ton entrée sur blee, tu peux demander qu’une personne examine ton cas, donner ta version et contester le résultat (section 10).</span></li>
+        <li><span>Réclamation : auprès de la Commission bulgare pour la protection des données personnelles (cpdp.bg), de l’Autorité hellénique de protection des données (dpa.gr) ou de l’autorité de contrôle de ton pays (en France, la CNIL : cnil.fr).</span></li>
+      </ul>
+    </section>
+
+    <section id="minors">
+      <div class="sh"><span>08</span><h2>blee est réservé aux adultes</h2></div>
+      <p>blee est réservé aux personnes de 18 ans et plus. Nous te demandons ta date de naissance à l’inscription et nous vérifions ton âge à partir du selfie : un logiciel l’estime, ou une personne en juge. Si le logiciel estime que tu as moins de 18 ans, une personne vérifie avant que tu puisses utiliser blee. Nous ne recueillons pas sciemment de données de personnes plus jeunes, l’application ne s’adresse pas aux mineurs, et « Semble avoir moins de 18 ans » est un motif de signalement, qui met le compte en pause jusqu’à ce qu’une personne ait vérifié.</p>
+      <p>Dans certains endroits, comme au Texas et en Californie, la loi oblige les applications à demander ton âge à Apple. Là-bas, ton iPhone indique à l’application la tranche d’âge de ton compte Apple, et l’application l’utilise une fois, sur ton téléphone, pour ne laisser entrer personne de moins de 18 ans. Nous ne la gardons pas et ne l’envoyons nulle part.</p>
+      <p>Si nous apprenons qu’un compte appartient à une personne de moins de 18 ans, nous supprimons le compte et ses données. Les parents et les tuteurs peuvent écrire à hello@unity-horizon.com et nous agirons.</p>
+    </section>
+
+    <section id="retention">
+      <div class="sh"><span>09</span><h2>Supprimer ton compte</h2></div>
+      <p>La suppression depuis l’application efface ton profil, tes photos, tes messages, les médias que tu as envoyés et ton indicateur de présence. Nos journaux peuvent garder des traces jusqu’à 30 jours, et les sauvegardes chiffrées de Google jusqu’à 180 jours.</p>
+      <p>Certaines choses sont gardées volontairement. Si ton compte est suspendu, la trace de cette suspension et le numéro de téléphone ou le compte Apple de ton inscription sont gardés jusqu’à la fin de la suspension, pour qu’une personne exclue ne puisse pas simplement revenir. C’est dix ans au plus pour une personne qui en a mis une autre en danger, par exemple avec des menaces, une image intime ou quoi que ce soit de sexuel sur un mineur, trois ans au plus pour le reste, et jusqu’à ses 18 ans pour une personne qui s’est seulement inscrite trop tôt. Les signalements qui te concernent, et les preuves qu’ils contiennent, sont gardés jusqu’à 12 mois après la clôture du dossier. Ceux que tu as faits sont gardés aussi longtemps, sans ton nom. Si un signalement porte sur une discussion, il en garde au plus les 30 derniers messages, sans photos ni notes vocales : sinon, supprimer un compte supprimerait aussi les preuves. L’empreinte à sens unique qui sert à verser la récompense de chacun une seule fois est gardée jusqu’à 24 mois après son inscription. Les statistiques d’utilisation déjà envoyées restent dans Google Analytics, sous un identifiant et non sous ton nom, jusqu’à leur expiration au bout de 14 mois.</p>
+      <p>Supprimer ton compte ne résilie pas Blee+, car c’est Apple qui gère l’abonnement : résilie-le dans les Réglages de ton iPhone, sous ton nom, puis Abonnements.</p>
+    </section>
+
+    <section id="automated">
+      <div class="sh"><span>10</span><h2>Contrôles automatiques, et comment demander l’intervention d’une personne</h2></div>
+      <p>Certaines décisions sont d’abord prises par un logiciel : si une photo peut figurer sur ton profil, si ton selfie correspond à tes photos, si un nom ou une partie d’un profil est masqué et, dans les discussions où vous avez tous les deux dit oui à la vérification, si un message, une note vocale ou une photo l’est. Dans quelques cas clairs, un logiciel met aussi un compte en pause : quand plusieurs personnes le signalent, quand quelqu’un le signale comme celui d’une personne de moins de 18 ans, quand sa date de naissance est remplacée par celle d’une personne de moins de 18 ans, ou quand ce qui y est écrit sexualise clairement un mineur. Une personne examine chacune de ces pauses. Pour juger un signalement, elle peut lire les derniers messages de la discussion concernée, ouvrir ses photos et ses notes vocales, et voir le profil et les photos de la personne signalée. Seules des personnes que nous avons désignées peuvent le faire, elles sont tenues à la confidentialité, et nous gardons la trace des dossiers que chacune a ouverts. Quand un contrôle te bloque, nous te disons ce qui s’est passé et pourquoi, et tu peux demander qu’une personne réexamine la décision en écrivant à hello@unity-horizon.com. Si la vérification par selfie estime que tu as moins de 18 ans, c’est toujours une personne qui tranche.</p>
+    </section>
+
+    <section id="changes">
+      <div class="sh"><span>11</span><h2>Changements de cette politique</h2></div>
+      <p>Si nous changeons notre façon d’utiliser tes données d’une manière qui te concerne, nous te le dirons dans l’application avant que cela prenne effet, et non en modifiant cette page en silence. La date en haut correspond toujours à la version actuelle.</p>
+    </section>
+
+    <div class="card">
+      <div class="label">RESPONSABLE DU TRAITEMENT</div>
+      <b>« UNITY HORIZON » LTD (ЮНИТИ ХОРАЙЗЪН ЕООД)</b>
+      <p>Numéro d’entreprise (ЕИК) 207706939 · Ivan Mihaylov St. 1A, 3e étage, bureau 5, 2700 Blagoevgrad, Bulgarie. Tu peux aussi déposer une réclamation auprès de la Commission bulgare pour la protection des données personnelles (cpdp.bg), de l’Autorité hellénique de protection des données (dpa.gr) ou de l’autorité de contrôle du lieu où tu vis.</p>
+      <div class="buttons">
+        <a class="btn" href="mailto:hello@unity-horizon.com?subject=blee%20privacy">hello@unity-horizon.com</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <div class="links">
+      <a href="/fr/terms">conditions</a>
+      <a href="/fr/privacy">confidentialité</a>
+      <a href="/fr/guidelines">règles</a>
+      <a href="/fr/help">aide</a>
+      <a href="/fr/guidelines#private-pictures">retirer une image intime</a>
+      <a href="/health-data">données de santé (washington)</a>
+    </div>
+    <small>© 2026 blee · Unity Horizon Ltd</small>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Normas de la comunidad · blee</title>
+<meta name="description" content="blee solo funciona si saludar a alguien nuevo da confianza. Estas son las normas que protegen esa confianza: cortas, directas y que se aplican de verdad.">
+<link rel="alternate" hreflang="en" href="https://bleeapp.com/guidelines">
+<link rel="alternate" hreflang="el" href="https://bleeapp.com/el/guidelines">
+<link rel="alternate" hreflang="es" href="https://bleeapp.com/es/guidelines">
+<link rel="alternate" hreflang="fr" href="https://bleeapp.com/fr/guidelines">
+<link rel="icon" href="/assets/blee-icon-180.png">
+<link rel="apple-touch-icon" href="/assets/blee-icon-180.png">
+<link rel="preload" href="/assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+  @font-face { font-family: Manrope; src: url(/assets/Manrope.ttf) format("truetype"); font-weight: 200 800; font-display: swap; }
+  /* --side: the page's side margin, wider when an iPhone on its side has its camera there. */
+  html { --side: max(24px, env(safe-area-inset-left), env(safe-area-inset-right)); scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { margin: 0; background: #FAF9FC; color: #1A0B3E; font-family: Manrope, -apple-system, system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
+  a { color: #7C3FD0; text-decoration: underline; text-underline-offset: 2px; }
+  a:hover { color: #1A0B3E; }
+  ::selection { background: #FFD43B; color: #1A0B3E; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 var(--side); }
+  .bar { position: sticky; top: 0; z-index: 60; background: rgba(250,249,252,.82); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid rgba(26,11,62,.1); }
+  .bar .wrap { height: 68px; display: flex; align-items: center; gap: 28px; }
+  a.brand { display: flex; align-items: center; gap: 11px; color: #1A0B3E; text-decoration: none; }
+  .brand img { width: 32px; height: 32px; border-radius: 9px; display: block; }
+  .brand span { font-size: 25px; font-weight: 800; letter-spacing: -.05em; line-height: 1; }
+  .fill { flex: 1; }
+  .tabs { display: flex; align-items: center; gap: 22px; }
+  .tabs a { font-size: 14px; font-weight: 700; color: rgba(26,11,62,.55); text-decoration: none; }
+  .tabs a[aria-current] { font-weight: 800; color: #1A0B3E; }
+  header { background: #FFD43B; padding: 80px 0 72px; }
+  .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .18em; color: rgba(26,11,62,.6); margin-bottom: 20px; }
+  h1 { margin: 0; font-size: clamp(2.4rem, 5.4vw, 4rem); font-weight: 800; letter-spacing: -.05em; line-height: .96; color: #1A0B3E; }
+  .intro { margin: 26px 0 0; max-width: 56ch; font-size: 20px; line-height: 1.6; font-weight: 600; color: rgba(26,11,62,.75); }
+  .meta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 26px; font-size: 14px; font-weight: 700; color: rgba(26,11,62,.55); }
+  .meta a { color: #1A0B3E; }
+  .langs { display: flex; flex-wrap: wrap; gap: 14px; }
+  h2 { margin: 0; font-size: clamp(1.8rem, 3.4vw, 2.6rem); font-weight: 800; letter-spacing: -.04em; line-height: 1.05; }
+  .zero { max-width: 1000px; margin: 0 auto; padding: 76px var(--side) 0; }
+  .zero h2 { margin-bottom: 8px; }
+  .zero > p { margin: 0 0 36px; font-size: 18px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.65); max-width: 56ch; }
+  .bans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .ban { border: 2px solid #1A0B3E; border-radius: 22px; padding: 28px 26px; background: #fff; }
+  .ban > span { display: inline-flex; align-items: center; gap: 7px; background: #1A0B3E; color: #fff; font-size: 9.5px; font-weight: 800; letter-spacing: .12em; padding: 6px 12px; border-radius: 999px; margin-bottom: 18px; }
+  .ban b { display: block; font-size: 21px; font-weight: 800; letter-spacing: -.03em; line-height: 1.15; color: #1A0B3E; }
+  .ban p { margin: 12px 0 0; font-size: 15px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.7); }
+  main { max-width: 1000px; margin: 0 auto; padding: 76px var(--side) 40px; }
+  main h2 { margin-bottom: 40px; }
+  .rules { display: flex; flex-direction: column; border-bottom: 1px solid rgba(26,11,62,.13); }
+  .rule { display: grid; grid-template-columns: 52px 1fr; gap: 24px; padding: 32px 0; border-top: 1px solid rgba(26,11,62,.13); }
+  .rule > span { font-size: 32px; line-height: 1; }
+  h3 { margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -.035em; line-height: 1.15; color: #1A0B3E; }
+  .rule p { margin: 12px 0 0; font-size: 17px; line-height: 1.7; font-weight: 500; color: rgba(26,11,62,.8); max-width: 64ch; }
+  .pills { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
+  .pills span { display: flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 800; padding: 8px 14px; border-radius: 999px; }
+  .pills .dont { background: rgba(240,67,107,.1); color: #C4234A; }
+  .pills .dont::before { content: "✕"; }
+  .pills .do { background: rgba(54,201,140,.13); color: #1E8F60; }
+  .pills .do::before { content: "✓"; }
+  .enforce { background: #1A0B3E; color: #fff; padding: 88px 0; }
+  .enforce .eyebrow { color: #FFD43B; }
+  .enforce h2 { max-width: 26ch; font-size: clamp(1.9rem, 3.8vw, 2.9rem); line-height: 1.02; }
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 52px; }
+  .steps span { display: block; font-size: 12px; font-weight: 800; letter-spacing: .12em; color: #FFD43B; margin-bottom: 14px; }
+  .steps b { display: block; font-size: 19px; font-weight: 800; letter-spacing: -.03em; line-height: 1.2; color: #fff; }
+  .steps p { margin: 10px 0 0; font-size: 15px; line-height: 1.6; font-weight: 500; color: rgba(255,255,255,.66); }
+  .note { margin: 48px 0 0; max-width: 64ch; font-size: 17px; line-height: 1.7; font-weight: 500; color: rgba(255,255,255,.72); }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+  a.btn { background: #FFD43B; color: #1A0B3E; font-size: 16px; font-weight: 800; padding: 15px 26px; border-radius: 999px; text-decoration: none; }
+  a.btn:hover { background: #FFE270; color: #1A0B3E; }
+  a.btn.ghost { background: none; border: 1.5px solid rgba(255,255,255,.28); color: #fff; padding: 14px 26px; }
+  a.btn.ghost:hover { background: rgba(255,255,255,.1); color: #fff; }
+  .help { max-width: 1000px; margin: 0 auto; padding: 76px var(--side); }
+  .card { border: 1px solid rgba(26,11,62,.16); border-radius: 22px; padding: 40px 36px; }
+  .label { font-size: 10.5px; font-weight: 800; letter-spacing: .14em; color: rgba(26,11,62,.4); margin-bottom: 14px; }
+  .card b { display: block; font-size: 24px; font-weight: 800; letter-spacing: -.035em; margin-bottom: 12px; }
+  .card p, .card ol { margin: 0; max-width: 60ch; font-size: 17px; line-height: 1.7; font-weight: 500; color: rgba(26,11,62,.75); }
+  .card p + p { margin-top: 14px; }
+  .card ol { margin: 14px 0; padding-left: 22px; }
+  .card li { padding-left: 4px; }
+  .card li + li { margin-top: 8px; }
+  .card .btn { display: inline-block; margin-top: 24px; }
+  .card + .card { margin-top: 16px; }
+  footer { background: #0D0520; color: #fff; padding: 56px 0 40px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; }
+  footer a.brand { color: #fff; }
+  footer .brand img { width: 30px; height: 30px; border-radius: 8px; }
+  footer .brand span { font-size: 23px; line-height: normal; }
+  .links { display: flex; flex-wrap: wrap; gap: 20px; }
+  .links a { font-size: 14px; font-weight: 600; color: rgba(255,255,255,.68); text-decoration: none; }
+  footer small { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.4); }
+  /* Phones and tablets: anything tapped with a finger is at least 44px tall. */
+  @media (max-width: 720px), (pointer: coarse) {
+    a.brand { min-height: 44px; }
+    .tabs a, .links a { padding-block: 12px; line-height: 20px; }
+    /* Inside a sentence the padding widens the target without moving the lines. */
+    .meta a, .card a { padding-block: 13px; }
+    /* Hyphenated words in headings stay whole. */
+    .nobr { white-space: nowrap; }
+  }
+  /* Tablets held upright, and iPhones on their side. */
+  @media (max-width: 960px) {
+    .steps { grid-template-columns: 1fr 1fr; gap: 36px 28px; }
+  }
+  @media (max-width: 720px) {
+    header { padding: 56px 0 48px; }
+    .zero { padding-top: 56px; }
+    .bans { grid-template-columns: 1fr; }
+    main { padding-top: 56px; }
+    .enforce { padding: 64px 0; }
+    .steps { margin-top: 36px; }
+    .help { padding-block: 56px; }
+    .card { padding: 28px 22px; }
+  }
+  @media (max-width: 600px) {
+    .tabs { display: none; }
+    .meta { flex-direction: column; align-items: flex-start; gap: 4px; }
+    .meta span:nth-child(even) { display: none; }
+    .rule { grid-template-columns: 1fr; gap: 12px; }
+    .steps { grid-template-columns: 1fr; gap: 28px; }
+  }
+  @media (max-width: 359px) {
+    .pills span { gap: 6px; padding: 8px 10px; font-size: 12px; letter-spacing: -.01em; }
+  }
+</style>
+</head>
+<body>
+<nav class="bar">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <div class="fill"></div>
+    <div class="tabs">
+      <a href="/es/terms">términos</a>
+      <a href="/es/privacy">privacidad</a>
+      <a href="/es/guidelines" aria-current="page">normas</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">COMUNIDAD</div>
+    <h1>Normas de la comunidad</h1>
+    <p class="intro">blee solo funciona si saludar a alguien nuevo da confianza. De eso se trata todo. Estas son las normas que protegen esa confianza: cortas, directas y que se aplican de verdad.</p>
+    <div class="meta"><span>Última actualización: 1 de enero de 2027</span><span>·</span><span>Forman parte de nuestros <a href="/es/terms">Términos del servicio</a></span><span>·</span><div class="langs"><a href="/guidelines" lang="en" hreflang="en">English</a><a href="/el/guidelines" lang="el" hreflang="el">Ελληνικά</a><a href="/fr/guidelines" lang="fr" hreflang="fr">Français</a></div></div>
+  </div>
+</header>
+
+<section class="zero">
+  <h2>Las tres que más importan</h2>
+  <p>Si incumples una de estas, tu cuenta puede desaparecer el mismo día, sin aviso previo. Te decimos por qué, y puedes apelar.</p>
+  <div class="bans">
+    <div class="ban">
+      <span>EXPULSIÓN INMEDIATA</span>
+      <b>Todo lo sexual que involucre a un menor</b>
+      <p>Contenido, propuestas, ganarse la confianza de un menor con fines sexuales (grooming) o pedirle fotos. Lo denunciamos a las autoridades y conservamos las pruebas.</p>
+    </div>
+    <div class="ban">
+      <span>EXPULSIÓN INMEDIATA</span>
+      <b>Amenazas de violencia en la vida real</b>
+      <p>Amenazar con herir o matar a alguien, decirle a otra persona que lo haga, o elogiar el terrorismo o reclutar para él. Las amenazas creíbles contra la vida van a la policía, no solo a nuestra cola de moderación.</p>
+    </div>
+    <div class="ban">
+      <span>EXPULSIÓN INMEDIATA</span>
+      <b>Contenido sexual enviado a cualquier persona</b>
+      <p>Desnudos, proposiciones sexuales, mensajes explícitos que nadie pidió o una imagen íntima de otra persona, real o hecha con IA. blee es para hacer amigos, no para buscar sexo. Si envías algo así, se acabó.</p>
+    </div>
+  </div>
+</section>
+
+<main>
+  <h2>Las demás</h2>
+  <div class="rules">
+    <div class="rule">
+      <span>💬</span>
+      <div>
+        <h3>Sé una persona, no un personaje</h3>
+        <p>Saluda como lo harías con alguien que espera el autobús a tu lado. Nadie te debe una respuesta, una foto ni su tiempo, y si dejan de contestarte, esa es la respuesta. Insistirle a alguien que ya no responde es acoso, no perseverancia.</p>
+        <div class="pills"><span class="dont">repetir “¿¿hola?? ¿¿¿hola???” sin parar</span><span class="do">preguntar algo que se pueda contestar</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>🪪</span>
+      <div>
+        <h3>Sé quien eres</h3>
+        <p>Nombre de pila real, edad real y una foto o un avatar que de verdad te represente. Hacerse pasar por otra persona (una celebridad, otro usuario, alguien de otra edad o el equipo de blee) hace que se elimine la cuenta. Nombres como Blee, Support o Admin están reservados.</p>
+        <div class="pills"><span class="dont">usar un perfil falso o mentir sobre tu edad</span><span class="do">un perfil que coincide con quien eres</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>🚫</span>
+      <div>
+        <h3>Ni odio, ni insultos, ni desprecio</h3>
+        <p>Atacar a las personas por su raza, etnia, nacionalidad, religión, discapacidad, género, identidad de género u orientación sexual no es una opinión que tenga sitio aquí. Eso incluye los “chistes”, el lenguaje en clave y los nombres provocadores.</p>
+        <div class="pills"><span class="dont">insultos, odio en clave, símbolos de odio</span><span class="do">discrepar sin deshumanizar</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>🔐</span>
+      <div>
+        <h3>La privacidad de los demás no es tuya</h3>
+        <p>No hagas capturas de una conversación para publicarlas en otro sitio. No compartas el número, la dirección, el centro de estudios, el trabajo, las redes ni las fotos de nadie sin su permiso. Lo que pasa en un chat de blee se queda en el chat, salvo que lo estés reportando: enseñarle un chat a nuestro equipo, a la policía o a alguien de confianza cuando no te sientes a salvo siempre está bien.</p>
+        <div class="pills"><span class="dont">filtrar capturas o datos personales</span><span class="do">preguntar antes de compartir algo de otra persona</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>💸</span>
+      <div>
+        <h3>Nadie está aquí para que le vendan algo</h3>
+        <p>Nada de publicidad, códigos promocionales, criptomonedas, “escríbeme para colaborar” ni llevarte a la gente a otra app, y nunca le pidas dinero a nadie. Las estafas románticas y de inversión son comunes en apps como esta, y las vigilamos.</p>
+        <div class="pills"><span class="dont">promociones, enlaces, pedir dinero</span><span class="do">hablar con la gente porque quieres</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>💔</span>
+      <div>
+        <h3>Esto no es una app de citas</h3>
+        <p>blee existe para hacer amigos. No lo uses para tener citas, buscar sexo o encontrar pareja, y no tomes el perfil de alguien como una señal de que está disponible. Si buscas romance, hay cien apps para eso: esta no es una de ellas.</p>
+        <div class="pills"><span class="dont">coquetear o pedirle una cita a alguien</span><span class="do">hacer un amigo de verdad</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>🩹</span>
+      <div>
+        <h3>Contenido violento y autolesiones</h3>
+        <p>No envíes imágenes violentas ni sangrientas, y no glorifiques ni fomentes las autolesiones, los trastornos alimentarios o el suicidio, ni des instrucciones para ello. Hablar con sinceridad de tu propia salud mental está bien y es bienvenido; empujar a alguien a hacerse daño, no.</p>
+        <div class="pills"><span class="dont">imágenes sangrientas, animar a autolesionarse</span><span class="do">preguntarle cómo está a alguien que no parece estar bien</span></div>
+      </div>
+    </div>
+    <div class="rule">
+      <span>🤖</span>
+      <div>
+        <h3>Juega limpio con la app</h3>
+        <p>Una cuenta por persona. Nada de bots, automatización, extracción de datos del globo ni scripts contra nuestros servidores, y no intentes estropearles la app a los demás. Saltarse una expulsión con un número nuevo cuenta como la misma falta, que continúa.</p>
+        <div class="pills"><span class="dont">bots, extracción de datos, cuentas duplicadas</span><span class="do">avisar de un error en lugar de aprovecharlo</span></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<section class="enforce">
+  <div class="wrap">
+    <div class="eyebrow">CÓMO SE APLICAN</div>
+    <h2>Qué pasa cuando alguien te reporta</h2>
+    <div class="steps">
+      <div>
+        <span>01</span>
+        <b>El bloqueo es inmediato</b>
+        <p>En cuanto alguien te bloquea, ni esa persona te ve ni tú la ves en ningún sitio: ni en el globo, ni en los chats, ni en las solicitudes. Se aplica en nuestros servidores y es instantáneo.</p>
+      </div>
+      <div>
+        <span>02</span>
+        <b>El reporte pasa a revisión</b>
+        <p>Los reportes llevan pruebas: el mensaje, el perfil y el contexto. Una clasificación automática los ordena por gravedad, y nos proponemos revisar la cola en menos de 24 horas.</p>
+      </div>
+      <div>
+        <span>03</span>
+        <b>Decide una persona</b>
+        <p>Según lo que haya pasado: nada, contenido retirado, funciones limitadas, cuenta suspendida o cuenta eliminada. Cuentan la gravedad y los antecedentes. Una expulsión dura tres años como máximo, o diez como máximo si alguien estuvo en peligro.</p>
+      </div>
+      <div>
+        <span>04</span>
+        <b>Te decimos por qué</b>
+        <p>Recibes una declaración de motivos que dice qué se encontró, qué hicimos, si se detectó de forma automática y cómo apelar.</p>
+      </div>
+    </div>
+    <p class="note">Si actuamos contra tu cuenta, te decimos qué hicimos y por qué, como exige el Reglamento de Servicios Digitales de la UE. Para apelar, escribe a hello@unity-horizon.com y una persona lo leerá. Si nos equivocamos, lo deshacemos.</p>
+    <p class="note"><b>Reportar algo sin tener cuenta.</b> No hace falta estar en blee para avisarnos de algo ilegal que haya en blee. Escribe a hello@unity-horizon.com y dinos dónde está, por qué crees que es ilegal, tu nombre y tu correo, y que lo que dices es cierto hasta donde sabes. Si se trata de abuso sexual infantil, no tienes que dar tu nombre. Te confirmamos que lo recibimos, decide una persona, y te decimos qué decidimos y qué puedes hacer si no estás de acuerdo.</p>
+    <div class="buttons">
+      <a class="btn" href="mailto:hello@unity-horizon.com?subject=blee%20report">reportar algo grave</a>
+      <a class="btn ghost" href="mailto:hello@unity-horizon.com?subject=blee%20appeal">apelar una decisión</a>
+    </div>
+  </div>
+</section>
+
+<section class="help">
+  <div class="card" id="private-pictures">
+    <div class="label">IMÁGENES ÍNTIMAS</div>
+    <b>¿Alguien compartió una imagen íntima tuya? Pídenos que la retiremos.</b>
+    <p>Si en blee hay una imagen o una grabación íntima tuya sin tu consentimiento, la retiramos en las 48 horas siguientes a tu solicitud, con todas las copias que encontremos. Eso incluye las creadas o modificadas con IA. No hace falta que tengas cuenta. Una ley de Estados Unidos, la TAKE IT DOWN Act, se lo exige a apps como la nuestra; nosotros lo hacemos con todo el mundo, vivas donde vivas.</p>
+    <p>Escribe a <a href="mailto:hello@unity-horizon.com?subject=blee%3A%20take%20down%20a%20private%20picture">hello@unity-horizon.com</a> con cuatro datos:</p>
+    <ol>
+      <li>Dónde está: en el perfil de quién o en qué chat, qué muestra y el día en que la viste. No envíes la imagen, por favor.</li>
+      <li>Que no diste tu consentimiento para que se compartiera, y cualquier cosa que nos ayude a comprobarlo.</li>
+      <li>Cómo podemos contactarte.</li>
+      <li>Tu nombre completo al final: cuenta como tu firma. Si escribes en nombre de otra persona, di que te lo pidió.</li>
+    </ol>
+    <p>Te respondemos con un número para tu solicitud y te volvemos a escribir cuando la imagen ya no esté. Si en ella tenías menos de 18 años, dínoslo, porque también lo denunciamos a las autoridades.</p>
+    <a class="btn" href="mailto:hello@unity-horizon.com?subject=blee%3A%20take%20down%20a%20private%20picture&amp;body=Where%20it%20is%20%28whose%20profile%20or%20which%20chat%2C%20what%20it%20shows%2C%20the%20day%20I%20saw%20it%29%3A%0D%0A%0D%0A%0D%0AI%20say%20in%20good%20faith%20that%20I%20did%20not%20agree%20to%20it%20being%20shared.%20What%20helps%20to%20see%20that%3A%0D%0A%0D%0A%0D%0AHow%20to%20reach%20me%3A%0D%0A%0D%0A%0D%0AMy%20full%20name%2C%20as%20my%20signature%3A%0D%0A">pedir que la retiremos</a>
+  </div>
+  <div class="card">
+    <div class="label">SI LO ESTÁS PASANDO MAL</div>
+    <b>Habla con alguien que de verdad pueda ayudarte.</b>
+    <p>blee no es un servicio de crisis ni tiene los medios para serlo. Si piensas en hacerte daño, llama al número de emergencias de tu país o busca una línea de ayuda en <a href="https://findahelpline.com/">findahelpline.com</a>. En España, el 024 atiende gratis, las 24 horas. Si te preocupa alguien de blee, reporta el mensaje: los reportes sobre autolesiones los tomamos en serio y los leemos primero.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <div class="links">
+      <a href="/es/terms">términos</a>
+      <a href="/es/privacy">privacidad</a>
+      <a href="/es/guidelines">normas</a>
+      <a href="/es/help">ayuda</a>
+      <a href="/es/guidelines#private-pictures">retirar una imagen íntima</a>
+      <a href="/health-data">datos de salud (washington)</a>
+    </div>
+    <small>© 2026 blee · Unity Horizon Ltd</small>
+  </div>
+</footer>
+</body>
+</html>

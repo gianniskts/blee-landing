@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>Conditions d’utilisation · blee</title>
+<meta name="description" content="Le contrat entre toi et Unity Horizon Ltd, la société qui édite blee. Écrit pour être lu, pas pour cacher des choses.">
+<link rel="alternate" hreflang="en" href="https://bleeapp.com/terms">
+<link rel="alternate" hreflang="el" href="https://bleeapp.com/el/terms">
+<link rel="alternate" hreflang="es" href="https://bleeapp.com/es/terms">
+<link rel="alternate" hreflang="fr" href="https://bleeapp.com/fr/terms">
+<link rel="icon" href="/assets/blee-icon-180.png">
+<link rel="apple-touch-icon" href="/assets/blee-icon-180.png">
+<link rel="preload" href="/assets/Manrope.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+  @font-face { font-family: Manrope; src: url(/assets/Manrope.ttf) format("truetype"); font-weight: 200 800; font-display: swap; }
+  /* --side: the page's side margin, wider when an iPhone on its side has its camera there. */
+  html { --side: max(24px, env(safe-area-inset-left), env(safe-area-inset-right)); scroll-behavior: smooth; scroll-padding-top: 90px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { margin: 0; background: #FAF9FC; color: #1A0B3E; font-family: Manrope, -apple-system, system-ui, sans-serif; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
+  a { color: #7C3FD0; text-decoration: underline; text-underline-offset: 2px; }
+  a:hover { color: #1A0B3E; }
+  ::selection { background: #FFD43B; color: #1A0B3E; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 var(--side); }
+  .bar { position: sticky; top: 0; z-index: 60; background: rgba(250,249,252,.82); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); border-bottom: 1px solid rgba(26,11,62,.1); }
+  .bar .wrap { height: 68px; display: flex; align-items: center; gap: 28px; }
+  a.brand { display: flex; align-items: center; gap: 11px; color: #1A0B3E; text-decoration: none; }
+  .brand img { width: 32px; height: 32px; border-radius: 9px; display: block; }
+  .brand span { font-size: 25px; font-weight: 800; letter-spacing: -.05em; line-height: 1; }
+  .fill { flex: 1; }
+  .tabs { display: flex; align-items: center; gap: 22px; }
+  .tabs a { font-size: 14px; font-weight: 700; color: rgba(26,11,62,.55); text-decoration: none; }
+  .tabs a[aria-current] { font-weight: 800; color: #1A0B3E; }
+  header { max-width: 1000px; margin: 0 auto; padding: 76px var(--side) 0; }
+  .eyebrow { font-size: 11px; font-weight: 800; letter-spacing: .18em; color: #7C3FD0; margin-bottom: 20px; }
+  h1 { margin: 0; font-size: clamp(2.4rem, 5.4vw, 4rem); font-weight: 800; letter-spacing: -.05em; line-height: .96; }
+  .meta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 22px; font-size: 14px; font-weight: 700; color: rgba(26,11,62,.5); }
+  .langs { display: flex; flex-wrap: wrap; gap: 14px; }
+  .intro { margin: 28px 0 0; max-width: 60ch; font-size: 19px; line-height: 1.65; font-weight: 500; color: rgba(26,11,62,.72); }
+  main { max-width: 1000px; margin: 64px auto 40px; padding: 0 var(--side) 40px; display: grid; grid-template-columns: 230px 1fr; gap: 56px; align-items: start; }
+  aside { position: sticky; top: 100px; }
+  .label { font-size: 10.5px; font-weight: 800; letter-spacing: .14em; color: rgba(26,11,62,.4); margin-bottom: 14px; }
+  .toc { display: flex; flex-direction: column; gap: 9px; }
+  .toc a { font-size: 14px; font-weight: 700; color: rgba(26,11,62,.6); text-decoration: none; }
+  article { max-width: 68ch; }
+  section { padding-bottom: 44px; border-bottom: 1px solid rgba(26,11,62,.1); margin-bottom: 44px; }
+  .sh { display: flex; align-items: baseline; gap: 14px; margin-bottom: 16px; }
+  .sh span { font-size: 13px; font-weight: 800; letter-spacing: .1em; color: #FFC400; }
+  h2 { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.1; }
+  section p { margin: 0 0 16px; font-size: 17px; line-height: 1.72; font-weight: 500; color: rgba(26,11,62,.82); }
+  section ul { margin: 8px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 11px; }
+  /* the text sits in a span so a link inside an item stays inline */
+  section li { display: flex; gap: 12px; font-size: 17px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.82); }
+  section li::before { content: "◆"; color: #FFC400; font-weight: 800; flex-shrink: 0; }
+  .card { border: 1px solid rgba(26,11,62,.16); border-radius: 22px; padding: 36px 34px; }
+  .card b { display: block; font-size: 22px; font-weight: 800; letter-spacing: -.03em; margin-bottom: 10px; }
+  .card p { margin: 0 0 18px; font-size: 16px; line-height: 1.6; font-weight: 500; color: rgba(26,11,62,.7); }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+  a.btn { background: #FFD43B; color: #1A0B3E; font-size: 15px; font-weight: 800; padding: 13px 22px; border-radius: 999px; text-decoration: none; }
+  a.btn:hover { background: #FFE270; color: #1A0B3E; }
+  a.btn.ghost { background: none; border: 1.5px solid rgba(26,11,62,.2); padding: 12px 22px; }
+  a.btn.ghost:hover { background: rgba(26,11,62,.06); }
+  footer { background: #0D0520; color: #fff; padding: 56px 0 40px; margin-top: 40px; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; }
+  footer a.brand { color: #fff; }
+  footer .brand img { width: 30px; height: 30px; border-radius: 8px; }
+  footer .brand span { font-size: 23px; line-height: normal; }
+  .links { display: flex; flex-wrap: wrap; gap: 20px; }
+  .links a { font-size: 14px; font-weight: 600; color: rgba(255,255,255,.68); text-decoration: none; }
+  footer small { font-size: 13px; font-weight: 600; color: rgba(255,255,255,.4); }
+  /* Tablets held upright, and iPhones on their side: the contents go above the text. */
+  @media (max-width: 960px) {
+    main { grid-template-columns: 1fr; gap: 40px; margin-top: 48px; }
+    aside { position: static; }
+    /* Boxes and dividers use the whole width; only the text keeps to a readable line. */
+    article { max-width: none; }
+    section p, section li, .card p { max-width: 64ch; }
+    /* Two columns where they fit. The numbers are equally wide, and a second line starts under the words. */
+    .toc { display: block; columns: 2 290px; column-gap: 24px; }
+    .toc a { display: block; break-inside: avoid; padding: 4.5px 0 4.5px 1.44em; text-indent: -1.44em; font-variant-numeric: tabular-nums; }
+  }
+  @media (max-width: 720px) {
+    header { padding-top: 48px; }
+    .card { padding: 28px 22px; }
+  }
+  @media (max-width: 600px) {
+    .tabs { display: none; }
+    .meta { flex-direction: column; align-items: flex-start; gap: 4px; }
+    .meta span:nth-child(even) { display: none; }
+  }
+  /* Phones and tablets: anything tapped with a finger is at least 44px tall. */
+  @media (max-width: 720px), (pointer: coarse) {
+    a.brand { min-height: 44px; }
+    .toc { gap: 0; }
+    .tabs a, .langs a, .toc a, .links a { padding-block: 12px; line-height: 20px; }
+  }
+</style>
+</head>
+<body>
+<nav class="bar">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <div class="fill"></div>
+    <div class="tabs">
+      <a href="/fr/terms" aria-current="page">conditions</a>
+      <a href="/fr/privacy">confidentialité</a>
+      <a href="/fr/guidelines">règles</a>
+    </div>
+  </div>
+</nav>
+
+<header>
+  <div class="eyebrow">JURIDIQUE</div>
+  <h1>Conditions d’utilisation</h1>
+  <div class="meta"><span>Dernière mise à jour : 1er janvier 2027</span><span>·</span><span>En vigueur depuis le 1er janvier 2027</span><span>·</span><span>Unity Horizon Ltd</span><span>·</span><div class="langs"><a href="/terms" lang="en" hreflang="en">English</a><a href="/el/terms" lang="el" hreflang="el">Ελληνικά</a><a href="/es/terms" lang="es" hreflang="es">Español</a></div></div>
+  <p class="intro">Ces conditions sont un contrat entre toi et Unity Horizon Ltd, la société qui édite blee. Elles sont écrites pour être lues, pas pour cacher des choses. Si une section compte plus que les autres, c’est la 4 : ce qui peut te faire exclure.</p>
+</header>
+
+<main>
+  <aside>
+    <div class="label">SOMMAIRE</div>
+    <nav class="toc">
+      <a href="#who">01 Qui nous sommes, et ce qu’est blee</a>
+      <a href="#age">02 Il faut avoir 18 ans ou plus</a>
+      <a href="#account">03 Ton compte</a>
+      <a href="#rules">04 Ce qui peut te faire exclure</a>
+      <a href="#content">05 Ton contenu, et ce que nous en faisons</a>
+      <a href="#moderation">06 Signalements, modération et contestations</a>
+      <a href="#availability">07 Le service va changer</a>
+      <a href="#money">08 Blee+ et récompenses d’invitation</a>
+      <a href="#ending">09 La fin du contrat</a>
+      <a href="#liability">10 Les limites, en mots simples</a>
+      <a href="#law">11 Droit applicable, litiges et changements de ces conditions</a>
+      <a href="#app-store">12 Si tu as téléchargé blee sur l’App Store</a>
+    </nav>
+  </aside>
+
+  <article>
+    <section id="who">
+      <div class="sh"><span>01</span><h2>Qui nous sommes, et ce qu’est blee</h2></div>
+      <p>blee est une application iPhone exploitée par « UNITY HORIZON » LTD (ЮНИТИ ХОРАЙЗЪН ЕООД), société immatriculée en Bulgarie sous le numéro (ЕИК) 207706939, à l’adresse Ivan Mihaylov St. 1A, 3e étage, bureau 5, 2700 Blagoevgrad, Bulgarie. Dans ces conditions, « nous » et « blee » désignent cette société ; « tu » et « toi » désignent la personne qui utilise l’application.</p>
+      <p>blee t’aide à faire connaissance avec des gens du monde entier et à leur parler. C’est un service pour se faire des amis. Ce n’est pas un service de rencontres, ni un tchat avec des inconnus au hasard, ni un endroit pour trouver des partenaires amoureux ou sexuels.</p>
+    </section>
+
+    <section id="age">
+      <div class="sh"><span>02</span><h2>Il faut avoir 18 ans ou plus</h2></div>
+      <p>blee est classé 18+ et tu ne peux pas créer de compte si tu es plus jeune. Nous te demandons ta date de naissance à l’inscription, un logiciel ou une personne vérifie ton âge à partir du selfie, et nous agissons quand on nous signale qu’une personne est mineure.</p>
+      <p>Si nous apprenons qu’un compte appartient à une personne de moins de 18 ans, nous le supprimons avec les données qui y sont liées. Si tu penses qu’un mineur a un compte, préviens-nous à hello@unity-horizon.com et nous agirons.</p>
+    </section>
+
+    <section id="account">
+      <div class="sh"><span>03</span><h2>Ton compte</h2></div>
+      <p>Pour t’inscrire, il faut un numéro de mobile que nous vérifions par SMS ou un compte Apple, plus 2 à 6 photos de toi et une vérification par selfie qui confirme que c’est bien toi sur ces photos : par un logiciel si tu l’acceptes, ou par une personne si tu préfères. Une personne, un compte. Tu es responsable de ce qui se passe sur ton compte, alors protège l’accès à ton numéro ou à ton compte Apple.</p>
+      <p>Tu t’engages à nous donner des informations exactes : ton vrai prénom ou le nom que les gens te donnent, ta vraie date de naissance et des photos de toi. Il est interdit de se faire passer pour une autre personne, une marque ou blee.</p>
+    </section>
+
+    <section id="rules">
+      <div class="sh"><span>04</span><h2>Ce qui peut te faire exclure</h2></div>
+      <p>Nos Règles de la communauté font partie de ces conditions et décrivent en détail le comportement que nous attendons. En bref, tu ne peux pas utiliser blee pour :</p>
+      <ul>
+        <li><span>Harceler, menacer, traquer, persécuter ou intimider quelqu’un.</span></li>
+        <li><span>Envoyer du contenu sexuel, en demander ou sexualiser quelqu’un, et jamais rien qui implique un mineur. Les contenus d’abus sexuels sur mineurs sont signalés aux autorités immédiatement et sans exception.</span></li>
+        <li><span>Publier des propos haineux ou attaquer des personnes pour ce qu’elles sont : prétendue race, origine ethnique, nationalité, religion, handicap, genre, identité de genre ou orientation sexuelle.</span></li>
+        <li><span>Partager les informations privées, les photos ou les messages d’une autre personne sans son accord, y compris les photos qu’elle t’a révélées.</span></li>
+        <li><span>Faire de la publicité, envoyer du spam, vendre quoi que ce soit, promouvoir un autre service, arnaquer les gens ou leur demander de l’argent.</span></li>
+        <li><span>Partager des contenus violents, sanglants ou liés à l’automutilation, ou encourager quelqu’un à se faire du mal.</span></li>
+        <li><span>Faire l’apologie ou la promotion du terrorisme, menacer de commettre un acte terroriste, recruter ou collecter de l’argent dans ce but, ou expliquer comment faire.</span></li>
+        <li><span>Automatiser l’application, en extraire les données, en faire l’ingénierie inverse, ou perturber l’application, nos serveurs ou l’usage qu’en font les autres. Ce que la loi te permet expressément, nous te le permettons aussi.</span></li>
+        <li><span>Créer de faux comptes, ou falsifier ou échanger des invitations pour obtenir des récompenses.</span></li>
+        <li><span>Chercher un rendez-vous amoureux, une relation amoureuse ou du sexe.</span></li>
+      </ul>
+    </section>
+
+    <section id="content">
+      <div class="sh"><span>05</span><h2>Ton contenu, et ce que nous en faisons</h2></div>
+      <p>Ce que tu écris et mets en ligne reste à toi. Tu nous donnes, gratuitement et seulement tant que ton contenu est sur blee, l’autorisation limitée dont nous avons besoin pour fournir le service : conserver ton profil et tes photos, remettre tes messages à la personne à qui tu les envoies et montrer ton profil à ceux qui peuvent te voir. Rien de plus. Nous n’utilisons pas ton contenu dans la publicité et nous ne le vendons pas.</p>
+      <p>Comme blee héberge ce que les gens publient, nous le vérifions automatiquement. Les photos de profil sont vérifiées avant que quelqu’un d’autre les voie, et les noms et le reste du profil peu après leur enregistrement. Tes discussions sont à toi : elles ne sont vérifiées que si vous avez dit oui tous les deux, les photos et les notes vocales avant de s’afficher et les messages au moment de l’envoi. Sans cela, une discussion ne contient que des mots. Ce qui enfreint les règles est masqué ou refusé, et nous te disons pourquoi. Les cas graves passent à une personne de la modération.</p>
+    </section>
+
+    <section id="moderation">
+      <div class="sh"><span>06</span><h2>Signalements, modération et contestations</h2></div>
+      <p>Tu peux signaler ou bloquer n’importe quel utilisateur depuis sa carte, son profil, votre discussion ou sa demande de discussion. Les blocages s’appliquent sur nos serveurs et sont réciproques : cette personne ne te voit plus et tu ne la vois plus, partout dans l’application.</p>
+      <p>Les signalements entrent dans une file de modération que nous nous efforçons de trier sous 24 heures. Selon ce que nous trouvons, nous pouvons ne rien faire, retirer du contenu, limiter des fonctions, suspendre le compte ou le supprimer définitivement. Nous excluons une personne pour dix ans au plus si elle a mis quelqu’un en danger, pour trois ans au plus dans les autres cas, et jusqu’à ses 18 ans si elle s’est seulement inscrite trop tôt. Quand nous agissons contre ton compte ou ton contenu, nous te disons ce que nous avons fait et pourquoi. Quand tu signales quelqu’un, nous te disons dans l’application si nous avons agi, mais pas ce qui est arrivé à cette personne. Les contenus terroristes sont retirés dès que nous en avons connaissance ou qu’une autorité l’ordonne, la personne qui les a publiés est exclue, et nous prévenons la police si une vie est en danger. Si quelqu’un partage une image intime de toi sans ton accord, nous la retirons dans les 48 heures suivant ta demande : <a href="/fr/guidelines#private-pictures">comment faire</a>. Si tu penses que nous nous sommes trompés, écris à hello@unity-horizon.com et une personne réexaminera la décision. Tu peux aussi saisir un tribunal.</p>
+    </section>
+
+    <section id="availability">
+      <div class="sh"><span>07</span><h2>Le service va changer</h2></div>
+      <p>blee est un produit jeune. Nous ajoutons des fonctions, nous en retirons, et il nous arrive de casser quelque chose. Nous pouvons modifier ou arrêter n’importe quelle partie de l’application, et la suspendre pour maintenance. Si tu as Blee+ et qu’un changement le rend nettement moins bien pour toi, nous te préviendrons au moins 30 jours avant. Tu pourras alors mettre fin à Blee+ et te faire rembourser la période que tu n’as pas utilisée (la <a href="#money">section 8</a> dit comment).</p>
+      <p>blee dépend d’internet, d’Apple et d’infrastructures que nous ne contrôlons pas. Nous ne promettons pas qu’il sera toujours disponible ni que les messages arriveront toujours instantanément.</p>
+    </section>
+
+    <section id="money">
+      <div class="sh"><span>08</span><h2>Blee+ et récompenses d’invitation</h2></div>
+      <p>blee est gratuit et sans publicité. Blee+ est un abonnement facultatif qui te donne des coucous illimités, plus de sauvetages de série et plus de places d’amis, et te permet de voir qui t’a fait coucou et de revenir à la dernière personne. Il est vendu sur l’App Store, à la semaine, au mois ou pour six mois, au prix que l’application t’affiche avant l’achat.</p>
+      <p>Le paiement est débité sur ton compte Apple quand tu confirmes l’achat. Blee+ se renouvelle automatiquement pour la même durée et au même prix, sauf si tu désactives le renouvellement automatique au moins 24 heures avant la fin de la période en cours ; le renouvellement est débité sur ton compte Apple dans les 24 heures qui précèdent cette fin. Tu peux le gérer ou le résilier dans les Réglages de ton iPhone : touche ton nom, puis Abonnements. C’est Apple qui encaisse ton paiement, donc c’est aussi Apple qui rembourse : fais ta demande sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Si ces conditions te promettent un remboursement et qu’Apple ne le verse pas, écris-nous et nous le verserons nous-mêmes sous 14 jours, sans frais pour toi. Si tu as la qualité de consommateur dans l’UE ou au Royaume-Uni, tu peux aussi changer d’avis dans les 14 jours suivant ton premier achat de Blee+, sans donner de raison : dans ton compte Apple, ouvre l’historique d’achats, choisis Blee+ et touche l’option de rétractation (« Withdraw »). Apple te le confirme par e‑mail. Tu peux aussi nous le dire, et nous t’aiderons. Supprimer ton compte blee ne résilie pas Blee+.</p>
+      <p>Quand un ami rejoint blee avec ton lien d’invitation et réussit la vérification par selfie, vous recevez chacun une semaine de Blee+, une seule fois par personne. Les récompenses n’ont aucune valeur en argent et ne peuvent être ni échangées ni cédées, et nous pouvons refuser ou reprendre celles obtenues en enfreignant ces conditions.</p>
+    </section>
+
+    <section id="ending">
+      <div class="sh"><span>09</span><h2>La fin du contrat</h2></div>
+      <p>Tu peux supprimer ton compte à tout moment depuis l’application : dans Profil, ou dans le menu « … » pendant que tu attends l’ouverture de blee. La suppression efface de nos systèmes ton profil, tes photos, tes messages et les fichiers que tu as envoyés. Certaines données restent dans des sauvegardes jusqu’à 180 jours, et nous gardons le minimum nécessaire pour appliquer une suspension ou respecter la loi.</p>
+      <p>Nous pouvons suspendre ou fermer ton compte si tu enfreins ces conditions, si la loi nous y oblige ou si le garder met d’autres personnes en danger. Nous te disons pourquoi, et comment contester, sauf si la loi nous l’interdit.</p>
+    </section>
+
+    <section id="liability">
+      <div class="sh"><span>10</span><h2>Les limites, en mots simples</h2></div>
+      <p>Nous gérons blee avec soin, mais nous ne contrôlons pas les gens qui l’utilisent au-delà de la vérification par selfie et de la modération, et nous ne pouvons pas promettre que les gens sont bien ceux qu’ils disent être. Fais preuve de discernement : n’envoie pas d’argent, ne donne pas ton adresse et fais attention avant de voir quelqu’un en personne.</p>
+      <p>Dans la mesure où la loi le permet, nous ne sommes pas responsables des dommages indirects ou consécutifs, ni de ce que font les autres utilisateurs. Rien ici ne limite notre responsabilité en cas de faute intentionnelle ou de faute lourde, de décès ou de blessure, ni aucune autre responsabilité qui ne peut pas être limitée selon le droit grec, le droit de l’UE ou le droit du lieu où tu vis, y compris les droits que la loi te reconnaît en tant que consommateur.</p>
+    </section>
+
+    <section id="law">
+      <div class="sh"><span>11</span><h2>Droit applicable, litiges et changements de ces conditions</h2></div>
+      <p>Ces conditions sont régies par le droit grec, et les tribunaux de Grèce sont compétents. Si tu as la qualité de consommateur, tu peux aussi agir devant les tribunaux du lieu où tu vis, nous ne pouvons agir contre toi que là, et tu gardes tous les droits que la loi de ce lieu te donne.</p>
+      <p>Nous sommes une très petite entreprise, une « microentreprise » au sens du droit de l’UE. C’est pourquoi les règles supplémentaires de l’UE pour les clients des services de téléphonie et de messagerie ne s’appliquent pas à blee : le titre III de la directive (UE) 2018/1972, à l’exception de ses articles 99 et 100 ; en Grèce, ces règles sont les articles 209 à 224 de la loi 4727/2020. Tu gardes tous tes autres droits de consommateur.</p>
+      <p>Nous ne changeons ces conditions que pour une bonne raison, comme une nouvelle fonction, une nouvelle loi ou la sécurité des gens. Quand un changement est important, nous te prévenons dans l’application au moins 30 jours avant qu’il prenne effet, ou dans un délai plus court si la loi ou un danger urgent l’exige. Si tu n’es pas d’accord, tu peux supprimer ton compte avant ce jour et te faire rembourser la partie de Blee+ que tu n’as pas utilisée (<a href="#money">section 8</a>). Si tu restes, la nouvelle version s’applique. Ces conditions existent en <a href="/fr/terms">anglais</a>, en <a href="/el/terms">grec</a>, en <a href="/es/terms">espagnol</a> et en français : si elles diffèrent un jour, c’est la version la plus favorable pour toi qui s’applique. Notre point de contact pour le règlement européen sur les services numériques (DSA), pour toi et pour les autorités, ainsi que pour les injonctions de retrait de contenus terroristes, est hello@unity-horizon.com, en anglais, en grec ou en bulgare.</p>
+    </section>
+
+    <section id="app-store">
+      <div class="sh"><span>12</span><h2>Si tu as téléchargé blee sur l’App Store</h2></div>
+      <p>Ces conditions sont un contrat entre toi et nous, et non avec Apple. C’est nous, et non Apple, qui sommes responsables de blee et de ce qu’il contient. Tu peux utiliser blee sur tout appareil Apple que tu possèdes ou contrôles, comme le permettent les règles de l’App Store, mais tu ne peux pas céder ce droit à quelqu’un d’autre.</p>
+      <p>Apple n’a aucune obligation de maintenir blee ni d’en assurer l’assistance. Si blee ne fonctionne pas comme il le devrait, tu peux le dire à Apple, qui te remboursera ce que tu as payé pour l’application, si tu as payé quelque chose ; dans la mesure où la loi le permet, c’est tout ce qu’Apple te doit. Toute autre réclamation concernant blee est de notre ressort, que ce soit parce qu’il est défectueux, parce qu’il enfreint une loi ou parce qu’il porte atteinte aux droits de quelqu’un.</p>
+      <p>En utilisant blee, tu confirmes que tu n’es pas dans un pays soumis à un embargo du gouvernement des États-Unis ou que celui-ci classe parmi les soutiens du terrorisme, et que tu ne figures sur aucune liste de personnes ou d’entités interdites ou soumises à des restrictions du gouvernement des États-Unis. Pendant que tu utilises blee, respecte aussi les conditions que tu as avec d’autres, comme celles de ton forfait mobile. Apple et ses filiales sont tiers bénéficiaires de ces conditions : une fois que tu les as acceptées, Apple peut les faire appliquer à ton égard.</p>
+    </section>
+
+    <div class="card">
+      <div class="label">QUESTIONS SUR CES CONDITIONS</div>
+      <b>Écris à un être humain.</b>
+      <p>« UNITY HORIZON » LTD (ЮНИТИ ХОРАЙЗЪН ЕООД) · ЕИК 207706939 · TVA BG207706939 · Ivan Mihaylov St. 1A, 3e étage, bureau 5, 2700 Blagoevgrad, Bulgarie · <a href="tel:+306940710457">+30&nbsp;694&nbsp;071&nbsp;0457</a>. Nous répondons aux messages d’assistance sous deux jours ouvrés.</p>
+      <div class="buttons">
+        <a class="btn" href="mailto:hello@unity-horizon.com?subject=blee">hello@unity-horizon.com</a>
+        <a class="btn ghost" href="mailto:hello@unity-horizon.com?subject=blee%20DSA">Point de contact DSA</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/blee-icon-180.png" alt=""><span>blee</span></a>
+    <div class="links">
+      <a href="/fr/terms">conditions</a>
+      <a href="/fr/privacy">confidentialité</a>
+      <a href="/fr/guidelines">règles</a>
+      <a href="/fr/help">aide</a>
+      <a href="/fr/guidelines#private-pictures">retirer une image intime</a>
+      <a href="/health-data">données de santé (washington)</a>
+    </div>
+    <small>© 2026 blee · Unity Horizon Ltd</small>
+  </div>
+</footer>
+</body>
+</html>

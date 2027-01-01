@@ -10,9 +10,10 @@ Static site, no build step. Every page is plain HTML with its styles in a `<styl
 | Privacy Policy | `privacy.html` | `/privacy` |
 | Terms of Service | `terms.html` | `/terms` |
 | Community Guidelines | `guidelines.html` | `/guidelines` |
-| The same three in Greek, which Greek law wants. A change in one language goes in the other too | `el/privacy.html`, `el/terms.html`, `el/guidelines.html` | `/el/privacy`, `/el/terms`, `/el/guidelines` |
+| The same three in Greek, Spanish and French, which those countries want. A change in one language goes in the others too | `privacy.html`, `terms.html`, `guidelines.html` in `el/`, `es/` and `fr/` | `/el/privacy`, `/es/terms`, `/fr/guidelines` and so on |
 | Consumer Health Data Privacy Policy, for Washington State | `health-data.html` | `/health-data` |
 | Help & contact (the App Store Support URL) | `help.html` | `/help` |
+| The same in Spanish and French | `es/help.html`, `fr/help.html` | `/es/help`, `/fr/help` |
 | Invite link, for people without the app | `invite.html` | `/i/{code}` |
 | Universal links: which paths open the app | `.well-known/apple-app-site-association` | |
 
